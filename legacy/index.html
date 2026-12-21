@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hồ sơ Silvernia</title>
+<meta name="claude:search" content="Tuyển tập truyện ngắn fan làm, phỏng theo các vụ án trên Bảng bằng chứng của game Silver Palace, viết bằng tiếng Việt. Gồm chuỗi High-Society Murders: One Pot, Parted Fates ở Voicepipe Café và The Scarlet Poison ở khu Boutique. Trang đọc truyện kiểu tiểu thuyết trinh thám thời Victoria, mỗi vụ có minh họa, hồ sơ manh mối, chuỗi suy luận và kết thúc khác.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#14100e);--ink:light-dark(#1d1714,#ece6e0);--mute:light-dark(#5d544e,#b3aaa3);
+--esp:#2a1a13;--esp2:#3a261c;--silver:#d4d7dc;--prus:light-dark(#0b4f8a,#79b4ea);--line:light-dark(#e4e0dc,#2f2723);--card:light-dark(#f6f4f2,#1d1714)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 Literata,"Noto Serif","Times New Roman",serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond","Noto Serif","Times New Roman",serif;font-weight:700;line-height:1.05;margin:0}
+a{color:var(--prus)}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--esp);color:var(--silver)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.series{margin:0 0 18px;font-size:15px;color:#b9aea6}
+header h1{font-size:clamp(40px,6vw,64px);color:#f4f1ee}
+.orig{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:clamp(22px,2.6vw,28px);color:#c5b8ae;margin:10px 0 22px}
+.brief{font-size:17px;color:#e6e0db;max-width:58ch;margin:0 0 22px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0;padding:0;list-style:none;font-size:15px;color:#c5b8ae}
+.facts b{color:#f4f1ee;font-weight:600}
+.art svg{width:100%;height:auto;display:block}
+.art text{paint-order:stroke;stroke:#f3f1ee;stroke-width:5px;stroke-linejoin:round}
+.art text.out{stroke:none}
+nav{border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:5}
+nav .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:8px max(5vw,16px);white-space:nowrap}
+nav a{flex:none;display:inline-block;padding:10px 14px;border-radius:999px;text-decoration:none;color:var(--ink);font-size:15px}
+nav a:hover,nav a:focus-visible{background:var(--card);outline:2px solid var(--prus);outline-offset:-2px}
+.view{display:none}.view.on{display:block}
+.s2 header{background:#4a0e1a}
+.s2 .series,.s2 .orig,.s2 .facts{color:#e2b9bf}
+.top{background:#1a100c;color:#e6e0db}
+.topin{max-width:1240px;margin:0 auto;padding:6px max(5vw,16px);display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px}
+.brand{font-family:"Cormorant Garamond","Noto Serif","Times New Roman",serif;font-weight:700;font-size:22px}
+.tabs{display:flex;gap:4px}
+.tabs a{color:#e6e0db;text-decoration:none;padding:10px 14px;border-radius:999px;font-size:15px}
+.tabs a[aria-current]{background:#e6e0db;color:#1a100c}
+.tabs a:focus-visible{outline:2px solid #e6e0db;outline-offset:2px}
+a.case{color:inherit;text-decoration:none;display:block}
+a.case:hover h3,a.case:focus-visible h3{color:var(--prus)}
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.case{border-top:3px solid var(--line);padding-top:12px}
+.case.on{border-top-color:var(--prus)}
+.case h3{font-size:24px}
+.case p{margin:4px 0 0;font-size:15px;color:var(--mute)}
+article{max-width:68ch;margin:0 auto}
+article h2{font-size:clamp(30px,4vw,40px);margin:56px 0 18px}
+article h2:first-child{margin-top:0}
+article p{margin:0 0 1.1em}
+.drop::first-letter{font-family:"Cormorant Garamond",serif;font-weight:700;float:left;font-size:4.4em;line-height:.8;padding:6px 10px 0 0;color:var(--prus)}
+.clue{font-style:italic;color:var(--prus)}
+.board{background:var(--card);border-left:4px solid var(--prus);padding:18px 20px;margin:24px 0}
+.board p:last-child{margin:0}
+.q{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:22px;line-height:1.2;margin:0 0 8px}
+.alt{background:var(--card)}
+.alt article h2{margin-top:0}
+.label{font-size:15px;color:var(--mute);margin:0 0 6px}
+.file h2{font-size:clamp(30px,4vw,40px);margin:0 0 18px}
+.file h3{font-size:26px;margin:36px 0 12px}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.55}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--mute)}
+td:first-child{font-weight:600}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.steps li{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.steps li b{color:var(--prus)}
+.note{font-size:15px;color:var(--mute)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
+footer{background:var(--esp);color:#c5b8ae;font-size:15px}
+footer p{max-width:80ch;margin:0 0 8px}
+footer a{color:#e6e0db}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.art{max-width:460px;margin:0 auto;width:100%}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.cases{grid-template-columns:minmax(0,1fr)}.steps li{grid-template-columns:minmax(0,1fr);gap:2px}
+table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<div class="top">
+  <div class="topin">
+    <span class="brand">Hồ sơ Silvernia</span>
+    <span class="tabs" id="tabs"></span>
+  </div>
+</div>
+
+<div class="view" id="vu-1">
+<header class="band">
+  <div class="wrap hero">
+    <div>
+      <p class="series">High-Society Murders, vụ thứ nhất</p>
+      <h1>Một bình, hai số phận</h1>
+      <p class="orig">One Pot, Parted Fates</p>
+      <p class="brief">Một buổi chiều ở Voicepipe Café, hai quý bà dùng chung một bình cà phê và gọi hai miếng bánh hạnh nhân giống hệt nhau. Chỉ một người gục xuống. Thám tử từ văn phòng bên kia đường có một buổi trà chiều để trả lời câu hỏi: vì sao cùng một bữa ăn lại dẫn tới hai số phận?</p>
+      <ul class="facts">
+        <li><b>Nơi xảy ra</b> Voicepipe Café, Riverside</li>
+        <li><b>Manh mối</b> 7</li>
+        <li><b>Kết thúc</b> 2 (1 kết thật)</li>
+      </ul>
+    </div>
+    <div class="art" aria-label="Minh họa bàn cà phê nhìn từ trên xuống, với các manh mối được ghi chú">
+      <svg viewBox="0 0 400 400" role="img">
+        <title>Chiếc bàn ở Voicepipe Café nhìn từ trên xuống</title>
+        <defs>
+          <radialGradient id="cloth" cx="45%" cy="40%" r="70%"><stop offset="0" stop-color="#fbfaf8"/><stop offset="1" stop-color="#e3dfda"/></radialGradient>
+          <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f3f5"/><stop offset="1" stop-color="#9aa0a8"/></linearGradient>
+          <radialGradient id="cof" cx="40%" cy="40%" r="70%"><stop offset="0" stop-color="#6b4430"/><stop offset="1" stop-color="#2b170e"/></radialGradient>
+          <mask id="bite1"><rect width="400" height="400" fill="#fff"/><circle cx="146" cy="306" r="9" fill="#000"/></mask>
+          <mask id="bite2"><rect width="400" height="400" fill="#fff"/><circle cx="286" cy="306" r="9" fill="#000"/></mask>
+        </defs>
+        <ellipse cx="206" cy="222" rx="176" ry="172" fill="#140c08" opacity=".55"/>
+        <circle cx="200" cy="214" r="172" fill="url(#cloth)"/>
+        <circle cx="200" cy="214" r="160" fill="none" stroke="#cfc9c2" stroke-width="2" stroke-dasharray="2 7"/>
+        <!-- coffee pot -->
+        <g>
+          <ellipse cx="204" cy="156" rx="34" ry="31" fill="#000" opacity=".12"/>
+          <path d="M168 150 q-24 -6 -34 -22 q14 4 30 10z" fill="#b7bcc3" stroke="#7d838b" stroke-width="1.5"/>
+          <path d="M230 142 q22 2 22 14 q0 12 -22 14" fill="none" stroke="#8d939b" stroke-width="7" stroke-linecap="round"/>
+          <circle cx="200" cy="152" r="31" fill="url(#metal)" stroke="#7d838b" stroke-width="1.5"/>
+          <circle cx="200" cy="152" r="13" fill="#e9ebee" stroke="#8d939b" stroke-width="1.5"/>
+          <circle cx="200" cy="152" r="4" fill="#7d838b"/>
+        </g>
+        <text x="238" y="196" font-size="15" fill="#2a1a13" font-family="Literata,serif">Bình cà phê</text>
+        <!-- milk and sugar -->
+        <g>
+          <circle cx="292" cy="98" r="16" fill="#fff" stroke="#bdb6ae" stroke-width="1.5"/>
+          <circle cx="292" cy="98" r="11" fill="#fbf8f1"/>
+          <circle cx="330" cy="112" r="15" fill="#fff" stroke="#bdb6ae" stroke-width="1.5"/>
+          <rect x="322" y="104" width="7" height="7" fill="#f3efe8" stroke="#cfc8bf"/><rect x="331" y="106" width="7" height="7" fill="#f3efe8" stroke="#cfc8bf"/><rect x="326" y="114" width="7" height="7" fill="#f3efe8" stroke="#cfc8bf"/>
+        </g>
+        <text x="268" y="146" font-size="15" text-anchor="middle" fill="#2a1a13" font-family="Literata,serif">Sữa, đường còn nguyên</text>
+        <!-- cup 1 -->
+        <g>
+          <ellipse cx="124" cy="238" rx="36" ry="34" fill="#000" opacity=".1"/>
+          <circle cx="120" cy="232" r="34" fill="#fff" stroke="#c9c2ba" stroke-width="1.5"/>
+          <rect x="114" y="252" width="12" height="20" rx="6" fill="#fff" stroke="#b9b1a8" stroke-width="1.5"/>
+          <circle cx="120" cy="232" r="22" fill="#fff" stroke="#b9b1a8" stroke-width="1.5"/>
+          <circle cx="120" cy="232" r="16" fill="url(#cof)"/>
+          <path d="M101 243 a22 22 0 0 0 9 8" fill="none" stroke="#b3122e" stroke-width="4" stroke-linecap="round"/>
+        </g>
+        <text x="118" y="294" font-size="15" text-anchor="middle" fill="#2a1a13" font-family="Literata,serif">Tách 1 · son trái quai</text>
+        <!-- cup 2 -->
+        <g>
+          <ellipse cx="284" cy="238" rx="36" ry="34" fill="#000" opacity=".1"/>
+          <circle cx="280" cy="232" r="34" fill="#fff" stroke="#c9c2ba" stroke-width="1.5"/>
+          <rect x="274" y="252" width="12" height="20" rx="6" fill="#fff" stroke="#b9b1a8" stroke-width="1.5"/>
+          <circle cx="280" cy="232" r="22" fill="#fff" stroke="#b9b1a8" stroke-width="1.5"/>
+          <circle cx="280" cy="232" r="16" fill="url(#cof)"/>
+          <path d="M299 243 a22 22 0 0 1 -9 8" fill="none" stroke="#c43a55" stroke-width="4" stroke-linecap="round"/>
+        </g>
+        <text x="284" y="294" font-size="15" text-anchor="middle" fill="#2a1a13" font-family="Literata,serif">Tách 2 · son phải quai</text>
+        <!-- cakes -->
+        <circle cx="132" cy="318" r="24" fill="#fff" stroke="#c9c2ba" stroke-width="1.5"/>
+        <path d="M118 328 L150 302 L150 330 Z" fill="#e8c98f" stroke="#b98d4a" stroke-width="1.5" mask="url(#bite1)"/>
+        <circle cx="272" cy="318" r="24" fill="#fff" stroke="#c9c2ba" stroke-width="1.5"/>
+        <path d="M258 328 L290 302 L290 330 Z" fill="#e8c98f" stroke="#b98d4a" stroke-width="1.5" mask="url(#bite2)"/>
+        <text x="202" y="364" font-size="15" text-anchor="middle" fill="#2a1a13" font-family="Literata,serif">Bánh hạnh nhân, mỗi miếng một vết cắn</text>
+        <!-- watch, outside the table -->
+        <g transform="translate(40 40)">
+          <rect x="-7" y="-24" width="14" height="48" rx="5" fill="#5b3a2a"/>
+          <circle r="14" fill="#d9c08a" stroke="#8c6d36" stroke-width="2"/>
+          <circle r="10" fill="#fbf7ee"/>
+          <path d="M0 0 V-7 M0 0 L5 3" stroke="#2a1a13" stroke-width="1.6" stroke-linecap="round"/>
+        </g>
+        <text class="out" x="64" y="45" font-size="15" fill="#d4d7dc" font-family="Literata,serif">Đồng hồ ở cổ tay phải</text>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="Mục lục">
+  <div class="scroll">
+    <a href="#vu1-truyen">Truyện</a>
+    <a href="#vu1-ket-khac">Kết thúc khác</a>
+    <a href="#vu1-ho-so">Hồ sơ vụ án</a>
+    <a href="#vu1-ghi-chu">Ghi chú phỏng theo</a>
+  </div>
+</nav>
+
+<main>
+<section class="band" id="vu1-truyen">
+<article>
+  <h2>Tiếng thét bên kia đường</h2>
+  <p class="drop">Chiều ở Morgue Street bao giờ cũng tới sớm hơn những nơi khác trong Silvernia. Khói từ các ống khói phía Riverside phủ một lớp bạc mờ lên mặt đường lát đá, và qua khung cửa sổ văn phòng, Thám tử có thể nhìn thẳng sang Voicepipe Café: mái hiên đỏ thẫm, mấy chiếc bàn ngoài hiên chẳng mấy khi trống, và tiếng piano trong quán len qua cánh cửa mở, chậm rãi và buồn.</p>
+  <p>Hôm ấy, tiếng piano dừng giữa chừng.</p>
+  <p>Rồi một tiếng thét. Không phải kiểu kêu khẽ khi ai đó lỡ làm đổ trà lên váy, mà là tiếng thét bật ra khi người ta không còn biết làm gì khác.</p>
+  <p>Thám tử đã ở giữa lòng đường trước khi kịp nghĩ.</p>
+  <p>Bên trong, mấy vị khách dạt cả vào tường, tay vẫn cầm tách. Sau quầy, Ginkgo, người pha chế vốn nổi tiếng chưa từng để một giọt cà phê rớt ra ngoài, đứng bất động với chiếc khăn trắng siết chặt trong tay. Ở chiếc bàn tròn gần cửa sổ, một quý bà nằm nghiêng trên sàn gỗ. Mái tóc búi cao đã xổ một bên, bàn tay đeo găng duỗi về phía chân bàn như vẫn muốn với lấy thứ gì đó.</p>
+  <p>Người phụ nữ thứ hai đứng cạnh, lưng tựa vào thành ghế. Bộ váy của bà đắt tiền và kín đáo. Bà không khóc. Bà chỉ nhìn xuống, và đôi môi tô son của bà run lên.</p>
+
+  <h2>Người bạn đi cùng</h2>
+  <p>Thám tử quỳ xuống bên người nằm dưới sàn trước, chạm vào cổ tay, cúi sát xuống gương mặt bất động. Nhưng điều cần làm ngay lúc ấy lại không nằm dưới sàn: người phụ nữ đứng cạnh đã bắt đầu lảo đảo.</p>
+  <p>“Bà ngồi xuống đã,” Thám tử nói, đỡ lấy khuỷu tay bà. “Bạn của bà vẫn ổn. Tôi cần bà bình tĩnh để kể lại mọi chuyện.”</p>
+  <p>Một lời nói dối tử tế. Ít ra thì Thám tử nghĩ vậy vào lúc ấy.</p>
+  <p>Người phụ nữ ngồi xuống. Bà xưng tên là Catherine, và người nằm kia là quý bà Eleanor, “người bạn thân nhất của tôi,” bà nói, như sợ ai đó giành mất danh xưng ấy. Hai người hẹn nhau ở Voicepipe Café chiều nay. Một bình cà phê cho cả hai. Hai miếng bánh hạnh nhân giống hệt nhau. Họ trò chuyện, nhấp cà phê, cắn thử bánh. Rồi Eleanor kêu khó chịu, cúi gập người xuống, và ngã.</p>
+  <p>“Chúng tôi ăn cùng một thứ,” Catherine nói khẽ. “Uống cùng một bình. Vậy mà tôi vẫn ngồi đây.”</p>
+  <p>Một bữa ăn, hai số phận. Thám tử đứng dậy và bắt đầu nhìn quanh.</p>
+
+  <h2>Bảy dấu vết trên một chiếc bàn</h2>
+  <p>Thứ đầu tiên không phải thứ nhìn thấy, mà là thứ ngửi thấy. Quanh miệng và mũi Eleanor phảng phất một mùi vừa đắng vừa ngòn ngọt, mùi hạnh nhân đắng, nhạt tới mức không cúi sát thì đã bỏ qua. Trên sàn cạnh ghế còn những vệt ẩm mới, loang theo hình vòng cung của một chiếc giẻ lau vội. Người ta chỉ lau vội như thế khi có ai vừa nôn. Thám tử ghi lại: <span class="clue">Mùi hạnh nhân đắng.</span></p>
+  <p>Trên bàn, hai chiếc tách gần cạn. Mép tách nào cũng in dấu son của một quý bà, nhưng ở hai chỗ khác nhau. Tách thứ nhất mang vết son phía bên trái quai cầm, tách thứ hai thì phía bên phải. <span class="clue">Hai tách cà phê đã dùng.</span></p>
+  <p>Giữa bàn là bình cà phê bạc của quán, vẫn còn kha khá. Catherine xác nhận cả hai tách đều được rót từ chính bình này. Nếu độc nằm trong bình, Catherine đã không thể ngồi kia mà run. <span class="clue">Bình cà phê.</span></p>
+  <p>Cạnh bình là khay sữa và đường, bàn nào trong quán cũng được bày sẵn như vậy. Bình sữa còn đầy, những viên đường vẫn xếp ngay ngắn, không viên nào bị gắp. <span class="clue">Sữa và đường, chưa ai đụng tới.</span></p>
+  <p>Và hai đĩa bánh. Hai miếng bánh hạnh nhân giống nhau như đúc, mỗi miếng chỉ có đúng một vết cắn. Mùi hạnh nhân bốc lên từ chúng, chẳng khác gì mùi còn vương quanh miệng người dưới sàn. <span class="clue">Bánh ăn dở.</span></p>
+  <p>Thám tử nhìn hai miếng bánh lâu hơn một chút. Một lời giải dễ dàng đang nằm sẵn trên đĩa. Dễ dàng quá.</p>
+
+  <h2>Điều Ginkgo biết</h2>
+  <p>Khi Thám tử tới quầy, Ginkgo đã đặt chiếc khăn xuống và lấy lại được vẻ điềm tĩnh nghề nghiệp, dù chưa hẳn.</p>
+  <p>“Hai quý bà ấy là khách quen,” anh nói. “Cà phê đen, lúc nào cũng vậy. Với họ, cho sữa hay đường vào cà phê là xúc phạm hạt cà phê. Tôi vẫn mang khay ra theo lệ, và lần nào khay cũng quay về nguyên vẹn.”</p>
+  <p><span class="clue">Khẩu vị cà phê đen.</span> Sữa và đường không bị đụng tới vì chẳng ai trong hai người từng đụng tới chúng. Kẻ nào muốn bỏ độc qua đường hay sữa sẽ phải chờ tới tận thế.</p>
+  <p>“Còn bánh?” Thám tử hỏi.</p>
+  <p>Ginkgo hơi thẳng lưng lên. “Bánh hạnh nhân của chúng tôi có thể không hợp khẩu vị tất cả mọi người. Nhưng chưa từng giết ai.”</p>
+  <p>Thám tử quay lại bàn để nhìn lần cuối, và lần này mới thấy điều đáng lẽ phải thấy ngay từ đầu. Trên cổ tay phải của Eleanor, dưới mép găng, là một chiếc đồng hồ nhỏ mặt vàng. Người ta thường đeo đồng hồ ở bàn tay không thuận, để tay thuận được rảnh. <span class="clue">Đồng hồ ở cổ tay phải.</span></p>
+
+  <h2>Trên Bảng bằng chứng</h2>
+  <p>Bảy manh mối được ghim lên Bảng bằng chứng, từng sợi chỉ nối từ thứ này sang thứ khác.</p>
+  <div class="board">
+    <p class="q">Chuyện gì đã xảy ra với nạn nhân?</p>
+    <p>Chiếc bánh là cám dỗ đầu tiên: nó có mùi hạnh nhân, và nạn nhân đã ăn nó. Nhưng Catherine cũng ăn đúng một miếng như thế. Còn mùi hạnh nhân đắng quanh miệng và mũi cùng cơn nôn trước khi gục là dấu hiệu quen thuộc của xyanua. Hai vết son trên hai mép tách cho thấy cả hai người đều đã uống. Thứ chất độc ấy đã theo cà phê đi vào cơ thể nạn nhân.</p>
+    <p>Không phải tai nạn. Là một vụ đầu độc có tính toán.</p>
+  </div>
+  <div class="board">
+    <p class="q">Cùng một bình, rót ngẫu nhiên vào hai tách. Làm sao hung thủ chắc nạn nhân sẽ cầm đúng tách có độc?</p>
+    <p>Câu trả lời là hung thủ không cần chắc. Chiếc đồng hồ ở cổ tay phải nói rằng Eleanor thuận tay trái. Người thuận tay phải cầm quai bằng tay phải, và môi chạm vào một phía của mép tách. Người thuận tay trái xoay tách lại, và môi chạm đúng phía đối diện. Hai vết son, một bên trái quai, một bên phải quai, chính là dấu tích của hai thói quen ấy.</p>
+    <p>Vậy hung thủ chỉ cần quét độc lên cùng một phía mép của <em>cả hai</em> tách, phía mà chỉ người thuận tay trái mới chạm môi vào. Eleanor cầm tách nào cũng được. Catherine, thuận tay phải, uống từ phía sạch.</p>
+    <p>Muốn bày một cái bẫy như vậy, phải biết nạn nhân tới từng cử chỉ nhỏ nhất. Hung thủ là người trong vòng thân cận. Là “người bạn thân nhất”.</p>
+  </div>
+
+  <h2>Cái bẫy tay trái</h2>
+  <p>Thám tử kéo ghế ngồi đối diện Catherine, đặt hai chiếc tách cạnh nhau trên bàn, xoay quai về cùng một hướng để hai vết son lộ ra rõ ràng, rồi kể lại từng bước: mùi hạnh nhân, khay sữa đường nguyên vẹn, thói quen cà phê đen, chiếc đồng hồ, và một mép tách mà chỉ một người trên đời này sẽ đặt môi vào.</p>
+  <p>Catherine nghe hết, không ngắt lời một lần. Khi Thám tử dứt câu, quán im tới mức nghe được tiếng đồng hồ treo tường sau quầy.</p>
+  <p>Rồi Catherine bật cười. Không phải tiếng cười của kẻ bị dồn vào chân tường, mà là tiếng cười của người vừa thắng một ván bài, hoặc vừa thua một ván rất đáng thua.</p>
+  <p>Dưới sàn, quý bà Eleanor chống tay ngồi dậy, phủi váy, chỉnh lại búi tóc với vẻ bình thản của người vừa ngủ trưa dậy.</p>
+  <p>“Thấy chưa, Catherine,” bà nói. “Tôi đã bảo người này khác hẳn đám cảnh sát ngoài kia.”</p>
+  <p>Hai quý bà nhìn nhau như hai diễn viên chào nhau sau màn hạ. Hóa ra đây là trò chơi của họ: dàn dựng một cái chết, bày sẵn từng manh mối, rồi chờ xem có ai đủ tinh mắt để đọc ra câu chuyện. Mùi hạnh nhân, vệt lau trên sàn, hai vết son đặt đúng chỗ, tất cả là đạo cụ. Vai hung thủ dành cho Catherine. Vai nạn nhân dành cho Eleanor, người hẳn đã nằm bất động suốt cả buổi điều tra mà không nhúc nhích lấy một lần.</p>
+  <p>“Ngài nói bạn tôi vẫn ổn,” Catherine nhắc lại, mắt ánh lên. “Hóa ra ngài nói thật.”</p>
+  <p>Eleanor kéo đôi găng cho ngay ngắn. “Lần sau,” bà hứa, “chúng tôi sẽ không để ngài thắng dễ thế đâu.”</p>
+  <p>Sau quầy, Ginkgo thở dài một hơi rất dài, nhặt chiếc khăn lên, và bắt đầu lau lại khoảng sàn vốn chẳng hề có gì để lau.</p>
+  <p>Sáng hôm sau, trong trang tin giải trí, có một mục nhỏ mang tít “Câu đố ẩm thực (kèm ưu đãi đặc biệt)”. Thám tử gấp tờ báo lại, nhìn sang mái hiên đỏ thẫm bên kia đường, và quyết định rằng ít nhất trong tuần này sẽ không gọi bánh hạnh nhân.</p>
+</article>
+</section>
+
+<section class="band alt" id="vu1-ket-khac">
+<article>
+  <p class="label">Nếu Thám tử suy luận khác</p>
+  <h2>Bi kịch chiếc bánh</h2>
+  <p>Nếu ở câu hỏi đầu tiên, Thám tử ghép <span class="clue">Mùi hạnh nhân đắng</span> với <span class="clue">Bánh ăn dở</span> thay vì với hai chiếc tách, câu chuyện sẽ rẽ sang một hướng khác hẳn. Bột hạnh nhân đắng khiến chiếc bánh gần như không thể nuốt nổi, và quý bà đáng thương đã bị tay nghề làm bánh của Voicepipe Café làm cho bàng hoàng tới mức tim không chịu nổi. Một tai nạn rủi ro, không hơn.</p>
+  <p>Catherine lịch sự cảm ơn Thám tử vì lời giải. Màn kịch không được hạ, và Ginkgo, nếu nghe được kết luận này, hẳn sẽ không bao giờ tha thứ.</p>
+</article>
+</section>
+
+<section class="band file" id="vu1-ho-so">
+<div class="wrap">
+  <h2>Hồ sơ vụ án</h2>
+  <p class="note">Tên gốc tiếng Anh lấy theo nguồn tiếng Anh. Nội dung manh mối được tóm lược lại, không chép nguyên văn.</p>
+  <h3>Bảy manh mối</h3>
+  <div class="tw">
+  <table class="stack">
+    <thead><tr><th>Manh mối</th><th>Tên gốc</th><th>Tóm lược</th></tr></thead>
+    <tbody id="clues1"></tbody>
+  </table>
+  </div>
+
+  <h3>Chuỗi suy luận dẫn tới kết thật</h3>
+  <ol class="steps">
+    <li><b>Suy luận 1</b><span>Mùi hạnh nhân đắng + Hai tách cà phê đã dùng → xyanua đi theo cà phê, đây là án mạng có tính toán.</span></li>
+    <li><b>Suy luận 2</b><span>Đồng hồ ở cổ tay phải → nạn nhân thuận tay trái, hung thủ tẩm độc cùng một phía mép của cả hai tách.</span></li>
+    <li><b>Kết luận</b><span>Hung thủ phải là người thân cận, biết thói quen của nạn nhân: “người bạn thân nhất”.</span></li>
+  </ol>
+
+  <div class="two">
+    <div>
+      <h3>Hai kết thúc</h3>
+      <div class="tw">
+      <table class="stack">
+        <thead><tr><th>Kết thúc</th><th>Tên gốc</th><th>Ghép manh mối</th></tr></thead>
+        <tbody>
+          <tr><td>Cái bẫy tay trái (kết thật)</td><td>The Southpaw's Trap</td><td>Hạnh nhân đắng + Hai tách, rồi Đồng hồ</td></tr>
+          <tr><td>Bi kịch chiếc bánh</td><td>Tragedy of the Cake</td><td>Hạnh nhân đắng + Bánh ăn dở</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+    <div>
+      <h3>Bảng thuật ngữ</h3>
+      <div class="tw">
+      <table class="stack">
+        <thead><tr><th>Bản dịch</th><th>Gốc</th></tr></thead>
+        <tbody class="terms"></tbody>
+      </table>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="band alt" id="vu1-ghi-chu">
+<div class="wrap two">
+  <div>
+    <h2 style="font-size:clamp(30px,4vw,40px);margin:0 0 18px">Ghi chú phỏng theo</h2>
+    <p>Đây là bản phỏng theo. Tình tiết bám theo game: nhân vật, bảy manh mối, trình tự điều tra, chuỗi suy luận và hai kết thúc đã được đối chiếu với nhiều nguồn tiếng Anh. Toàn bộ lời thoại và lời dẫn là viết mới, không chép kịch bản gốc.</p>
+    <p><b>Đã được người chơi xác nhận:</b> cảnh hai quý bà tiết lộ đây là màn kịch dàn dựng, Eleanor ngồi dậy sau khi Thám tử giải xong, và Catherine là người đi cùng.</p>
+    <p><b>Chi tiết thêm vào để nối cảnh:</b> tiếng piano trong quán, lời Ginkgo về khay sữa đường và chiếc bánh, câu hẹn “lần sau” của Eleanor.</p>
+  </div>
+  <div>
+    <h2 style="font-size:clamp(30px,4vw,40px);margin:0 0 18px">Nguồn</h2>
+    <ul>
+      <li><a href="https://www.kaiden.gg/silver-palace/cases/one-pot-parted-fates-high-society-murders-case-i-2003/">Kaiden.gg: One Pot, Parted Fates</a>, manh mối và kết luận</li>
+      <li><a href="https://www.silverpalacemeta.com/lore/case-files">Silver Palace Meta: Case Files</a>, manh mối và mô tả cả chuỗi</li>
+      <li><a href="https://www.silverpalacemeta.com/side-quests/one-pot-parted-fates">Silver Palace Meta: walkthrough</a>, các bước và lựa chọn hội thoại</li>
+      <li><a href="https://tooltip.gg/silver-palace/guides/case-solutions/">Tooltip.gg: Case Solutions</a>, chuỗi suy luận</li>
+      <li><a href="https://www.youtube.com/watch?v=Zej19AcGJZo&amp;t=375s">Untold Cases Part 2 (kênh Mobile Game)</a>, playthrough từ 6:15</li>
+      <li><a href="https://allthings.how/silver-palace-newspaper-guide-rewards-and-all-53-stories/">Allthings.how: Newspaper Guide</a>, mẩu tin nhận được sau vụ án</li>
+    </ul>
+  </div>
+</div>
+</section>
+
+</main>
+</div>
+
+<div class="view s2" id="vu-2">
+<header class="band">
+  <div class="wrap hero">
+    <div>
+      <p class="series">High-Society Murders, vụ thứ hai</p>
+      <h1>Độc dược đỏ thắm</h1>
+      <p class="orig">The Scarlet Poison</p>
+      <p class="brief">Một quý bà được tìm thấy đã chết trong phòng riêng ở khu Boutique, tay còn nắm chặt hộp son. Học viện Hoàng gia khẳng định hộp son không có độc, nhưng lớp son trên môi bà thì có. Một viên cảnh sát mới vào nghề nhờ Thám tử tìm xem chất độc đã từ đâu đến.</p>
+      <ul class="facts">
+        <li><b>Nơi xảy ra</b> Boutique, Four Crowns Street</li>
+        <li><b>Manh mối</b> 6</li>
+        <li><b>Kết thúc</b> 2 (1 kết thật)</li>
+      </ul>
+    </div>
+    <div class="art" aria-label="Minh họa bàn trang điểm nhìn từ trên xuống, với các manh mối được ghi chú">
+      <svg viewBox="0 0 400 400" role="img">
+        <title>Bàn trang điểm của quý bà nhìn từ trên xuống</title>
+        <defs>
+          <linearGradient id="marble" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f4f1"/><stop offset="1" stop-color="#e2dcd6"/></linearGradient>
+          <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0d690"/><stop offset="1" stop-color="#a9833a"/></linearGradient>
+          <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6b3b26"/><stop offset="1" stop-color="#3d1f13"/></linearGradient>
+        </defs>
+        <rect x="8" y="8" width="384" height="384" rx="18" fill="url(#marble)"/>
+        <path d="M30 120 C120 90 180 160 260 120 S360 150 380 110" fill="none" stroke="#d6cec6" stroke-width="1.5"/>
+        <path d="M20 300 C110 270 200 330 290 290 S370 320 392 300" fill="none" stroke="#d9d1c9" stroke-width="1.2"/>
+        <!-- letter -->
+        <g transform="rotate(-7 120 95)">
+          <rect x="34" y="34" width="176" height="122" rx="4" fill="#000" opacity=".1" transform="translate(5 6)"/>
+          <rect x="34" y="34" width="176" height="122" rx="4" fill="#fdfbf7" stroke="#cfc6bb" stroke-width="1.5"/>
+          <path d="M52 60 H190 M52 76 H184 M52 92 H190 M52 108 H150" stroke="#b9b0a6" stroke-width="2" stroke-linecap="round"/>
+          <path d="M160 128 q12 -12 22 -2 q10 -10 22 2 q-11 9 -22 7 q-11 2 -22 -7z" fill="#b3122e"/>
+          <path d="M162 129 q20 6 40 0" stroke="#7a0a1e" stroke-width="1.5" fill="none"/>
+        </g>
+        <text x="120" y="190" font-size="15" text-anchor="middle" fill="#2a1a13" font-family="Literata,serif">Thư niêm bằng dấu môi</text>
+        <!-- lipstick case -->
+        <g transform="rotate(-14 300 90)">
+          <rect x="250" y="74" width="88" height="34" rx="6" fill="#000" opacity=".12" transform="translate(4 6)"/>
+          <rect x="250" y="74" width="62" height="34" rx="6" fill="url(#gold)" stroke="#8c6d36" stroke-width="1.5"/>
+          <rect x="312" y="78" width="16" height="26" fill="#d9c08a" stroke="#8c6d36" stroke-width="1.5"/>
+          <path d="M328 80 h10 q8 4 8 11 q0 7 -8 11 h-10z" fill="#c1121f" stroke="#7a0a1e" stroke-width="1.5"/>
+        </g>
+        <text x="296" y="150" font-size="15" text-anchor="middle" fill="#2a1a13" font-family="Literata,serif">Hộp son, không có độc</text>
+        <!-- brush -->
+        <g transform="rotate(-12 200 262)">
+          <rect x="70" y="254" width="260" height="14" rx="7" fill="#000" opacity=".1" transform="translate(4 6)"/>
+          <rect x="104" y="254" width="192" height="14" rx="7" fill="url(#wood)"/>
+          <rect x="94" y="252" width="14" height="18" fill="#c9ccd1" stroke="#8d939b"/>
+          <rect x="292" y="252" width="14" height="18" fill="#c9ccd1" stroke="#8d939b"/>
+          <path d="M94 254 h-16 q-6 7 0 14 h16z" fill="#c1121f" stroke="#7a0a1e" stroke-width="1.2"/>
+          <path d="M306 253 h20 q26 8 0 16 h-20z" fill="#e05a6c" stroke="#a3283c" stroke-width="1.2"/>
+        </g>
+        <text x="132" y="232" font-size="15" text-anchor="middle" fill="#2a1a13" font-family="Literata,serif">Đầu cứng, ngắn</text>
+        <text x="300" y="300" font-size="15" text-anchor="middle" fill="#2a1a13" font-family="Literata,serif">Đầu mềm, dài</text>
+        <text x="200" y="340" font-size="15" text-anchor="middle" fill="#2a1a13" font-family="Literata,serif">Cọ hai đầu, cả hai đầu dính son</text>
+        <!-- pearls -->
+        <g fill="#fbf8f2" stroke="#cbc2b8" stroke-width="1">
+          <circle cx="40" cy="352" r="6"/><circle cx="54" cy="358" r="6"/><circle cx="68" cy="362" r="6"/><circle cx="82" cy="364" r="6"/><circle cx="96" cy="363" r="6"/><circle cx="110" cy="360" r="6"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="Mục lục vụ II">
+  <div class="scroll">
+    <a href="#vu2-truyen">Truyện</a>
+    <a href="#vu2-ket-khac">Kết thúc khác</a>
+    <a href="#vu2-ho-so">Hồ sơ vụ án</a>
+    <a href="#vu2-ghi-chu">Ghi chú phỏng theo</a>
+  </div>
+</nav>
+
+<main>
+<section class="band" id="vu2-truyen">
+<article>
+  <h2>Viên cảnh sát bối rối</h2>
+  <p class="drop">Khu Boutique trên Four Crowns Street không quen với cảnh sát. Ở đây người ta quen với cửa kính lau bóng, mũ lông vũ, những cỗ xe dừng đúng trước cửa tiệm may, và những tiếng cười được giữ ở mức vừa đủ lịch sự. Vì vậy, khi một viên cảnh sát trẻ đứng trước cổng một dinh thự trong khu, tay ôm sổ tay, tay kia cầm tờ giấy có con dấu của Học viện Hoàng gia, người qua đường ai cũng chậm bước lại một chút.</p>
+  <p>Cậu ta trông như vừa được giao một vụ án lớn hơn mình nhiều cỡ.</p>
+  <p>“Thám tử,” cậu ta nói, nhẹ nhõm thấy rõ. “Tôi đã đọc báo cáo ba lần rồi mà vẫn không hiểu.”</p>
+  <p>Câu chuyện không dài. Sáng nay, bà chủ dinh thự được phát hiện đã chết trong phòng riêng. Trong tay bà còn nắm chặt một hộp son, chặt tới mức phải gỡ từng ngón tay mới lấy ra được. Học viện Hoàng gia đã xét nghiệm: lớp son lấy từ môi bà có chất độc. Nhưng chính hộp son ấy, cả vỏ lẫn thỏi son bên trong, lại sạch trơn. Cả ngày hôm nay bà chưa ăn gì.</p>
+  <p>“Trong nhà chỉ có ông quản gia và cô hầu gái,” viên cảnh sát nói thêm. “Cả buổi sáng không có ai khác bước qua cửa, trừ chúng tôi tới sau khi được báo.”</p>
+  <p>Chất độc nằm trên môi, nhưng không nằm trong son. Thám tử bước vào nhà.</p>
+
+  <h2>Căn phòng màu son</h2>
+  <p>Phòng của quý bà mang đúng mùi của những căn phòng như thế: phấn, nước hoa, và mùi giấy mới. Hộp son giờ được đặt trên khăn tay của viên cảnh sát: vỏ mạ vàng, thỏi son đỏ thắm, đúng màu với sắc son còn trên đôi môi đã bạc đi của bà. Lúc hấp hối, bà đã nắm lấy nó như nắm lấy một lời buộc tội. <span class="clue">Hộp son không có độc.</span></p>
+  <p>Trên bàn trang điểm, giữa các lọ phấn và hộp ghim, có một chiếc cọ lạ: hai đầu ở hai phía cán gỗ. Một đầu lông ngắn và cứng, đầu kia lông dài và mềm. Cả hai đầu đều dính son, cùng một màu đỏ ấy. <span class="clue">Cọ son hai đầu.</span></p>
+  <p>Bên bàn viết là thứ khiến viên cảnh sát trẻ đỏ mặt. Một lá thư bà viết cho một người tình bí mật, và thay cho con dấu sáp, bà niêm nó bằng một nụ hôn: dấu môi đỏ thắm in ngay dưới chữ ký. Hẳn đó là một thói quen, vì nét môi in lên giấy đều và gọn như của người đã làm vậy nhiều lần. <span class="clue">Giấy in dấu môi.</span></p>
+  <p>Thám tử đứng giữa bàn trang điểm và bàn viết một lúc lâu. Một bên là thứ bà dùng để tô môi. Một bên là thứ bà dùng môi để chạm vào.</p>
+
+  <h2>Hai người trong nhà</h2>
+  <p>Ông quản gia đã phục vụ bà hơn hai mươi năm, và đứng trước Thám tử với dáng thẳng của người hai mươi năm chưa từng đứng sai chỗ. Cả dinh thự nằm trong tay ông: từ tiệc trà, những buổi tiếp khách lớn, cho tới việc là phẳng tờ báo buổi sáng trước khi bà đọc và gửi đi thư từ của bà. Những lá thư riêng tư, ông nói, chưa bao giờ đi qua bưu điện. Chúng được trao cho người đưa thư riêng đã hẹn trước, để không lạc và không lọt vào mắt ai. Khi sự việc xảy ra, ông đang ở phòng khách, viết đơn đặt hàng thực phẩm cho tuần sau. <span class="clue">Lời khai của quản gia.</span></p>
+  <p>Cô hầu gái thì mới tới làm từ đầu tháng này. Cô lo mọi việc riêng của bà chủ: dọn phòng, chuẩn bị váy áo, chọn trang sức. Mọi đồ dùng hằng ngày trong phòng bà đều do cô giặt giũ, lau chùi. Sáng nay cô ở phòng tranh, lau bụi các khung chân dung, và không nghe thấy một tiếng động nào từ phòng bà. Cô vừa nói vừa vặn hai bàn tay vào nhau. <span class="clue">Lời khai của hầu gái.</span></p>
+  <p>Viên cảnh sát xác nhận lại một lần nữa: cả buổi sáng, ngoài hai người này, không ai vào nhà. Không khách, không người giao hàng, không ai cả. <span class="clue">Không có người thứ ba.</span></p>
+  <p>Một người đã ở đây hai mươi năm. Một người mới ở đây một tháng. Và một chất độc không ở trong son.</p>
+
+  <h2>Trên Bảng bằng chứng</h2>
+  <div class="board">
+    <p class="q">Chất độc có trên môi, nhưng bà chưa ăn gì. Vậy nó từ đâu tới?</p>
+    <p>Manh mối quan trọng nhất không phải tờ báo cáo, mà là bàn tay nắm chặt. Trong những giây cuối, quý bà đã nhận ra có gì đó không ổn với lớp son của mình, và dồn chút sức cuối cùng để giữ lấy hộp son bà dùng hôm ấy, tin rằng đó là bằng chứng. Nhưng bà đã nhầm. Hộp son sạch. Kẻ giết bà không đụng tới hộp son, mà dùng một thứ khác để đưa chất độc lên môi bà.</p>
+  </div>
+  <div class="board">
+    <p class="q">Thứ gì đã chạm vào môi bà, ngoài thỏi son?</p>
+    <p>Có hai thứ. Chiếc cọ hai đầu thì chạm vào son trước khi son chạm vào môi. Còn lá thư thì chạm thẳng vào môi.</p>
+    <p>Thám tử chọn lá thư. Bà có thói quen niêm thư gửi người tình bằng một nụ hôn. Nếu tờ giấy đã tẩm độc sẵn, chất độc sẽ dính thẳng sang môi bà, lẫn vào lớp son. Vì thế son lấy từ môi thì có độc, còn son trong hộp thì không.</p>
+    <p>Người biết thói quen ấy, người cầm thư của bà, người lo việc gửi thư, chỉ có một. Xong việc, ông quản gia chỉ cần cầm lá thư đi như thể mang đi gửi, rồi hủy nó. Không còn lại một mẩu bằng chứng nào.</p>
+  </div>
+  <div class="board">
+    <p class="q">Điều gì chứng thực được lời giải ấy?</p>
+    <p>Một người lẽ ra phải tới hôm nay, nhưng không ai thấy. Người đưa thư riêng.</p>
+    <p>Thư riêng của bà chỉ đi bằng người đưa thư hẹn trước. Người ngoài như anh ta không thể biết bà sẽ chết mà tự bỏ buổi lấy thư. Còn từ lúc cảnh sát tới, nghi phạm như ông quản gia không được phép lại gần điện thoại để hủy hẹn. Vậy chỉ có một khả năng: người đưa thư chưa bao giờ được hẹn. Ông quản gia không đặt, vì ông biết trước sẽ chẳng có lá thư nào được gửi đi.</p>
+  </div>
+
+  <h2>Nụ hôn chết người</h2>
+  <p>Viên cảnh sát trẻ nghe Thám tử nói hết mà không ghi được chữ nào vào sổ. Rồi cậu ta lật lại trang khai của ông quản gia, đọc dòng “người đưa thư riêng đã hẹn trước”, và nhìn ra cổng, nơi suốt buổi sáng không có ai tới.</p>
+  <p>Ông quản gia không phản bác. Hai mươi năm đứng đúng chỗ, và lần này ông chỉ đứng yên.</p>
+  <p>Khi Thám tử bước ra khỏi dinh thự, nắng chiều đã kéo dài những cái bóng trên mặt đường Four Crowns Street. Ở lối vào, hai quý bà ăn vận chỉnh tề đang đứng như thể tình cờ đi ngang qua: một người phe phẩy chiếc quạt, người kia mỉm cười như vừa xem hết một vở kịch hay. Thám tử nhận ra cả hai. Lần này, không ai trong số họ nằm trên sàn.</p>
+  <p>Hôm sau, báo đăng một mục với dòng tít “Học viện Hoàng gia giúp Sở Cảnh sát phá án”. Trong đó có Học viện, có Sở Cảnh sát, có cả một viên cảnh sát trẻ đầy triển vọng. Thám tử đọc tới cuối và thấy cũng chẳng sao.</p>
+</article>
+</section>
+
+<section class="band alt" id="vu2-ket-khac">
+<article>
+  <p class="label">Nếu Thám tử suy luận khác</p>
+  <h2>Độc dược hai đầu</h2>
+  <p>Nếu Thám tử chọn <span class="clue">Cọ son hai đầu</span> thay vì lá thư, câu chuyện sẽ khác: một đầu cọ dùng để chấm son, đầu kia để tán cho đều, và chỉ đầu tán được tẩm độc. Vì vậy son trong hộp vẫn sạch. Ngày nào cũng hầu bà trang điểm, cô hầu gái biết rõ từng bước, và chỉ cần mang chiếc cọ đi như thể đem lau rửa đồ trang điểm cho bà chủ là mọi dấu vết theo nước trôi đi.</p>
+  <p>Thám tử báo kết luận ấy cho viên cảnh sát. Vài hôm sau, một lá thư của Sở Cảnh sát được gửi tới văn phòng.</p>
+</article>
+</section>
+
+<section class="band file" id="vu2-ho-so">
+<div class="wrap">
+  <h2>Hồ sơ vụ án</h2>
+  <p class="note">Tên gốc tiếng Anh lấy theo nguồn tiếng Anh. Nội dung manh mối được tóm lược lại, không chép nguyên văn.</p>
+  <h3>Sáu manh mối</h3>
+  <div class="tw">
+  <table class="stack">
+    <thead><tr><th>Manh mối</th><th>Tên gốc</th><th>Tóm lược</th></tr></thead>
+    <tbody id="clues2"></tbody>
+  </table>
+  </div>
+
+  <h3>Chuỗi suy luận dẫn tới kết thật</h3>
+  <ol class="steps">
+    <li><b>Suy luận 1</b><span>Báo cáo của Học viện Hoàng gia + nạn nhân chưa ăn gì → chất độc tới từ nơi khác. Manh mối then chốt: Hộp son không có độc, bà nắm chặt nó nhưng đã nhầm.</span></li>
+    <li><b>Suy luận 2</b><span>Giấy in dấu môi → chất độc trên giấy viết thư dính sang môi. Người lợi dụng được thói quen này là ông quản gia.</span></li>
+    <li><b>Chứng thực</b><span>Lời khai của quản gia + Không có người thứ ba → người đưa thư riêng không tới, vì chưa bao giờ được hẹn.</span></li>
+  </ol>
+
+  <div class="two">
+    <div>
+      <h3>Hai kết thúc</h3>
+      <div class="tw">
+      <table class="stack">
+        <thead><tr><th>Kết thúc</th><th>Tên gốc</th><th>Hung thủ theo suy luận</th></tr></thead>
+        <tbody>
+          <tr><td>Nụ hôn chết người (kết thật)</td><td>A Fatal Kiss</td><td>Quản gia, qua giấy viết thư</td></tr>
+          <tr><td>Độc dược hai đầu</td><td>Double-Sided Poison</td><td>Hầu gái, qua chiếc cọ</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+    <div>
+      <h3>Bảng thuật ngữ</h3>
+      <div class="tw">
+      <table class="stack">
+        <thead><tr><th>Bản dịch</th><th>Gốc</th></tr></thead>
+        <tbody class="terms"></tbody>
+      </table>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="band alt" id="vu2-ghi-chu">
+<div class="wrap two">
+  <div>
+    <h2 style="font-size:clamp(30px,4vw,40px);margin:0 0 18px">Ghi chú phỏng theo</h2>
+    <p>Đây là bản phỏng theo. Sáu manh mối, lời khai của hai người làm, chuỗi suy luận và hai kết thúc bám theo các nguồn tiếng Anh. Lời thoại và lời dẫn là viết mới.</p>
+    <p><b>Chi tiết suy ra, cần người đã chơi xác nhận:</b></p>
+    <ul>
+      <li>Hai “vị khách ở lối vào” trong bước cuối của kết thật là quý bà Eleanor và Catherine. Nguồn chỉ ghi “nói chuyện với những vị khách ở lối vào”.</li>
+      <li>Trong kết khác, nguồn chỉ ghi “đọc thư của Sở Cảnh sát”, không nói nội dung lá thư, nên truyện dừng ở lúc lá thư tới.</li>
+    </ul>
+    <p><b>Chi tiết thêm vào để nối cảnh:</b> cảnh Boutique lúc đầu, phản ứng của viên cảnh sát và ông quản gia, cảnh đọc báo hôm sau. Nguồn không nêu tên nạn nhân, viên cảnh sát hay hai người làm, nên truyện để họ vô danh.</p>
+  </div>
+  <div>
+    <h2 style="font-size:clamp(30px,4vw,40px);margin:0 0 18px">Nguồn</h2>
+    <ul>
+      <li><a href="https://www.kaiden.gg/silver-palace/cases/the-scarlet-poison-2007/">Kaiden.gg: The Scarlet Poison</a>, manh mối và kết luận</li>
+      <li><a href="https://www.silverpalacemeta.com/side-quests/the-scarlet-poison">Silver Palace Meta: walkthrough</a>, các bước và điều kiện mở</li>
+      <li><a href="https://www.silverpalacemeta.com/lore/case-files">Silver Palace Meta: Case Files</a>, manh mối</li>
+      <li><a href="https://www.youtube.com/watch?v=Zej19AcGJZo&amp;t=625s">Untold Cases Part 2 (kênh Mobile Game)</a>, playthrough từ 10:25</li>
+      <li><a href="https://allthings.how/silver-palace-newspaper-guide-rewards-and-all-53-stories/">Allthings.how: Newspaper Guide</a>, mẩu tin nhận được sau vụ án</li>
+    </ul>
+  </div>
+</div>
+</section>
+</main>
+</div>
+
+<section class="band" id="chuoi">
+<div class="wrap">
+  <h2 style="font-size:clamp(30px,4vw,40px)">Chuỗi High-Society Murders</h2>
+  <div class="cases" id="cases"></div>
+</div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <p>Tác phẩm fan làm, phi thương mại, không liên kết với Elementa. Silver Palace cùng tên nhân vật, địa danh và vụ án thuộc về Elementa. Trang này theo <a href="https://silverpalace.elementagames.com/en-us/newsDetail?id=86">hướng dẫn nội dung fan của Silver Palace</a>.</p>
+    <p>Dữ kiện theo game phiên bản 1.0.</p>
+  </div>
+</footer>
+
+<script>
+{
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const clues=[
+    ['Mùi hạnh nhân đắng','Scent of Bitter Almonds','Sàn có vết lau vội cho thấy nạn nhân đã nôn. Mùi hạnh nhân đắng phảng phất trong phòng và quanh miệng, mũi nạn nhân.'],
+    ['Hai tách cà phê đã dùng','Used Coffee Cups','Hai tách đều có vết son. Tách thứ nhất có vết son bên trái quai, tách thứ hai bên phải quai.'],
+    ['Bình cà phê','Pot With Coffee','Bình của Voicepipe Café, còn khá nhiều cà phê. Cả hai tách đều được rót từ đây.'],
+    ['Sữa và đường','Milk and Sugar','Phần sữa và đường đi kèm trên bàn, hoàn toàn chưa bị đụng tới.'],
+    ['Khẩu vị cà phê đen','A Taste for Black Coffee','Theo Ginkgo, cả hai quý bà chỉ uống cà phê đen, coi thêm sữa hay đường là phí cà phê.'],
+    ['Đồng hồ ở cổ tay phải','Watch on the Right Wrist','Đồng hồ đeo ở cổ tay phải của nạn nhân. Người ta thường đeo đồng hồ ở tay không thuận.'],
+    ['Bánh ăn dở','Half-Eaten Cake','Hai miếng bánh vị hạnh nhân giống hệt nhau, mỗi miếng chỉ bị cắn đúng một miếng.']
+  ];
+  const rows=a=>a.map(r=>'<tr>'+r.map(c=>'<td>'+esc(c)+'</td>').join('')+'</tr>').join('');
+  document.getElementById('clues1').innerHTML=rows(clues);
+  const clues2=[
+    ['Hộp son không có độc','Untainted Lipstick Box','Hộp son nạn nhân nắm chặt, cùng màu với son trên môi. Học viện Hoàng gia xác nhận cả vỏ lẫn thỏi son đều không có độc.'],
+    ['Giấy in dấu môi','Paper With a Lip Print','Thư nạn nhân viết cho một người tình bí mật, niêm bằng dấu môi đỏ thắm.'],
+    ['Cọ son hai đầu','Lipstick-Stained Brush','Cọ trang điểm hai đầu, một đầu lông ngắn cứng, một đầu lông dài mềm. Cả hai đầu dính son cùng màu.'],
+    ['Lời khai của quản gia','The Butler\'s Particulars','Phục vụ hơn hai mươi năm, lo toàn bộ việc nhà, kể cả là báo và gửi thư. Thư riêng chỉ giao cho người đưa thư riêng hẹn trước. Lúc sự việc xảy ra đang ở phòng khách viết đơn đặt hàng thực phẩm.'],
+    ['Lời khai của hầu gái','The Maid\'s Particulars','Mới vào làm từ đầu tháng, lo việc riêng của bà chủ và giặt giũ, lau chùi mọi đồ dùng trong phòng. Lúc sự việc xảy ra đang lau tranh ở phòng tranh, không nghe thấy gì.'],
+    ['Không có người thứ ba','Absence of a Third Party','Hôm đó chỉ có quản gia và hầu gái trong nhà. Cả buổi sáng không ai khác vào, trừ cảnh sát tới sau.']
+  ];
+  document.getElementById('clues2').innerHTML=rows(clues2);
+  const terms=[
+    ['Bảng bằng chứng','Evidence Board'],['Suy luận','Deduction'],['Kết thật','True Ending'],['Vụ án chưa kể','Untold Case'],
+    ['Thám tử','the Detective'],['Thuận tay trái','Southpaw / left-handed'],['Quý bà','Lady'],
+    ['Học viện Hoàng gia','Royal Academy'],['Sở Cảnh sát','Constabulary'],['Người đưa thư riêng','Private courier']
+  ];
+  document.querySelectorAll('.terms').forEach(t=>t.innerHTML=rows(terms));
+  const cases=[
+    ['vu-1','Vụ I · Một bình, hai số phận','One Pot, Parted Fates · Voicepipe Café, Riverside'],
+    ['vu-2','Vụ II · Độc dược đỏ thắm','The Scarlet Poison · Boutique, Four Crowns Street'],
+    ['','Vụ III · Dạ tiệc rùng rợn','The Macabre Soirée · Toroid Spine, Four Crowns Street · Sắp viết']
+  ];
+  const draw=cur=>{
+    document.getElementById('cases').innerHTML=cases.map(c=>c[0]
+      ?'<a class="case'+(c[0]===cur?' on':'')+'" href="#'+c[0]+'"><h3>'+esc(c[1])+'</h3><p>'+esc(c[2])+(c[0]===cur?' · Đang đọc':'')+'</p></a>'
+      :'<div class="case"><h3>'+esc(c[1])+'</h3><p>'+esc(c[2])+'</p></div>').join('');
+    document.getElementById('tabs').innerHTML=cases.filter(c=>c[0]).map((c,i)=>'<a href="#'+c[0]+'"'+(c[0]===cur?' aria-current="page"':'')+'>Vụ '+['I','II','III'][i]+'</a>').join('');
+  };
+  const route=()=>{
+    const h=location.hash.slice(1);
+    const m=h.match(/^vu-?(\d)/);
+    let id=m?'vu-'+m[1]:'vu-1';
+    if(!document.getElementById(id)) id='vu-1';
+    document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id===id));
+    draw(id);
+    const t=h&&h!==id?document.getElementById(h):null;
+    if(t) t.scrollIntoView(); else if(m) window.scrollTo(0,0);
+  };
+  addEventListener('hashchange',route);
+  route();
+}
+</script>
+</body>
+</html>

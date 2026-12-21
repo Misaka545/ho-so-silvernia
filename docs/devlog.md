@@ -1,0 +1,565 @@
+# Dev log: nguồn và ghi chú biên soạn
+
+Ghi chú nội bộ của dự án, không hiển thị trên trang. Mỗi vụ ghi lại phần nào đã đối chiếu với nguồn, phần nào còn thiếu nguồn và phần nào viết thêm. Danh sách nguồn nằm ở [source.md](../source.md).
+
+## Cách làm
+
+- Lời thoại trong game được đọc từ video playthrough "Untold Cases Part 2" (kênh Mobile Game trên YouTube). Phụ đề nằm khoảng 80–90% chiều cao khung hình; chữ dẫn truyện trong cảnh kết nằm ở giữa màn hình.
+- Manh mối, bảng suy luận và tóm tắt sự thật lấy từ SilverPalace.life (bản tiếng Anh); ảnh Bảng bằng chứng và biểu tượng manh mối lấy từ Kaiden.gg.
+- Bản tiếng Trung chỉ dùng để đối chiếu nghĩa tên gọi, không đưa chữ Trung vào dự án.
+- Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn. Phần nào video bỏ qua thì ghi vào mục "Chưa có nguồn xác nhận" thay vì tự viết thêm.
+
+## Thứ tự đọc
+
+Từ ngày 21.12.2026, các vụ được chia theo từng mục lớn trong game và mỗi mục đánh số riêng từ 01: Vụ án chính (Main Cases), Kỳ án bên lề (Untold Cases), Suy luận kỳ thú (Curious Deduction), Chuyện xưa (Old Tales). Thứ tự trong mỗi mục theo mã vụ trên Kaiden.gg, trùng với thứ tự trên Bảng bằng chứng và trên SilverPalace.life: Main Cases 1001 trở đi, Untold Cases 2001–2018, Curious Deduction 3001, Old Tales 4001–4003. Khi game mở rộng, vụ mới được thêm vào cuối mục của nó, hoặc thành mục mới, mà không đổi số của các vụ đã có.
+
+Riêng mục Vụ án chính đi theo cấu trúc trong game: mạch truyện chính chia theo Hồi (Act) và Cảnh (Scene), nên mỗi hồ sơ của mục là một Hồi, số lớn là số Hồi, dòng nhỏ ghi “Hồi I · Cảnh I–III”, và trong truyện mỗi Cảnh mở đầu bằng một dòng “Cảnh II · Case File” (tên Cảnh lấy theo tên nhiệm vụ trong game). Hồ sơ của mỗi Hồi mang tên vụ trên Bảng bằng chứng mở ra trong Hồi ấy (mã 1001–1006 trên Kaiden.gg).
+
+Mỗi vụ có hai khóa cố định: đường dẫn trên trang lấy từ tên tiếng Anh (vd. `#lorins-troubles`), và mã vụ trên Kaiden.gg dùng để đặt tên ảnh (`board-2001.webp`, `clue-2001-...webp`). Số thứ tự trong mục được tính từ danh sách `collections` trong `src/data/cases.js`, không ghi tay. Đường dẫn cũ dạng `#vu-N` vẫn mở đúng vụ.
+
+Một vài vụ ở các mục khác nhau nối tiếp nhau về cốt truyện:
+
+- The Resurrection Mystery (Suy luận kỳ thú 01) mở ra hai nhiệm vụ nối tiếp là Out of the Downpour (Kỳ án bên lề 05) và Between Meals (Kỳ án bên lề 06); Out of the Downpour dùng lại các nhân vật của vụ này.
+- Legend of the Werehound (Chuyện xưa 01) mở đầu bằng chính câu hỏi về chó sói người còn bỏ ngỏ ở cuối Between Meals.
+- Hai chuỗi Án mạng giới thượng lưu (Kỳ án bên lề 03, 07, 08) và hội Red Herring (Kỳ án bên lề 02, 11) nằm xen kẽ với các vụ khác, đúng như trong game; vụ thuộc một chuỗi thì ghi tên chuỗi bên cạnh.
+
+Tên trên Bảng bằng chứng trong game khác Kaiden.gg ở hai vụ: Kith, Kin, and Craftsmanship (Kaiden.gg: House of the Artisan) và Where There's a Will (Kaiden.gg: The Immaterial Bludgeon).
+
+Các dòng trong Nhật ký giữ số của lúc viết. Trước lần đánh số lại đầu tiên (21.12.2026): I→III, II→IX, III→X, IV→II, V→XIII, VI→I, VII→IV, VIII→VI, IX→VII, X→XI, XI→XII, XII→XIV, XIII→XV, XIV→XVI, XV→XVII, XVI→XVIII, XVII→XIX, XVIII→XX, XIX→V, XX→VIII. Thứ tự đọc chung I–XXII sau đó ứng với: I = Kỳ án bên lề 01, II = Kỳ án bên lề 02, III = Kỳ án bên lề 03, IV = Kỳ án bên lề 04, V = Suy luận kỳ thú 01, VI = Kỳ án bên lề 05, VII = Kỳ án bên lề 06, VIII = Chuyện xưa 01, IX = Kỳ án bên lề 07, X = Kỳ án bên lề 08, XI = Kỳ án bên lề 09, XII = Kỳ án bên lề 10, XIII = Kỳ án bên lề 11, XIV = Kỳ án bên lề 12, XV = Kỳ án bên lề 13, XVI = Kỳ án bên lề 14, XVII = Kỳ án bên lề 15, XVIII = Kỳ án bên lề 16, XIX = Kỳ án bên lề 17, XX = Kỳ án bên lề 18, XXI = Chuyện xưa 02, XXII = Chuyện xưa 03.
+
+## Vụ án chính 01: Vụ tro tàn vô danh (The Nameless Ashes Case)
+
+Vụ đầu tiên của mục Main Cases (Vụ án chính), chương I “Burned to Cinders”, mã 1001 trên Kaiden.gg. Khác các vụ phụ, vụ này không có bảng suy luận, thẻ manh mối hay ảnh Bảng bằng chứng trên SilverPalace.life lẫn Kaiden.gg; cả hai chỉ có đoạn giới thiệu (vụ án Chánh thanh tra trao cho, tạm gọi là “The Nameless Ashes Case”; nhiều nạn nhân bị thiêu thành than trong một tòa nhà bỏ hoang ở ngoại ô; chưa ai nhận diện được). Hồ sơ này là Hồi I: Cảnh I The Return (tới hết trận người sói), Cảnh II Case File (tới hết phần phỏng vấn trợ lý), Cảnh III Assistant (từ Voicepipe Café); ranh giới Cảnh đối chiếu theo tên nhiệm vụ đang theo dõi ở góc màn hình trong video. Vụ mở ra ở The Return và Case File, nhắc lại ở Assistant, khi Grimm chết “giống hệt những xác trong Vụ tro tàn vô danh”. Các vụ 1002–1006 cùng chương xảy ra xen trong mạch truyện chính: The Stolen Silver Mystery mở ở Assistant và giải ở Farewell (Act VI); Case of the Journalist's Death ở Act II; Theft at the Royal Bank ở Going Deeper (Act III); Case of the Rising Detective's Death và Cinderellas Case ở Lion's Den và Off the Rails (Act IV–V). Theo danh sách nhiệm vụ trên SilverPalace.life.
+
+**Đã đối chiếu.** Đối chiếu với video “Silver Palace 1.0 - Act 1: The Return” của kênh Arie seventline (trọn Act I, 1:09:50), dùng bản chép lời tiếng Anh tự động của YouTube và đọc phụ đề trong game ở các đoạn then chốt (tên người nói, địa danh): viên đạn có dấu hiệu là manh mối cuối cùng của vụ khinh khí cầu, Hoàng gia đã thôi điều tra; lời than về Sở Cảnh sát và đạo luật an ninh của nữ hoàng quá cố; biệt danh “kẻ mang xui” của vụ khinh khí cầu; ly rượu miễn phí ở Memoir Bar; lời Lorin về Sở Cảnh sát do quân đội lập ra; con người sói ở lễ hội; tên vụ do Sở Cảnh sát đặt; nội dung hồ sơ (mấy tháng trước, nhà bỏ hoang ở ngoại ô, người dân thấy khói báo tin giữa đêm, Lorin còn tăng ca); toàn bộ phần dựng lại hiện trường trong cung điện ký ức (ngoại ô High Peers, mái cao, nhà kho, sắt chảy với các con số 600 và 1.500 độ, thi thể ngồi dồn sát, vết khắc sâu hơn 3 mm trùng dấu hiệu trên viên đạn, mảnh Reactor, không ai dập lửa, lớp tro “trông không đúng”); câu “Sẽ ổn thôi” của Munin (người nói ghi “Munin | Partner”); quy tắc nhóm hai người và các yêu cầu với trợ lý; cậu bé đường phố tặng quà; băng côn đồ trong hẻm; cái cây héo và trò thi suy luận ai thua tưới cây; giấc mơ mê cung, lời hứa sẽ tìm thấy Munin, nhà kho cháy và câu “có người đã thoát khỏi đám cháy”; ba ứng viên (bảng tên “MISS Maid 49”, các câu hỏi đánh vần và pha trà; Red Rose giả làm thư ký, Reactor giấu dạng trang sức, đai súng, vũ khí giấu kín; Ashley lau cửa sổ, tay băng có vết chai, váy sờn, câu hỏi về tập hồ sơ 100 trang, câu “cô gái vô dụng ở Gravelkin” của Lorin); Voicepipe Café, tin về nữ hoàng mới, tể tướng thôi nhiếp chính, UMI; Grimm và lời cảnh báo với Ashley; câu đố Bí ẩn bạc bị trộm; trà mặn của Alf giống trà của Munin; ba giả thuyết của Thám tử; tin Grimm chết.
+
+**Chưa có nguồn xác nhận.**
+
+- Vụ không có thẻ manh mối chính thức. Tám manh mối trong truyện do dự án đặt tên theo các câu suy luận của Thám tử trong cung điện ký ức và trong giấc mơ (tên tiếng Anh “Case File”, “Traces in the Ashes” lấy từ tên nhiệm vụ và mục tiêu nhiệm vụ; các tên còn lại do dự án đặt). Ảnh manh mối là khung hình cắt từ video playthrough, đã bỏ phụ đề và giao diện. Các ảnh có nhân vật chính (Hồ sơ vụ án, Nhà kho bỏ hoang, Sắt chảy, Mảnh Reactor) lấy từ bản chơi nhân vật chính nữ của kênh Segiri; các ảnh còn lại không có nhân vật chính, lấy từ video của kênh Arie seventline. Ảnh bảng dựng từ ảnh vụ trong danh sách Main Cases của SilverPalace.life (SwitchCaseMain_1001), đặt trên nền là chính ảnh ấy làm mờ.
+- Câu thoại chỉ nói lớp tro “trông không đúng”. Chi tiết dấu chân trên tro hướng về phía cửa lấy từ hình ảnh trong video (mục tiêu nhiệm vụ ghi “Investigate the traces in the ashes”), không có lời thoại nói thẳng.
+- Trong giấc mơ, không rõ câu “có người đã thoát khỏi đám cháy” là suy luận từ dấu chân hay từ hình ảnh Hugin bước qua cánh cửa; truyện nối hai chi tiết, vì chúng đi liền nhau trong video. Không rõ những bóng hình trong mê cung là gì (mục tiêu nhiệm vụ nhắc “Waxghoul”), truyện không gọi tên.
+- Nhân vật chính là cặp chị em Munin (chị) và Hugin (em trai); người chơi chọn một người làm Thám tử, người kia là cộng sự đã mất. Truyện viết theo bản nhân vật chính nữ: Thám tử là Munin, người đã mất là Hugin. Trong video, người chơi tự đặt tên cho cả hai (nhãn “Detective” và “Partner”), nên tên Munin/Hugin theo xác nhận của người dùng, chưa đối chiếu trên màn hình.
+- Không rõ tên người pha chế ở Memoir Bar, tên cậu bé đường phố và tên nữ hoàng (bản chép lời tự động nghe không chắc), truyện không ghi tên.
+- Vụ chưa có lời giải trong Act I. Phần kết “Hồ sơ còn để ngỏ” là do dự án đặt, chỉ tóm tắt những gì đã biết; sẽ cập nhật khi viết tới các vụ sau trong chương.
+
+**Phần viết thêm.** Vài câu nối đoạn, tên các phần và tên phần kết. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Vụ án chính 02: Cái chết của phóng viên (Case of the Journalist's Death)
+
+Hồi II của chương I “Burned to Cinders”, mã 1003 trên Kaiden.gg. Ba Cảnh: Crime (từ lúc tới hiện trường tới khi bàn câu đố bạc bị trộm), Constabulary (đột nhập Sở Cảnh sát, đấu với Rex), All Becomes Clear (phòng khám, khám nghiệm, suy luận, tìm thấy cuốn sổ của Grimm). Vụ 1002 (Bí ẩn bạc bị trộm) mở ở Hồi I nhưng tới Hồi VI mới giải, nên số thứ tự trong mục theo Hồi chứ không theo mã.
+
+**Đã đối chiếu.** Lời thoại đối chiếu hai bản playthrough trọn vẹn, dùng bản chép lời tiếng Anh tự động của YouTube và đọc phụ đề trong game ở các chỗ cần tên riêng: video “Silver Palace 1.0 - Full Game Playthrough (Female MC)” của kênh Segiri (đoạn Chapter 1 Act 2) và video “Silver Palace 1.0 - Act 2: The Dead” của kênh Arie seventline (trọn Act II, 1:10:42). Bản Segiri cắt mất đoạn lẻn vào Sở Cảnh sát lúc 1:53:40; đoạn ấy lấy theo bản Arie (21:25–27:15): Lorin cố ý than với Rex về cửa sổ tầng một phía đông bị dột, Munin vào qua đó, Ashley canh ngoài. Tên riêng đọc trên phụ đề: Firtho (Doctor), Pixy (Paperboy), ngã tư Dayfair Way. Điểm kết của Hồi theo bản Arie: video Act III mở bằng thẻ tiêu đề “Act III” ngay sau câu Thám tử tìm thấy cuốn sổ, nên phần đọc sổ (ba tấm ảnh, tên vụ Cinderella) thuộc Hồi III; mốc chương “Chapter 1 Act 3” của bản Segiri (2:39:50) đặt muộn hơn thực tế. Ranh giới Cảnh đối chiếu theo tên nhiệm vụ ở góc màn hình bản Segiri: “Constabulary · Go to the constabulary” lúc 1:53:20, “All Becomes Clear · Enter the clinic” lúc 2:01:40 và “Deduce Grimm's Death” lúc 2:18:20, “Going Deeper · Go to Felix Ln.” lúc 2:36:10 (phần Felix Lane thuộc Hồi III). Mười manh mối, bốn bước suy luận và câu kết thật lấy theo trang vụ trên SilverPalace.life; ảnh bảng, ảnh manh mối và ảnh kết là ảnh trong game từ trang ấy.
+
+**Chưa có nguồn xác nhận.**
+
+- Ranh giới giữa Cảnh I và Cảnh II không thấy trên màn hình (đoạn ấy toàn hội thoại); truyện đặt Cảnh II bắt đầu khi Thám tử quyết định tới Sở Cảnh sát, vì nhiệm vụ “Go to the constabulary” hiện ngay sau đó.
+- Câu nhận xét “mạnh nhưng vũ khí nặng cản chân” cuối trận đấu với Rex không thấy tên người nói trên phụ đề ở cả hai bản; người dùng xác nhận đó là lời nhân vật chính nói với Rex, truyện ghi theo đó.
+- Trước khi Pixy thở phào, Thám tử chỉ đáp một tiếng ngập ngừng (“Well…”), không rõ có ngầm báo gì; truyện kể đúng như vậy.
+- Thẻ “Cái xác cháy đen” ghi xác không mang dấu hiệu của The Purists; truyện gọi là dấu khắc từng thấy trên các xác vô danh, vì tên The Purists chưa xuất hiện trong lời thoại tới lúc này.
+- Tên phần kết “Màn kịch trong con hẻm” do dự án đặt; không tìm thấy tên kết trong game. Trang vụ còn một cảnh minh họa cho kết luận tạm ở bước 2 (người phụ nữ thiêu Grimm), truyện không dùng.
+
+**Phần viết thêm.** Vài câu nối đoạn, tên các phần. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Vụ án chính 03: Vụ trộm Ngân hàng Hoàng gia (Theft at the Royal Bank)
+
+Hồi III của chương I, mã 1004 trên Kaiden.gg. Ba Cảnh: Going Deeper (đọc sổ của Grimm, tiệm bánh phố Felix, Ngân hàng Hoàng gia, bắt Boulden), Trust (một ngày ở phố Four Crowns, Munin ngất, phòng khám Firtho), Gambit (bệnh viện Skea, cái chết của Rome, phép thử chiếc giày). Vụ ngân hàng khép lại ở giữa Hồi, nên hai Cảnh sau nằm trong trường `after` (phần truyện sau phần kết); trang đọc hiển thị chúng sau phần kết, trước Manh mối.
+
+**Đã đối chiếu.** Lời thoại theo video “Silver Palace 1.0 - Act 3: Going Deeper” của kênh Arie seventline (trọn Act III, 1:46:20, mở bằng thẻ tiêu đề “Act III”), đối chiếu với đoạn tương ứng trong bản nhân vật nữ của kênh Segiri (khoảng 2:36:00–4:09:00) ở những chỗ có thể khác theo giới tính hoặc lựa chọn. Ranh giới Cảnh theo tên nhiệm vụ ở góc màn hình bản Arie: “Going Deeper · Try to meet with Boulden” lúc 25:00, “Trust · Ride the carriage to its destination” lúc 45:00, “Gambit · Go to Skea Private Hospital” lúc 1:18:40. Năm manh mối, hai bước suy luận và cảnh kết lấy theo trang vụ trên SilverPalace.life (tên Daniel Boulden, con trai Jerry, Siêu trộm Picatrix theo trang ấy).
+
+Hai bản khác nhau ở hai chỗ do lựa chọn của người chơi, truyện theo bản nhân vật nữ: ở tiệm hoa, Thám tử tả Ashley “tốt bụng, biết cảm thông” (bản Arie: “không bao giờ bỏ cuộc”); trước phép thử chiếc giày, bản Segiri có thêm đoạn loại trừ lời gã côn đồ và quần áo sang trọng.
+
+**Chưa có nguồn xác nhận.**
+
+- Câu “Switched to a more suitable weapon” sau khi bắt Boulden không rõ ai nói; truyện hiểu là Rex đã đổi vũ khí (nối với lời Munin nhận xét ở Hồi II), chưa đối chiếu trên khung hình.
+- Câu “It takes quite a detective to elicit a grateful nod from that stone-faced fellow” được hiểu là lời Lorin; chưa đối chiếu tên người nói.
+- Đoạn sau trận đánh ở bệnh viện (“Did you lead her here?…”) bản chép lời gộp lời nhiều người; truyện kể gián tiếp, không gán chắc câu nào cho ai.
+- Tên cửa hiệu quần áo (bản chép lời ghi “Sul”), mẫu ngựa cũ sẽ đem phá dỡ ở phố nào, tên cô gái bán hoa (“Bry”) nghe chưa chắc; truyện bỏ tên cửa hiệu và tên phố, giữ tên Bry.
+- Chi tiết “tóc xanh, như tóc Ashley” suy từ câu “Blue hair? Huh?” và hình Ashley trong game; lời của nhân viên tiệm giày bị bản chép lời cắt mất một đoạn.
+- Tên phần kết “Lá thư giả danh” do dự án đặt; trang vụ chỉ có cảnh kết không tên.
+
+**Phần viết thêm.** Vài câu nối đoạn, tên các phần. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Vụ án chính 04: Cái chết của thám tử đang lên (Case of the Rising Detective's Death)
+
+Hồi IV của chương I, mã 1005 trên Kaiden.gg. Bốn Cảnh: Informant (vũ hội đêm hạ chí, Red Rose kể về Ashley), Lion's Den (khu Bridgehead, văn phòng bí mật của Evan King, gặp Vorch), All Aboard (xưởng United Momentum Works, đột nhập theo đường hàng hóa, cứu Emily), Off the Rails (bến cảng Bridgehead, Ashley rời đi, giấc mơ ván cờ). Vụ khép lại ở giữa Cảnh Lion's Den; phần sau nằm trong trường `after`.
+
+**Đã đối chiếu.** Lời thoại theo video “Silver Palace 1.0 - Act 4: All Aboard” của kênh Arie seventline (trọn Act IV, 1:48:37), đối chiếu với đoạn Act IV trong bản nhân vật nữ của kênh Segiri (từ mốc 7:37:14; đoạn vũ hội nằm sớm hơn, khoảng 4:12:00–4:31:00, trước các nhiệm vụ phụ). Ranh giới Cảnh theo tên nhiệm vụ ở góc màn hình bản Arie: “Informant” tới khoảng 21:50, “Lion's Den” từ khoảng 23:00, “All Aboard” lúc 56:30, “Off the Rails · Investigate the crates” lúc 1:46:40. Sáu manh mối, ba bước suy luận và cảnh kết lấy theo trang vụ trên SilverPalace.life. Chỗ khác theo giới tính, truyện theo bản Segiri: người phụ nữ bán hàng gọi Thám tử là “quý cô” (bản Arie: “quý ông”); Ashley vẫn gọi Thám tử là hoàng tử ở cả hai bản.
+
+**Chưa có nguồn xác nhận.**
+
+- Người đối diện trong giấc mơ ván cờ cuối Hồi: phụ đề ở cả hai bản không ghi tên người nói, nên truyện không gọi tên.
+- Đoạn ngắn sau cuộc gặp Vorch (“Midnight shall soon strike… You will stay with me to the end, right?”) không rõ ai nói và ở đâu; truyện bỏ.
+- Người phụ nữ “làm thư ký” ngồi ghế đá ngoài xưởng và người tắt chuông báo động giúp Thám tử được hiểu là một người (“We met less than a day ago… you look different”); game chưa nêu tên.
+- Lá thư trên bàn King: truyện hiểu là thư cầu cứu của Rome, kèm thư trả lời King chưa gửi (“Evidently, Mr. King never got around to sending this”); chưa đối chiếu khung hình.
+- Mối nối giữa vết thương ở tay của Evan King và đinh phẫu thuật trong bộ hài cốt ở màn chết giả của Grimm (Vụ án chính 02) là suy luận của Thám tử trong game, game chưa xác nhận thi thể ấy là của King.
+- Tên người phụ nữ bán hàng rong (bản chép lời ghi “Miss Luga”) và người gác tháp (“Phil”) nghe chưa chắc; truyện bỏ cả hai tên.
+- Tên phần kết “Người duy nhất bỏ trốn” do dự án đặt.
+
+**Phần viết thêm.** Vài câu nối đoạn, tên các phần. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Kỳ án bên lề 01: Rắc rối của Lorin (Lorin's Troubles)
+
+**Đã đối chiếu.** Đối chiếu với playthrough nhiệm vụ “A Terrible Role Model” (kênh Mobile Game): Lorin ngủ gục ở bàn, chính ông gọi Thám tử quay lại Silvernia; găng đấm bốc sờn rách; cốc cà phê còn bốc hơi; chồng hồ sơ có ghi chú và chữ ký của Lorin; Thám tử lần theo đơn khiếu nại, đuổi theo và đánh bại bộ ba côn đồ; nửa huy hiệu Trường Luyện kim; bức graffiti và chữ ký “Silverfist”; các câu suy luận trên bảng (chữ S và R quen thuộc); câu cuối định tìm lại đám côn đồ.
+
+**Chưa có nguồn xác nhận.**
+
+- Video bỏ qua đoạn gặp viên cảnh sát lúc đầu nhiệm vụ (0:00–0:22).
+- Vụ chỉ có một cái kết, không có tên kết; tiêu đề “Sự thật sau rắc rối” là do dự án đặt.
+- Thẻ “Vết thương của Lorin” nhắc tới người sói, liên quan tới vụ Legend of the Werehound; truyện chưa giải thích thêm.
+
+**Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Kỳ án bên lề 02: Cái chết của nhà văn (Death of a Writer)
+
+**Đã đối chiếu.** Đối chiếu với playthrough từ 0:00 đến 6:15: người dẫn trò rao “một căn phòng, một thi thể, hai nghi phạm”; Thám tử hỏi về án mạng ở khách sạn Viola Tricolor; Sổ tay vụ án (biên bản khám nghiệm, nhiệm vụ của Thám tử, ghi chú về lần đầu hội tổ chức sự kiện); ma-nơ-canh gỗ thay thi thể; nhân viên khách sạn lúng túng; đèn soi thấy dấu giày ở mặt trong khung giường; mở khóa cánh cửa trong phòng; “Nhật ký của người chết” cùng dòng góp ý về tựa đề và lời Thám tử chê đạo cụ làm ẩu; các câu suy luận trên bảng; câu hỏi của người dẫn trò ở cuối. Chuỗi hai vụ theo SilverPalace.life: Death of a Writer mở Death of an Artist, cả hai đều là thử thách hằng tháng của hội Red Herring.
+
+**Chưa có nguồn xác nhận.**
+
+- Video bỏ qua phần hỏi chuyện nhân chứng, người phục vụ và hai nghi phạm. Lời khai trong truyện lấy từ nội dung thẻ manh mối trên SilverPalace.life, không viết thêm lời thoại.
+- Theo danh sách bước của nhiệm vụ, cuối cùng Thám tử báo đáp án cho một viên cảnh sát; video không cho thấy đoạn này nên truyện không viết.
+- Nhân vật trong vụ (nhà văn, vệ sĩ, cô người yêu) không có tên trong nguồn.
+
+**Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn. Tên hội giữ nguyên “Red Herring” (nghĩa: mồi nhử đánh lạc hướng).
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Kỳ án bên lề 03: Cùng bình, khác phận (One Pot, Parted Fates)
+
+**Đã đối chiếu.** Đối chiếu với playthrough: Thám tử nhận ra ngay từ đầu “nạn nhân” còn thở và vẫn tỉnh; người bạn đi cùng là người kể chuyện nạn nhân nôn; sau lời giải, Eleanor ngồi dậy chỉnh lại váy áo; sau đó Thám tử nói chuyện với hai quý bà trước cửa quán. Người chơi cũng đã xác nhận phần kết là màn kịch dàn dựng.
+
+**Phần viết thêm.** Chỉ thêm vài câu tả cảnh và nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn. Video bỏ qua đoạn hội thoại trước cửa quán nên truyện không viết nội dung cuộc trò chuyện ấy.
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Kỳ án bên lề 04: Nhân danh tình yêu (In the Name of Love)
+
+**Đã đối chiếu.** Đối chiếu với playthrough riêng của vụ: người đàn ông bồn chồn sợ báo cảnh sát; căn hộ có phòng ngoài thông vào phòng ngủ nhỏ; lò sưởi còn ấm; dấu hiệu ngộ độc khí than; máy Glacies Reactor ở góc phòng; cửa sổ chưa mở; ống khói đóng; mảnh dẹt màu xanh lục trong tro; giọt sáp trên gạch; các câu suy luận trên bảng; tên người em gái là Marsha. Kết thật đối chiếu với video Untold Cases Part 1 (0:00–0:51): miếng gảy đàn rơi trong ống khói, cháy ra mùi long não như băng phiến.
+
+**Chưa có nguồn xác nhận.**
+
+- Video không cho biết người đàn ông bồn chồn ở đầu vụ là ai, cũng không có tên người anh và chàng hôn phu.
+- Lời thoại trong video nói lò sưởi nhỏ ở phòng ngoài, còn thẻ “Closed Flue” ghi lò sưởi phòng ngủ; truyện không nói rõ lò nằm ở phòng nào.
+- Đoạn nói chuyện với Marsha (2:55) và với chàng hôn phu sau lời giải không có lời thoại trong video.
+
+**Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Kỳ án bên lề 05: Từ trong cơn mưa (Out of the Downpour)
+
+**Đã đối chiếu.** Đối chiếu với playthrough riêng của vụ: Lorin than chuyện giấy tờ; lá thư của phu nhân Maria về hồn ma ở dinh thự nhà Williams; Sidney nói phu nhân ở lì trong phòng làm việc; lời phu nhân và Thám tử khi gặp nhau; tờ báo dính nước, cửa sổ đóng, bàn sạch; áo choàng thêu diên vĩ bọc dao găm khắc E. W.; dấu đất không phải của Thám tử; Sidney thấy bóng đen, phu nhân nghe giọng đàn ông; các câu suy luận trên bảng; gia huấn nhà Williams có tên Edgar và Madeline; câu hỏi về Nam tước và Nữ hoàng Mary; lời chào cuối.
+
+**Chưa có nguồn xác nhận.**
+
+- Vụ này nối tiếp The Resurrection Mystery (Suy luận kỳ thú 01, mục Curious Deduction). Truyện chỉ nhắc “thảm kịch của Howard” và “đám cháy” như thẻ manh mối, không kể lại vụ trước.
+- Video bỏ qua lời thoại khi hỏi Sidney (3:45); lời khai trong truyện lấy từ thẻ manh mối.
+- Vụ chỉ có một cái kết, không có tên kết; tiêu đề “Trở về trong đêm mưa” là do dự án đặt.
+
+**Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Kỳ án bên lề 06: Giữa hai bữa ăn (Between Meals)
+
+**Đã đối chiếu.** Đối chiếu với playthrough của kênh Sneaky Crayon: viên cảnh sát trẻ bối rối (một con chó chết, một người đàn ông không nói được, một chiếc bánh mì); chủ con chó quá đau lòng, người đầy vết cắn; chẳng ai quanh đó ưa hai kẻ ấy; tờ cáo thị “chó hoang hay chó sói người”; các câu suy luận trên bảng (vết cắn là của chính con chó; chiếc bánh có nhân nhưng nhân nằm chỗ khác; miếng thịt từ đó mà ra). Manh mối, kết và tóm tắt sự thật lấy từ SilverPalace.life.
+
+**Chưa có nguồn xác nhận.**
+
+- Không rõ dân quanh đó cụ thể là ai đã đầu độc con chó; nguồn chỉ nói “cư dân quanh đó”.
+- Câu “Thám tử muốn hỏi viên cảnh sát về chó sói người” không có phần trả lời trong video của vụ này; câu trả lời nằm ở đầu Chuyện xưa 01 (Legend of the Werehound).
+- “Chứng hóa thú” là cách dịch tạm cho Theriomania, liên quan tới vụ Legend of the Werehound.
+
+**Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Kỳ án bên lề 07: Chất độc màu son (The Scarlet Poison)
+
+**Đã đối chiếu.** Đối chiếu với playthrough: viên cảnh sát định tới văn phòng tìm Thám tử thì gặp ngoài phố; nạn nhân đi từ chỗ khác trong phòng tới bàn trang điểm rồi mới gục; trong kết khác, cô hầu gái bị tạm giữ và kết quả xét nghiệm cho thấy cây cọ không có độc; sau kết thật, hôm sau có một vị khách không báo trước và báo đăng tin Học viện Hoàng gia giúp Sở Cảnh sát phá án. Người chơi xác nhận vị khách ấy là Eleanor.
+
+**Chưa có nguồn xác nhận.**
+
+- Video bỏ qua đoạn hội thoại với Eleanor hôm sau, nên truyện không viết hai người nói gì với nhau, cũng không nói rõ ai trong nhà tham gia vở kịch.
+
+**Phần viết thêm.** Chỉ thêm vài câu tả cảnh và nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn. Nguồn không nêu tên viên cảnh sát, ông quản gia hay cô hầu gái.
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Kỳ án bên lề 08: Dạ tiệc rùng rợn (The Macabre Soirée)
+
+**Đã đối chiếu.** Đối chiếu với playthrough từ 15:25 đến 24:55: cô hầu gái ở lối vào lo bà chủ bị chính bạn mình giết; phòng làm việc ấm, lò không còn cháy nhưng vẫn tỏa hơi ấm, nhiều tro; lọ thuốc hen rỗng, nhãn dặn uống đúng giờ và pha loãng; cốc còn chút đồ uống, hơi nước đọng ngoài thành; khăn choàng vứt hờ; lò sưởi phòng ăn sạch tro; đồ ăn, đồ uống như nhau, thiếu một cốc; lịch để bàn ghi lời mời Catherine. Sau lời giải thứ nhất, Catherine vùng khỏi viên cảnh sát, uống cạn một cốc và nhai hết đá. Thám tử xem lại lọ thuốc (bột tinh thể dưới đáy), bàn có bút mực nhưng không có giấy, vết bụi của giấy tờ và cuốn sổ; viên cảnh sát gỡ dây chắn phòng ngủ; trong phòng ngủ có đơn thuốc mười ngày, hướng dẫn cấm uống khi có kết tủa, cuốn sổ hằn chữ “chia tài sản”, “chuyển giao”, “Catherine”, “Oliver”. Cơ chế axit trung hòa thuốc kiềm tạo kết tủa, quá liều ở lần uống cuối. Kết thật: Catherine và cô hầu gái chạy lên cứu nữ bá tước, cảnh sát bắt Oliver, sau đó Thám tử hỏi Eleanor đã tỉnh rằng thuốc giải có tác dụng không. Kết khác (theo bảng trong video): vị đắng làm bà phấn khích, lên cơn hen và ngạt thở.
+
+**Chưa có nguồn xác nhận.**
+
+- Video bỏ qua cuộc nói chuyện với viên cảnh sát phụ trách lúc mới tới, nên truyện chỉ ghi điều có trên Bảng bằng chứng: Catherine là nghi phạm chính và nói mình chỉ dựng trò chơi.
+- Video không cho thấy ai cho nữ bá tước dùng thuốc giải, cũng không cho thấy câu trả lời của bà; truyện không viết thêm.
+- SilverPalace.life ghi tóm tắt sự thật là nữ bá tước đã chết, còn trong game có bước “nói chuyện với Eleanor đã tỉnh” và câu hỏi về thuốc giải. Truyện theo diễn biến trong game.
+- Tóm tắt trên SilverPalace.life nói Catherine đông “độc” trong đá, thực ra vô hại; Oliver là cháu trai nữ bá tước. Video không nói rõ quan hệ này.
+- Kết khác: SilverPalace.life ghi tim bà ngừng đập vì phấn khích; bảng trong video ghi lên cơn hen rồi ngạt thở. Truyện theo video.
+
+**Phần viết thêm.** Câu mở đầu nhắc lại hai vụ trước và vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn. Phần điều tra lần hai nằm trong bước 3 của Bảng bằng chứng vì trong game nó diễn ra giữa hai lần suy luận.
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Kỳ án bên lề 09: Giữa hai hơi thở (Between Breaths)
+
+**Đã đối chiếu.** Đối chiếu với video Untold Cases Part 2 (24:54–28:59): cô hầu gái nghiêm nghị nhờ Thám tử; Celine dẫn đường, bác sĩ của phu nhân Eleanor đang chăm Dersey; tít báo cổ phiếu ngành hóa chất lao dốc ngày thứ ba; Celine nói phần lớn tiền tiết kiệm nằm trong cổ phiếu ấy; đào rửa sạch mà vỏ có vết cạo; bình xịt rửa sạch xếp hàng, chiếc ngoài cùng bị cạy; thư thu hồi lô FB-0632; các câu suy luận trên bảng của cả hai kết.
+
+**Chưa có nguồn xác nhận.**
+
+- Thẻ manh mối nói bác sĩ do “bà cô của Dersey” cử tới, còn lời thoại nói “bác sĩ của phu nhân Eleanor”. Truyện không khẳng định Eleanor là bà cô, cũng không nói đây có phải nữ bá tước Eleanor ở Kỳ án bên lề 08.
+- Không rõ cô hầu gái nghiêm nghị làm cho ai. Lời thoại của bác sĩ không có trong video; chi tiết sợi thực vật lấy từ thẻ manh mối.
+- Nguồn nói bệnh tình Dersey “nguy kịch”, không nói anh chết hay sống.
+
+**Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Kỳ án bên lề 10: Phép màu đường thủy (Miracle of the Waterways)
+
+**Đã đối chiếu.** Đối chiếu với video Untold Cases Part 2 (28:59–32:58): quản gia bực bội thề gã kia bị nhốt từ hôm qua; nhà quý tộc lo âu đưa chìa khóa; kho trống mà bừa bộn; gã tay chân sợ đã chọc giận thần linh; thép gai trên cao; thanh sắt gỉ; vết rượu và mảnh thủy tinh; vết rạch trên chăn; cổ chai có gờ; dấu giày vải đế mỏng; mẩu giấy đòi để tiền ở ngã ba cống thứ hai; các câu suy luận trên bảng của cả hai kết.
+
+**Chưa có nguồn xác nhận.**
+
+- “Thần Đường Thủy” là tên dịch tạm của Waterway God; nguồn tiếng Anh không giải thích thêm về giáo phái này.
+- Thẻ “Vòng dây thừng” không có lời thoại trong video; mô tả lấy từ thẻ manh mối.
+- Video không có lời thoại sau khi trình bày kết luận.
+
+**Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Kỳ án bên lề 11: Cái chết của họa sĩ (Death of an Artist)
+
+**Đã đối chiếu.** Đối chiếu với playthrough từ 32:58 đến 36:58: “vẫn là những diễn viên quen mặt”; diễn viên vào vai ba nhân viên tiệm; Sổ tay vụ án (chi tiết vụ án và nhiệm vụ của Thám tử); sợi chỉ vàng; lời Thám tử về đạo cụ sơ sài và họa sĩ không bị gì lâu dài; tên sự kiện “Death of a Painter” chỉ để kịch tính; hồ sơ bệnh án (dị ứng xoài, lần đầu tới Silvernia, nằm viện ba ngày) cùng dòng góp ý của ban tổ chức; tấm thẻ thay đạo cụ; vệt sơn khô; hộp đồ nghề trống; bức tranh dang dở; các câu suy luận trên bảng (kể cả nhánh kết khác); câu hỏi của người dẫn trò.
+
+**Chưa có nguồn xác nhận.**
+
+- Video bỏ qua lời khai trực tiếp của người mẫu; truyện dùng nội dung thẻ manh mối “Drink-Buying Painter”.
+- Không rõ “giường” trong thẻ “Golden Threads” nằm ở phòng nào; truyện giữ nguyên như thẻ manh mối.
+- Đoạn kết sau câu hỏi của người dẫn trò không có trong video; phần giải thích lấy từ kết luận trên bảng và tóm tắt sự thật.
+
+**Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn. Tên tiệm Solferino lấy từ Sổ tay vụ án.
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Kỳ án bên lề 12: Bóng ma dưới cống (The Gutter Wraith)
+
+**Đã đối chiếu.** Đối chiếu với playthrough riêng của vụ (kênh Mobile Game) và video Untold Cases Part 1 (2:12–4:53): băng đảng dùng cống ngầm làm kho giấu hàng lậu; Thám tử định xem thi thể trước rồi mới báo Sở Cảnh sát; dòng chảy và mực nước ổn định; người chết là Simon, kẹt đứng trong thùng hàng; hộp nến đã thắp; lỗ thủng gần đáy; thùng nằm sát mép nước; gã đàn em hỏi chuyện trừ tà; các câu suy luận trên bảng của cả hai kết; lời khen của tay trùm sau kết khác; câu cuối của kết thật (kẻ giết là tay trùm, chưa phải lúc vạch mặt, cần câu giờ).
+
+**Chưa có nguồn xác nhận.**
+
+- Video không có lời thoại của người bán hàng lúc đầu; chỉ thấy ông là “Frightened Vendor” và nhắc tới bóng ma.
+- Vì sao tay trùm giết Simon: game chưa trả lời trong vụ này. Đoạn Thám tử “câu giờ” sau kết thật không có trong video.
+- Chi tiết tay trùm “nhân danh dẫn người đi tìm” và đánh thuốc mê nạn nhân lấy từ phần tóm tắt sự thật trên SilverPalace.life.
+
+**Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Kỳ án bên lề 13: Pha trộn hoàn hảo (The Perfect Blend)
+
+**Đã đối chiếu.** Đối chiếu với video Untold Cases Part 1 (4:53–6:00): các câu suy luận trên bảng (giẻ và vải bố mùi ngọt chứ không hắc như thuốc nhuộm; cà phê đổ vào kem để vẽ; cậu con trai hay ngậm ngón tay; hai hộp kem với hai cốc và hai phần ba cốc cà phê ra đúng sắc xanh rừng); viên cảnh sát hiếu kỳ chào Thám tử quay lại.
+
+**Chưa có nguồn xác nhận.**
+
+- Chưa tìm được playthrough phần điều tra của vụ này. Phần truyện dựng từ mô tả thẻ manh mối, không có lời thoại nhân vật.
+- Không rõ viên cảnh sát hiếu kỳ ở cuối vụ có phải người đã hòa giải với Gelato & Chill hay không; truyện coi là một người.
+- Tên đồ uống giữ nguyên tiếng Anh (Cylinder Espresso, Flask Drip Coffee, Sweet Repose); “espresso ống đong” chỉ là cách gọi tạm tên thẻ.
+- Màu xanh của kem Sweet Repose suy ra từ phần tóm tắt (xanh pha nâu thành xanh thẫm).
+
+**Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Kỳ án bên lề 14: Máu mủ và tay nghề (Kith, Kin, and Craftsmanship)
+
+**Đã đối chiếu.** Đối chiếu với playthrough kết “The Fruits of Wrath” (kênh Mobile Game) và video Untold Cases Part 1 (6:00–7:35): viên cảnh sát gấp gáp nhờ giúp; Albert giục làm nhanh vì xác cha còn nằm đó; hiện trường còn gần như nguyên; vệt máu bên cửa sổ, may mà Margo chưa lau; thuốc nitroglycerin; ống cắm bút ở đầu bàn bên kia; dao rọc giấy làm riêng dài chừng 8 inch; lá thư đã mở; xác đã cứng, không vết bầm, không giằng co; Albert cãi nhau với người chết và sau đó không ai vào phòng; các câu suy luận trên bảng của cả hai kết; tên người chết là Ernest.
+
+**Chưa có nguồn xác nhận.**
+
+- Video tua nhanh đoạn hỏi chuyện Albert và Margo; lời khai của họ lấy từ thẻ manh mối.
+- Không rõ UMI là công ty gì và gia đình làm nghề gì; tên vụ nhắc tới tay nghề nhưng truyện không giải thích thêm.
+- Mô tả trong game ghi phòng ngủ (bedroom) ở một chỗ và phòng làm việc (study) ở chỗ khác; truyện dùng phòng làm việc theo thẻ manh mối.
+- Video không có đoạn hỏi chuyện Albert sau khi trình bày kết thật.
+
+**Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Kỳ án bên lề 15: Ký hiệu nước cờ (Descriptive Notation)
+
+**Đã đối chiếu.** Đối chiếu với playthrough riêng của vụ (kênh Mobile Game) và video Untold Cases Part 1 (7:35–8:30): ông Eckhart quát đòi “tài liệu”, ông Barnet bảo mình không lấy gì; tủ cổ khóa còn nguyên, cửa và cửa sổ không bị phá; thuốc bổ cho đầu óc; chìa khóa trong túi áo khoác ông Eckhart; tờ giấy trong sách cũ trông như hóa đơn quá hạn, dính vệt trà; dãy nước cờ ở mặt sau là khai cuộc Ruy López; các câu suy luận trên bảng của cả hai kết.
+
+**Chưa có nguồn xác nhận.**
+
+- Video tua nhanh đoạn hỏi chuyện hai ông; lời khai lấy từ thẻ manh mối.
+- Video không có đoạn nói chuyện với ông Eckhart sau khi trình bày kết luận (chỉ thấy câu mở đầu của ông).
+- Tên vụ nói tới kiểu ghi cờ mô tả (P-K4, N-KB3...); “Ký hiệu nước cờ” là tên dịch tạm.
+
+**Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Kỳ án bên lề 16: Có chí thì nên (Where There's a Will)
+
+**Đã đối chiếu.** Đối chiếu với video Untold Cases Part 2 (36:58–40:50): viên cảnh sát thận trọng chỉ phòng ông chủ ở phía sau; căn phòng trống như tu viện; vệt máu ngang trên bệ lò sưởi, lò chưa đốt; người chết nằm ngửa, đầu nhiều vết rách, quần áo không dấu giằng co; cửa sổ cài trong; bàn ọp ẹp với chai rượu rỗng còn nguyên; phòng cô hầu gái có chậu gỗ, khăn ẩm và máy Glacies Reactor đã dùng; cô hầu gái mắt đỏ, bình tĩnh, lòng bàn tay phải sưng; viên cảnh sát tự tin báo bắt gặp một quý ông vừa ghé thăm nạn nhân; tên trên bảng là Where There's a Will; các câu suy luận trên bảng của cả hai kết.
+
+**Chưa có nguồn xác nhận.**
+
+- Video tua nhanh lời thoại với cô hầu gái và vị quý ông; không rõ ông ta là ai. Phần tóm tắt chỉ nói cô hầu gái sắp bị bán đi, không nói bán cho ai.
+- Câu “không phải vì chưa quen dùng máy” trên bảng cho thấy cô hầu gái từng giải thích vết sưng như vậy; lời giải thích ấy không có trong video.
+- Tên “Có chí thì nên” dịch theo thành ngữ của tên gốc, mang ý mỉa mai.
+
+**Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Kỳ án bên lề 17: Chậu hồng trà (The Potted Rose)
+
+**Đã đối chiếu.** Đối chiếu với playthrough riêng của vụ (kênh Mobile Game) và video Untold Cases Part 1 (8:30–hết): viên cảnh sát không tin ông Harold có thể chết vì một chậu hoa; xe lăn quay lưng vào tường, cửa sổ tầng một ngay trên; chậu nặng hơn mười pao; chỗ chậu vỡ ngay trước cửa sổ; tờ báo vo tròn, ẩm, mực nhòe, sờ thấy cát; viên cảnh sát nghe tiếng gốm vỡ rồi chạy tới; các câu suy luận trên bảng của cả hai kết; câu khép vụ.
+
+**Chưa có nguồn xác nhận.**
+
+- Video tua nhanh đoạn hỏi chuyện người con trai và con gái; không có lời khai của họ.
+- Truyện không nói ông Harold đã qua đời; theo thẻ manh mối, ông đang nguy kịch và hôn mê.
+
+**Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Kỳ án bên lề 18: Bóng người biến mất (The Vanishing Silhouette)
+
+**Đã đối chiếu.** Đối chiếu với video Untold Cases Part 2 (40:50–hết): bà cụ thề tận mắt thấy người đàn bà treo cổ; Thám tử nghe viên cảnh sát bối rối kể trước rồi hỏi ba người trong cuộc; xem cửa sổ từ con hẻm theo lời khuyên của viên cảnh sát; sổ sách tiệm may vương trên đá lát, mang trả người anh; phòng ngoài cùng bên phải tầng một, khung cửa hẹp; các câu suy luận trên bảng của cả hai kết; tên vụ và tên kết thật trên bảng.
+
+**Chưa có nguồn xác nhận.**
+
+- Video tua nhanh đoạn hỏi chuyện bà cụ, hai anh em và viên cảnh sát; lời khai lấy từ thẻ manh mối.
+- Hai bản giải thích trong game hơi khác nhau: câu trên bảng nói người em làm ám mùi rượu nên treo váy cho bay mùi; phần tóm tắt nói cậu bị bạn học dụ mặc váy đi tiệc, về giặt váy rồi treo cho khô. Truyện theo câu trên bảng, và để lý do mặc váy cho “chính miệng cậu kể” như trong game.
+- Video không có đoạn nói chuyện sau khi trình bày kết luận.
+
+**Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Suy luận kỳ thú 01: Bí ẩn hồi sinh (The Resurrection Mystery)
+
+Vụ đầu tiên của mục Curious Deduction (Suy luận kỳ thú) trên SilverPalace.life, mã 3001 trên Kaiden.gg, không thuộc Untold Cases. Nhiệm vụ cần All Becomes Clear Act II, Scene III và Danh tiếng cấp 16; các nhiệm vụ nối tiếp là Out of the Downpour (Kỳ án bên lề 05) và Between Meals (Kỳ án bên lề 06). Vì thế phu nhân Maria, cô hầu Sidney, Nam tước Edgar và trợ lý Madeline ở Kỳ án bên lề 05 là cùng những nhân vật trong vụ này, và chuyện ở Kỳ án bên lề 05 xảy ra sau khi Howard chết. Vụ tiếp theo trong mục là Legend of the Werehound.
+
+**Đã đối chiếu.** Đối chiếu với playthrough riêng của vụ (kênh Mobile Game, trọn vụ tới kết A Daring Ploy) và video hai kết còn lại: Alf làm bánh sô-cô-la có hạnh nhân và dâu ngâm đường; lọ thuốc rơi cạnh bàn ở phòng khám The Corner; bùn nghĩa trang hay công viên; lá thư nhắc người họ Williams ốm nặng; nghĩa trang đầy dấu chân, lần theo dấu chân Firtho; người sói ngay cạnh Nhà thờ Ánh Sáng; sáng hôm sau Thám tử tưởng mình gặp ác mộng, đã nhận lời ủy thác của Firtho; dinh thự ở tây bắc Dayfair Way, biển khắc tên; cô hầu gác cổng chặn đường; gặp Nam tước Edgar và trợ lý Madeline, chiếc vòng hoa diên vĩ tráng men của nhà Flora, dáng ngồi thẳng; Jekyll nói Nam tước đã giải thích; triệu chứng khác bệnh cũ; Grant kể về ảnh phu nhân Maria trong mặt dây chuyền của Jekyll; sợi len và khóa kim loại trong tro; cuộn băng dính xé gọn; vệt dài mảnh trong tủ áo; thử giả thuyết bằng đồ Sidney chuẩn bị; nhờ Firtho hỏi riêng từng người; Boris hỏi sao họ còn ở đây; tập hồ sơ truyền thuyết ma cà rồng; mặt nạ thiếu trên giá; Firtho tự tiêm thuốc và ngã gục; các câu suy luận trên bảng và phần dựng lại diễn biến của kết A Daring Ploy (đốt quần áo trong tủ cùng dao rọc giấy vào lò sưởi). Tên ba kết, chứng cứ của từng kết và tóm tắt sự thật lấy từ SilverPalace.life.
+
+**Chưa có nguồn xác nhận.**
+
+- Video không nói rõ vì sao Thám tử và Alf tới phòng khám. Thẻ “Alf's Apology” cho biết Alf nướng bánh để xin lỗi Firtho; truyện chỉ để hai cảnh liền nhau, không viết thêm lý do.
+- Đoạn ở Sở Cảnh sát ngắn: có câu của Giám đốc cảnh sát Rex và có người gọi tên Firtho, rồi Madeline báo khách tới. Truyện chỉ ghi họ gặp Nam tước Edgar ở đó.
+- Không rõ bộ đồ có mùi đắng ngọt được tìm thấy ở đâu. Mối nối giữa mùi ấy và miếng bánh Alf đánh rơi ở nghĩa trang là suy từ vị trí manh mối trên bảng (đặt dưới ô “đêm qua ở nghĩa trang, Alf mang theo một chiếc bánh”).
+- Phòng thí nghiệm nằm ở nơi video gọi là “Research Academy”. Chưa rõ có phải Học viện Hoàng gia hay không, nên truyện chỉ ghi “Học viện”.
+- Video gọi thuốc là “nerve agent”, SilverPalace.life gọi là “specialised anaesthetic”. Truyện dùng “thuốc mê đặc chế”.
+- Kết thật nói Edgar sai bầy người sói. Vụ Legend of the Werehound (Chuyện xưa 01) không nhắc tới Edgar hay nghĩa trang, nên chưa rõ hai bầy có liên quan.
+
+**Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn. Trang đọc giờ hiển thị được nhiều kết khác trong một vụ (vụ này có ba kết).
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Chuyện xưa 01: Truyền thuyết chó sói người (Legend of the Werehound)
+
+Vụ đầu tiên của mục Old Tales (Chuyện xưa) trên SilverPalace.life, mã 4001 trên Kaiden.gg. Vụ bắt đầu ngay sau Between Meals (Kỳ án bên lề 06): tờ cáo thị về chó sói người và câu Thám tử định hỏi viên cảnh sát ở Kỳ án bên lề 06 được trả lời ở đây. Vụ chỉ có một kết luận, không có kết khác; SilverPalace.life không ghi tên kết, nên tên “Thức uống của bầy sói” là do dự án đặt, và ảnh phần kết dùng ảnh manh mối Kho máu người sói.
+
+**Đã đối chiếu.** Đối chiếu với playthrough của kênh Mobile Game (từ cuối Between Meals tới khi xong bảng 8/8) và playthrough của kênh Gachahub: Thám tử định hỏi viên cảnh sát về chó sói người sau khi điều tra; đụng độ chó sói người gần Memoir Bar và nhặt được nhật ký (người viết nằm viện, mẹ mang tới thứ đồ uống tanh như cá chết, đuôi và đầu ngứa, vị ngọt lạ trong miệng); túi đồ uống lấy từ tên côn đồ đánh Thám tử gần Quảng trường Đài phun nước; tờ quảng cáo Botilin trên cây cột đá dưới vòm cổng, câu “đuôi với tai” của Thám tử; người đàn ông cạnh hòm thư đỏ bảo mình yếu tim, nói Thám tử khỏe thế thì cần gì thứ đó; được chỉ tới bãi cỏ hình chữ Z; con chó sói người là gã từng tìm đồ uống gần Văn phòng Thám tử, câu “giá tới sớm hơn”; sổ kê hàng trong nhà kho băng đảng; định gặp Lorin trước khi ra tay, chờ tới chập tối, tới quán cà phê chỉ gặp một viên cảnh sát của Lorin; đánh bại thủ lĩnh “Glutton” (tên trận đánh: The Devourer); túi Botilin rỗng và mùi máu giống Botilin trong hang ổ. Các câu suy luận trên bảng và cảnh kết lấy từ SilverPalace.life.
+
+**Chưa có nguồn xác nhận.**
+
+- Cả hai video đều bỏ qua đoạn cắt cảnh ở quán cà phê và trong hang ổ, nên truyện không viết lời thoại của hai đoạn này.
+- Thẻ manh mối nói lời đồn đến từ “một người thợ điện”; video gọi người cạnh hòm thư đỏ là “Odd Man”, còn người chỉ đường tới bãi cỏ là “Cheerful Man”. Chưa rõ đó là một hay hai người. Truyện coi người kể lời đồn là người thợ điện, và chỉ ghi Thám tử “hỏi lại người đàn ông ven sông”.
+- Câu thoại khi nhặt nhật ký nhắc tới “chủ nhân” của con chó sói người gần Memoir Bar; chưa rõ là ai, truyện không viết.
+- Trong video của kênh Gachahub, ngay sau cảnh ở quán cà phê là cảnh ông Eckhart và ông Barnet cãi nhau (mở đầu Descriptive Notation, Kỳ án bên lề 15) và một trận đánh. Có vẻ người chơi vô tình gặp nhiệm vụ khác, nên truyện không đưa vào.
+- Thẻ “Thư giới thiệu chưa gửi” không nói thư giới thiệu cho ai.
+
+**Phần viết thêm.** Vài câu nối đoạn và tên phần kết. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn. Thêm bộ sưu tập Chuyện xưa; script ảnh cắt viền mờ của bảng cỡ 1148×608.
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Chuyện xưa 02: Giai thoại người ngoài hành tinh (Extraterrestrial Tales)
+
+Vụ thứ hai của mục Old Tales (Chuyện xưa) trên SilverPalace.life, mã 4002 trên Kaiden.gg. Trong game, Bảng bằng chứng xếp vụ này vào nhóm “Curiosities”. Vụ chỉ có một kết luận, không có kết khác; SilverPalace.life không ghi tên kết, nên tên “Những vị khách từ đường ống” là do dự án đặt, và ảnh phần kết dùng ảnh manh mối Văn bản của cấp quản lý UMI.
+
+**Đã đối chiếu.** Đối chiếu với video của kênh Dandruff (cách kích hoạt vụ) và playthrough của kênh Khye (từ lúc bảng có 4/8 manh mối tới hết): cảnh mở đầu ở Quảng trường Đài phun nước, người đàn ông can cô bé lẻn tới Central Toroid giữa đêm, cô bé chơi đàn ở quảng trường Toroid và bạn cô ra hát, câu “thực thể biết đáp lại tiếng đàn” của Thám tử; tên trong game của bốn manh mối đầu (Wonder Squad's Magnum Opus, Husband Files Claim, The Creeping Stain, Young Lady's Testimony); quý bà bán ảnh (thuê thợ chụp để bắt quả tang chồng ngoại tình, điện cũng bị cắt hồi đó, chồng bỏ bà một mình để “xem sửa chữa”, bà giữ phim gốc, đuổi Thám tử đi); nội dung Thông báo cắt điện (bảo trì và thử áp suất bảy ngày từ mùng ba, cắt điện 23:00–03:00 ở Toroid Spine); người đàn ông xin chữ ký đòi bồi thường, hàng hóa mất, chủ tiệm cạnh tòa nhà UMI định bỏ đi; người phụ nữ nhặt hàng trong đêm (vụng về, bánh mì, xà lách, sữa sắp hết hạn, nhẫn cưới quen quen), cô đập vỡ thứ gì đó rồi bỏ chạy và “thực thể” hiện ra; vợ chồng Bell, đề nghị chia sáu bốn, ông Bell sợ mất việc; UMI dỡ thiết bị cũ khỏi Toroid Spine đem cất kho; Thám tử bắt hai người ra sở cảnh sát và trả tiền cho các cửa tiệm; khối Silverium hình vũng nước trong kho; nội dung văn bản của UMI; câu “tác động tích cực”. Các câu suy luận trên bảng, thẻ manh mối và cảnh kết lấy từ SilverPalace.life và Kaiden.gg.
+
+**Chưa có nguồn xác nhận.**
+
+- Playthrough bắt đầu khi bảng đã có 4/8 manh mối, còn video kích hoạt vụ dừng ở lúc mở bảng. Vì vậy đoạn tìm bốn manh mối đầu (ki-ốt, ngã tư, bãi thí nghiệm Fulmen) và Bài báo cạnh bức tường tương tác chỉ viết theo thẻ manh mối và câu suy luận trên bảng, không có lời thoại.
+- Truyện coi cô bé ở cảnh mở đầu là người kể trong thẻ “Lời kể của cô bé”. Cảnh mở đầu diễn ra ở một đài phun nước và Thám tử nhắc lại lời cô, nhưng video không cho thấy cảnh lấy lời khai.
+- Bảng trong game ghi Quảng trường Đài phun nước nằm cạnh “Central Toroid số 5”, còn SilverPalace.life ghi là trước Phòng triển lãm Ribot Motors. Truyện không ghi địa điểm cụ thể.
+- Thẻ “Người chồng đòi bảo hiểm” ghi gặp ông ở ngã tư, nhưng trong video Thám tử nhắc lại là gặp ông Bell “bên ngoài công ty bảo hiểm”.
+- Khi hỏi vợ chồng Bell, người chơi bỏ qua hai câu “Strange phenomena” và “Means of escape”, nên chưa rõ “mánh khóe với Reactor” của họ là gì. Truyện chỉ nhắc tên.
+- Trong nhà kho, Thám tử hỏi ai đó “Rốt cuộc anh là ai? Đâu phải ai cũng biết soạn một bản kiến nghị như thế”. Chưa rõ câu này nói với ai (có thể liên quan tới người xin chữ ký và “các tổ chức cơ sở” trong văn bản của UMI), nên truyện không viết.
+- Thông báo cắt điện ghi “từ ngày mùng ba tháng này”, còn thẻ manh mối nói nó có từ trước khi “thực thể” xuất hiện. Truyện giữ cả hai chi tiết, không suy ra mốc thời gian.
+
+**Phần viết thêm.** Vài câu nối đoạn và tên phần kết. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Chuyện xưa 03: Bí ẩn móng ngựa (The Horseshoe Enigma)
+
+Vụ thứ ba và cuối cùng của mục Old Tales (Chuyện xưa) trên SilverPalace.life, mã 4003 trên Kaiden.gg, diễn ra ở South Church Quarter, Dayfair Way. Vụ chỉ có một kết luận, không có kết khác; SilverPalace.life không ghi tên kết, nên tên “Móng ngựa úp ngược” là do dự án đặt, và ảnh phần kết dùng ảnh manh mối Lời nguyền móng ngựa.
+
+**Đã đối chiếu.** Chưa tìm được playthrough trọn vụ. Chỉ đối chiếu được cảnh mở đầu với video hướng dẫn kích hoạt vụ của kênh Takamine Sho (giao diện tiếng Nhật, đoạn 4:21): tên côn đồ giật tờ báo của một đứa trẻ, Thám tử hỏi vì sao và hắn gắt bảo kệ hắn; Thám tử đem trả tờ báo; câu nhận xét quà của Người hùng Móng ngựa không đắt nhưng đúng thứ người ta cần; manh mối đầu tiên (1/8) là Người hùng chu đáo. Phần còn lại lấy từ thẻ manh mối, các câu suy luận trên bảng và cảnh kết trên SilverPalace.life và Kaiden.gg.
+
+**Chưa có nguồn xác nhận.**
+
+- Không có video nào cho thấy cảnh Thám tử gặp bà Mita, ông Nelson, Torin, cậu bán hàng, hay cảnh ở Quảng trường Belfry. Truyện chỉ kể lại nội dung thẻ manh mối, không thêm lời thoại.
+- Không rõ Thám tử biết chuyện “lời nguyền móng ngựa” bằng cách nào (hỏi đám côn đồ, đọc được giấy tờ hay đối đầu với chúng). Truyện chỉ ghi “lần theo đám côn đồ ở Quảng trường Belfry”.
+- Không rõ tên côn đồ giật báo ở cảnh mở đầu có thuộc đám ở Quảng trường Belfry hay không, và Thám tử xử lý hắn thế nào.
+- Bảng chỉ nói có “mối liên hệ lạ lùng” giữa thứ được và thứ mất. Truyện không khẳng định từng món quà là đồ của ai (ví dụ chiếc bàn của bà Mita có phải là bàn đạo cụ của Torin hay không).
+- SilverPalace.life ghi nơi gặp ông Nelson là “Research Academy”; như ở Suy luận kỳ thú 01, truyện chỉ ghi “Học viện”.
+
+**Phần viết thêm.** Vài câu nối đoạn và tên phần kết. Lời thoại và nội dung thẻ viết lại bằng tiếng Việt, không chép nguyên văn.
+
+**Nguồn.** Xem [source.md](../source.md).
+
+## Thuật ngữ
+
+| Tiếng Việt | English |
+|---|---|
+| Bảng bằng chứng | Evidence Board |
+| Kết thật | True Ending |
+| Kỳ án bên lề | Untold Cases |
+| Vụ án chính | Main Cases |
+| Vụ tro tàn vô danh | The Nameless Ashes Case |
+| Cái chết của phóng viên | Case of the Journalist's Death |
+| Vụ trộm Ngân hàng Hoàng gia | Theft at the Royal Bank |
+| Siêu trộm | Rogue |
+| Thư báo trước | Calling Card |
+| Bệnh viện tư Skea | Skea Private Hospital |
+| Chất chống cháy | Fireproofing Agent |
+| Viên Giám sát (Rex) | Superintendent |
+| Phòng khám góc phố | Corner Clinic |
+| Cung điện ký ức | Mind Palace |
+| Hồ sơ vụ án | Case File |
+| Dấu vết trong tro | Traces in the Ashes |
+| Ngoại ô High Peers | High Peers suburbs |
+| Khinh khí cầu Evermore | the Evermore (airship) |
+| Cộng sự (Hugin, trong bản nhân vật nữ) | Partner |
+| Suy luận kỳ thú | Curious Deduction |
+| Chuyện xưa | Old Tales |
+| Thám tử | the Detective |
+| Nữ bá tước | Countess |
+| Phu nhân | Madam |
+| Học viện Hoàng gia | Royal Academy |
+| Toroid Spine | Toroid Spine |
+| Lời chào màn cuối | The Macabre's Final Bow |
+| Nốt lặng hạnh phúc | A Caesura in Bliss |
+| Thử thách của hội Red Herring | The Red Herring Society |
+| Sổ tay vụ án | Case Handbook |
+| Đôi giày giữ bí mật | Death Shod in Secrets |
+| Ác ý của kẻ thân cận | A Kin's Malice |
+| Sáng và tối | Chiaroscuro |
+| Bộ trang sức mới của hoàng đế | The Emperor's New Jewellery |
+| Giày độn đế | elevator boots |
+| Vụ lẻ | Standalone Cases |
+| Chánh thanh tra | Chief Inspector |
+| Trường Luyện kim | School of Metallurgy |
+| Tình yêu không lối thoát | Inescapable Love |
+| Tình yêu tìm đường thoát | Love Seeking Flight |
+| Máy Glacies Reactor | Glacies Reactor |
+| Gia huấn | (family) scripture, precepts |
+| Chứng hóa thú | Theriomania |
+| Tận tụy chết người | Lethal Devotion |
+| Sức mạnh của tin dữ | The Power of Bad News |
+| Miếng ăn nhiễm độc | The Tainted Morsel |
+| Khúc ai ca cho con chó dại | Dirge for a Mad Hound |
+| Thần Đường Thủy | Waterway God |
+| Mánh khóe của kẻ bịp | A Charlatan's Trick |
+| Phép màu thần thánh | A Divine Miracle |
+| Sở Cảnh sát | Constabulary |
+| Thuận tay trái | Southpaw |
+| Bóng ma dưới cống | Gutter Wraith |
+| Kẻ đội lốt quái vật | Man Posing As Monster |
+| Sắc màu hoàn hảo | A Perfect Hue |
+| Khẩu vị khắt khe | A Precise Palate |
+| Cái ôm của bọ cạp | A Scorpion's Embrace |
+| Trái đắng của cơn giận | The Fruits of Wrath |
+| Ký hiệu nước cờ | Descriptive Notation |
+| Một trò hề chóng quên | A Wholly Forgettable Farce |
+| Bóng tối trên bàn cờ | Shadows Over the Chessboard |
+| Có chí thì nên | Where There's a Will |
+| Từ hư không mà thành | Conjured from Nothing |
+| Nhặt nhạnh tài tình | Ingenious Scavenging |
+| Hồng trà | tea rose |
+| Một nắm cát | A Handful of Sand |
+| Tai họa từ chậu hoa | Flowerpot Misfortune |
+| Bóng người biến mất | The Vanishing Silhouette |
+| Kẻ trộm trong nhà | A Thief in the Family |
+| Trò đùa độc ác | A Malicious Prank |
+| Bí ẩn hồi sinh | The Resurrection Mystery |
+| Kẻ giật dây sau tấm màn | The Shadow Lurking Behind the Scenes |
+| Nước cờ liều lĩnh | A Daring Ploy |
+| Tâm địa đa nghi | The Paranoid Heart of Evil |
+| Nhà thờ Ánh Sáng | Cathedral of Illumination |
+| Phòng khám The Corner | The Corner Clinic |
+| Quản sự | Steward |
+| Quản gia | Butler |
+| Mặt nạ bạc | Silver Mask |
+| Thuốc mê đặc chế | Specialised Anaesthetic |
+| Huyết thanh ma cà rồng | Vampiric Serum |
+| Nghi thức hóa thân ma cà rồng | Rite of Vampiric Metamorphosis |
+| Truyền thuyết chó sói người | Legend of the Werehound |
+| Chó sói người | Werehound |
+| Người sói | Werewolf |
+| Quảng trường Đài phun nước | Fountain Square |
+| Sổ kê hàng | Manifest |
+| Giai thoại người ngoài hành tinh | Extraterrestrial Tales |
+| Thực thể | Entity |
+| Thông báo cắt điện theo kế hoạch | Planned Outage Notice |
+| Văn bản của cấp quản lý UMI | Statement From Middle Management |
+| Bãi thí nghiệm Fulmen | Fulmen experimentation site |
+| Bí ẩn móng ngựa | The Horseshoe Enigma |
+| Người hùng Móng ngựa | Horseshoe Hero |
+| Lời nguyền móng ngựa | The Horseshoe Curse |
+| Quảng trường Belfry | Belfry Square |
+| Thám tử đang lên | Rising Detective |
+| Vũ hội đêm hạ chí | Midsummer Night's Ballroom |
+| Nhà Flora | House Flora |
+| Văn phòng bí mật | Secret Office |
+| Vết máu trên sàn | Bloodstained Floor |
+| Tấm ảnh cháy | Burned Photo |
+
+## Nhật ký
+
+- 21.12.2026: đối chiếu Vụ I và II với playthrough, bỏ các tình tiết tự thêm; đổi tên gọi (Cùng bình, khác phận; Chất độc màu son; Cái bẫy tay trái; Độc dược hai đầu; Dạ tiệc rùng rợn; Học viện Hoàng gia; Eleanor là nữ bá tước). Người chơi xác nhận vị khách hôm sau trong kết Vụ II là Eleanor.
+- 21.12.2026: chuyển từ artifact sang web Vite; trang chủ đổi thành carousel tem thư; chuyển trang bằng View Transitions; mục nguồn và ghi chú chuyển từ trang đọc sang file này.
+- 21.12.2026: viết Vụ III theo playthrough (15:25–24:55) và SilverPalace.life.
+- 21.12.2026: thêm chuỗi “Thử thách của hội Red Herring” (Vụ IV, V) theo playthrough và SilverPalace.life.
+- 21.12.2026: bắt đầu các vụ lẻ theo thứ tự trên Bảng bằng chứng: Vụ VI–VIII. Trang đọc hỗ trợ vụ chỉ có một kết; script ảnh xử lý được khung bảng 1204×676.
+- 21.12.2026: Vụ IX–XI (Between Meals, Between Breaths, Miracle of the Waterways). Danh sách nguồn chuyển sang source.md; footer trang chỉ còn một link tới file đó trên GitHub.
+- 21.12.2026: Vụ XII–XIV (The Gutter Wraith, The Perfect Blend, Kith, Kin, and Craftsmanship).
+- 21.12.2026: Vụ XV–XVII (Descriptive Notation, Where There's a Will, The Potted Rose).
+- 21.12.2026: Vụ XVIII (The Vanishing Silhouette). Xong toàn bộ vụ lẻ trong Untold Cases.
+- 21.12.2026: Vụ XIX (The Resurrection Mystery), vụ đầu tiên của mục Curious Deduction. Thêm bộ sưu tập mới; trang đọc hỗ trợ nhiều kết khác; script ảnh xử lý bảng không khung (1008×540).
+- 21.12.2026: Vụ XX (Legend of the Werehound), vụ đầu tiên của mục Old Tales. Thêm bộ sưu tập Chuyện xưa.
+- 21.12.2026: Vụ XXI (Extraterrestrial Tales), vụ thứ hai của mục Old Tales.
+- 21.12.2026: Vụ XXII (The Horseshoe Enigma). Xong mục Old Tales.
+- 21.12.2026: đánh số lại toàn bộ theo thứ tự đọc chung (xem mục Thứ tự đọc); bỏ cách gom chuỗi trong Mục lục.
+- 21.12.2026: carousel kéo ổn định hơn (không bị Ctrl+A làm kẹt, vuốt nhanh đi xa hơn, bấm ←/→ liên tục không bị dồn); nút Mục lục ở trang chủ cuộn tới danh mục, lớp Mục lục chỉ còn trong trang đọc và đánh dấu vụ đang đọc; thêm icon trang (tem có kính lúp).
+- 21.12.2026: icon trang dùng kính lúp `magnifying-glass` (bold) của Phosphor Icons 2.1.1 (MIT) thay cho hình tự vẽ; màu lấy từ bảng màu của trang: giấy tem #efe7d8, nền #120d0a, mặt kính màu nhấn #a8687c.
+- 21.12.2026: bỏ thứ tự đọc chung; mỗi mục lớn đánh số riêng từ 01 (xem "Thứ tự đọc"). Đường dẫn đổi sang tên tiếng Anh (`#lorins-troubles`), ảnh đổi tên theo mã Kaiden.gg (`board-2001.webp`); link `#vu-N` cũ tự chuyển. Danh mục giãn cách giữa các mục lớn theo cùng thang với các phần trong trang đọc; đầu mục dùng lại component .mark (số mục, đường kẻ, tổng số mục), số vụ ghi cạnh tên tiếng Anh. Carousel: bỏ transition trên tem, tính vị trí từ offsetLeft thay cho getBoundingClientRect, đặt transform trực tiếp thay cho biến CSS, để lướt không giật.
+- 21.12.2026: thêm mục Vụ án chính; viết Vụ án chính 01 (The Nameless Ashes Case) theo playthrough Act I của mạch truyện chính. Vụ không có thẻ manh mối chính thức: manh mối do dự án đặt theo các câu suy luận trong game, ảnh cắt từ video, ảnh bảng dựng từ ảnh vụ trên SilverPalace.life.
+- 21.12.2026: mục Vụ án chính xếp theo Hồi/Cảnh như trong game (số lớn là số Hồi, dòng nhỏ ghi Hồi và Cảnh, mỗi Cảnh có dòng đánh dấu trong truyện); ảnh có nhân vật chính của Vụ án chính 01 đổi sang bản nhân vật chính nữ.
+- 21.12.2026: viết Vụ án chính 02 (Case of the Journalist's Death, Hồi II) theo bản nhân vật chính nữ. Sửa Hồi I theo nhân vật chính: Thám tử là Munin (chị), cộng sự đã mất là Hugin (em trai). Ảnh vụ Main Cases trên SilverPalace.life (1280×720) được cắt giữa khi chuẩn bị ảnh.
+- 21.12.2026: viết Vụ án chính 03 (Theft at the Royal Bank, Hồi III). Trang đọc thêm trường `after`: các phần truyện diễn ra sau khi vụ đã khép nhưng vẫn thuộc Hồi, hiển thị sau phần kết, có dòng Cảnh như phần truyện chính.
+- 21.12.2026: carousel tem mượt hơn, theo cách của dự án ayame: tem co, nghiêng, mờ dần bằng CSS scroll-driven animation (`animation-timeline: view(inline)`), chạy trên compositor; JS chỉ còn tính tem gần giữa (trình duyệt chưa hỗ trợ thì vẫn đặt transform bằng JS). Chữ bên trái chỉ đổi khi carousel dừng, chấm chỉ vị trí vẫn đổi ngay. Cú vuốt ngang bằng touchpad không còn bị Lenis chặn. Hiệu ứng đổi chữ bỏ clip-path, chỉ còn opacity và transform.
+- 21.12.2026: sửa carousel nảy ngược khi thả chuột sau lượt kéo: scroll-snap bật lại ngay lúc thả làm khung nhảy tức thì tới điểm snap gần nhất (có khi lùi) trước khi trượt tới tem đích. Giờ snap chỉ bật lại khi tem đã trượt tới nơi.
+- 21.12.2026: viết Vụ án chính 04 (Case of the Rising Detective's Death, Hồi IV, bốn Cảnh). Hồi III: lời Rome “chỗ trú ẩn ở đầu cầu” đổi thành “ở Bridgehead”, tên khu phố mà Hồi IV xác nhận.
+- 21.12.2026: thêm đoạn mở đầu (khoảng 11 giây, bỏ qua được bằng nút, Esc hoặc Enter; tự chạy một lần mỗi phiên khi vào trang chủ, không tự chạy khi người dùng chọn giảm chuyển động; xem lại ở chân trang). Phong cách tham khảo title sequence của các phim truyền hình về hồ sơ, văn khố: màn hình tra cứu số LED, cảnh cận cắt nhanh, vạch bôi đen, chỉ đỏ, con dấu, tiêu đề nhấp nháy đổi kiểu chữ. Dựng bằng GSAP 3 (timeline, SplitText, ScrambleText, DrawSVG, CustomEase; miễn phí cả cho dự án thương mại theo GSAP Standard License từ 30.4.2025), module tải riêng khi chạy. Hình ảnh chỉ dùng tranh của game đã có trong dự án (ảnh bảng vụ án, tranh kết vụ); tranh kết vụ chỉ rộng 416–640px nên được trình bày như ảnh in trên bàn, giữ gần kích thước gốc, không phóng kín màn hình. Con dấu tái dùng từ trang đọc. Hạt phim tạo bằng bộ lọc SVG thay vì tệp video stock, để không phát tán lại tệp có giấy phép trong repo công khai.
+- 22.12.2026: rút gọn đoạn mở đầu theo yêu cầu: chỉ còn tiêu đề “Hồ sơ Silvernia” nhấp nháy đổi kiểu chữ rồi khóa lại (khoảng 2,4 giây), nền đen phẳng không quầng sáng; thêm kiểu chữ cắt từ báo, tạp chí (mẩu giấy màu, mép cắt răng cưa, nghiêng ngẫu nhiên). Bỏ màn hình tra cứu, các cảnh cận, dòng chữ nhỏ dưới tiêu đề, nút bỏ qua và nút xem lại ở chân trang. Chỉ chạy một lần mỗi phiên khi vào trang chủ.
+- 22.12.2026: đoạn mở đầu chậm lại (đổi kiểu chữ mỗi 0,12 giây, giữ tiêu đề lâu hơn, tổng khoảng 5 giây), bỏ quầng sáng quanh chữ, thêm viền tối (vignette) trên nền xám đen, hạt phim đậm hơn một chút.

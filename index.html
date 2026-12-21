@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hồ sơ Silvernia</title>
+<meta name="theme-color" content="#120d0a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="#" aria-label="Hồ sơ Silvernia, về kệ sách">Hồ sơ <span>Silvernia</span></a>
+    <button class="index-btn" id="index-btn" aria-expanded="false" aria-controls="index">
+      <span class="index-lines" aria-hidden="true"><i></i><i></i></span>
+      <span class="index-label">Mục lục</span>
+      <span class="index-count" id="index-count"></span>
+    </button>
+  </header>
+
+  <div class="index" id="index" hidden>
+    <div class="index-in" id="index-list"></div>
+  </div>
+
+  <main id="home" class="home">
+    <section class="deck" id="deck" aria-label="Các hồ sơ">
+      <div class="deck-ui">
+        <p class="shelf-no" id="shelf-no" aria-hidden="true">01</p>
+        <p class="shelf-col" id="shelf-col"></p>
+        <h1 class="shelf-title" id="shelf-title"></h1>
+        <p class="shelf-orig" id="shelf-orig"></p>
+        <p class="shelf-deck" id="shelf-deck"></p>
+        <div class="shelf-actions">
+          <button class="ctl" id="prev" aria-label="Hồ sơ trước">←</button>
+          <a class="open" id="open" href="#lorins-troubles">Mở hồ sơ</a>
+          <button class="ctl" id="next" aria-label="Hồ sơ sau">→</button>
+        </div>
+      </div>
+      <div class="stamps" id="stamps" aria-label="Chọn hồ sơ"></div>
+      <div class="deck-dots" id="deck-dots" aria-hidden="true"></div>
+    </section>
+    <section class="catalog" id="catalog" aria-label="Danh mục hồ sơ"></section>
+  </main>
+
+  <main class="reader" id="reader" hidden></main>
+
+  <footer class="foot" id="foot"></footer>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
