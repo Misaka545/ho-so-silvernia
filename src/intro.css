@@ -2,7 +2,7 @@
 .op-lock, .op-lock body { overflow: hidden; }
 .op {
   position: fixed; inset: 0; z-index: 100; display: grid; place-content: center; text-align: center;
-  background: #1c1916;
+  background: #0b0a08;
   user-select: none; -webkit-user-select: none; pointer-events: none;
 }
 .op-name {
@@ -39,9 +39,8 @@
 .op-ch.c-5 { background: #2d4f8a; color: #f4efe4; font: italic 400 .9em/1 Literata, serif; }
 .op-ch.c-6 { background: #d9d3c4 repeating-linear-gradient(0deg, transparent 0 .12em, rgba(0, 0, 0, .06) .12em .14em); color: #1b1916; font: 700 .9em/1 "Grenze Gotisch", serif; }
 
-/* Viền tối (vignette) và hạt phim động */
+/* Hạt phim động */
 .op-fx { position: absolute; inset: 0; pointer-events: none; }
-.op-fx::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 72% 68% at 50% 50%, transparent 30%, rgba(0, 0, 0, .55) 70%, rgba(0, 0, 0, .92) 100%); }
 .op-fx::after {
   content: ""; position: absolute; inset: -50%; opacity: .22; mix-blend-mode: overlay;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
