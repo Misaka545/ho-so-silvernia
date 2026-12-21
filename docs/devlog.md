@@ -105,6 +105,26 @@ Hồi IV của chương I, mã 1005 trên Kaiden.gg. Bốn Cảnh: Informant (v�
 
 **Nguồn.** Xem [source.md](../source.md).
 
+## Vụ án chính 05: Vụ án Cinderella (Cinderellas Case)
+
+Hồi V của chương I, mã 1006 trên Kaiden.gg (tên vụ trong game viết “Cinderellas Case”, không có dấu nháy). Hai Cảnh: Off the Rails (tỉnh dậy trên chuyến tàu đêm của công ty đường sắt Boulden cùng Grimm, giải câu đố bạc bị trộm, chặn Vorch, Munin bắn Ashley) và Her Heart (ký ức của Ashley, trận đấu với Cinderella, Paraffin lộ mặt, Hugin xuất hiện, trận nổ). Nhiệm vụ Off the Rails bắt đầu từ cuối Hồi IV (bến cảng Bridgehead) và kéo sang Hồi V; Her Heart kết thúc ở thẻ tiêu đề Hồi VI. Vụ khép lại ở giữa Cảnh Off the Rails; phần sau nằm trong trường `after`.
+
+**Đã đối chiếu.** Lời thoại theo video “Silver Palace 1.0 - Act 5: Off the Rails” của kênh Arie seventline (trọn Act V tới câu “Fight fire with fire”, 57:41; video tắt phụ đề và bảng nhiệm vụ), đối chiếu với đoạn Act V trong bản nhân vật nữ của kênh Segiri (từ mốc 8:51:10, tới khoảng 9:53:10), nơi phụ đề trong game hiện tên người nói. Đầu video “Act 6: Farewell” của kênh Arie mở ngay ở phòng khám của Firtho, nên Hồi V kết thúc ở trận nổ. Ranh giới Cảnh theo tên nhiệm vụ ở góc màn hình bản Segiri: “Off the Rails · Go to the front of the train and bring it to a stop” lúc khoảng 9:16:45, “Her Heart · Listen to Ashley's thoughts” lúc khoảng 9:27:40. Tên riêng đọc trên phụ đề bản Segiri: Miya và Rachel (hai nữ công nhân đã chết), Florina (người dạy Ashley may), Quadric Emporium, các nhãn người nói “Vorsch | Factory Boss”, “Mysterious Man”, “Detective”, “Partner”. Chỗ khác theo giới tính, truyện theo bản Segiri: Vorch hứa nói ra kẻ đã giết “em trai” Thám tử trên khinh khí cầu (bản Arie: “chị gái”); người cùng chiến đấu ở trận cuối là cộng sự Hugin, nhãn “Partner” (bản Arie là người chị). Mười hai manh mối, sáu bước suy luận và cảnh mở, cảnh kết lấy theo trang vụ trên SilverPalace.life; ảnh bảng, ảnh manh mối và ảnh kết (cảnh kết của vụ) là ảnh trong game từ trang ấy.
+
+**Chưa có nguồn xác nhận.**
+
+- Các câu trong cảnh phim không có nhãn người nói: “I never mentioned my nightmares”, “I'll be waiting at the end of the truth”, “You are never truly alone”, “Detectives aren't so easy to kill”, cùng câu hỏi “Are all purists this insane?” và câu đáp. Truyện viết theo mạch cảnh (Munin ngã xuống, Hugin hiện ra trong luồng sáng) và tránh gán chắc người nói ở những câu này.
+- Câu “When my mother fell…” trong ký ức của Ashley bị cắt giữa chừng; truyện viết “mẹ cô gục ngã”, không nói rõ chuyện gì.
+- Đoạn sau câu “Fight fire with fire” không có lời thoại; khung hình bản Segiri cho thấy hai chị em lao vào Paraffin, một cỗ Reactor rực lửa rồi một vụ nổ lớn. Truyện chỉ viết tới đó; Hồi VI cho biết Munin và Ashley được đào ra từ đống đổ nát.
+- Lời của Vorch “I know what you seek… who killed your brother on that airship” là lời hắn tự nói; Hồi V chưa cho biết hắn có thật sự biết hay không.
+- Câu “Here, a token of my appreciation” sau màn chạy trên nóc toa không rõ ai nói; truyện bỏ.
+- Cô thư ký của United Mining Industry được Thám tử gọi tên trong bản chép lời (nghe như “Bentham”), chưa đọc được trên phụ đề; truyện không gọi tên.
+- Tên trang kết “Lọ Lem tái sinh từ tro” do dự án đặt.
+
+**Phần viết thêm.** Vài câu nối đoạn, tên các phần. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
+
+**Nguồn.** Xem [source.md](../source.md).
+
 ## Kỳ án bên lề 01: Rắc rối của Lorin (Lorin's Troubles)
 
 **Đã đối chiếu.** Đối chiếu với playthrough nhiệm vụ “A Terrible Role Model” (kênh Mobile Game): Lorin ngủ gục ở bàn, chính ông gọi Thám tử quay lại Silvernia; găng đấm bốc sờn rách; cốc cà phê còn bốc hơi; chồng hồ sơ có ghi chú và chữ ký của Lorin; Thám tử lần theo đơn khiếu nại, đuổi theo và đánh bại bộ ba côn đồ; nửa huy hiệu Trường Luyện kim; bức graffiti và chữ ký “Silverfist”; các câu suy luận trên bảng (chữ S và R quen thuộc); câu cuối định tìm lại đám côn đồ.
@@ -528,6 +548,11 @@ Vụ thứ ba và cuối cùng của mục Old Tales (Chuyện xưa) trên Silve
 | Lời nguyền móng ngựa | The Horseshoe Curse |
 | Quảng trường Belfry | Belfry Square |
 | Thám tử đang lên | Rising Detective |
+| Vụ án Cinderella | Cinderellas Case |
+| Kẻ Thuần khiết | Purist |
+| Paraffin | Paraffin |
+| Đoàn tàu | Train |
+| Cổng an ninh | Security Gate |
 | Vũ hội đêm hạ chí | Midsummer Night's Ballroom |
 | Nhà Flora | House Flora |
 | Văn phòng bí mật | Secret Office |
@@ -564,3 +589,4 @@ Vụ thứ ba và cuối cùng của mục Old Tales (Chuyện xưa) trên Silve
 - 22.12.2026: rút gọn đoạn mở đầu theo yêu cầu: chỉ còn tiêu đề “Hồ sơ Silvernia” nhấp nháy đổi kiểu chữ rồi khóa lại (khoảng 2,4 giây), nền đen phẳng không quầng sáng; thêm kiểu chữ cắt từ báo, tạp chí (mẩu giấy màu, mép cắt răng cưa, nghiêng ngẫu nhiên). Bỏ màn hình tra cứu, các cảnh cận, dòng chữ nhỏ dưới tiêu đề, nút bỏ qua và nút xem lại ở chân trang. Chỉ chạy một lần mỗi phiên khi vào trang chủ.
 - 22.12.2026: đoạn mở đầu chậm lại (đổi kiểu chữ mỗi 0,12 giây, giữ tiêu đề lâu hơn, tổng khoảng 5 giây), bỏ quầng sáng quanh chữ, thêm viền tối (vignette) trên nền xám đen, hạt phim đậm hơn một chút.
 - 22.12.2026: bỏ viền tối (vignette) ở đoạn mở đầu, nền trở lại đen phẳng #0b0a08; giữ hạt phim.
+- 22.12.2026: viết Vụ án chính 05 (Cinderellas Case, Hồi V, hai Cảnh Off the Rails và Her Heart).

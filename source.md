@@ -40,6 +40,14 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 - [Silver Palace 1.0 - Full Game Playthrough (Female MC) (kênh Segiri)](https://www.youtube.com/watch?v=w66TBiNwSu0): đoạn vũ hội (khoảng 4:12:00–4:31:00) và Act IV (từ 7:37:14), đối chiếu theo bản nhân vật nữ
 - [SilverPalace.life: Case of the Rising Detective's Death](https://silverpalace.life/database/cases/case-of-the-rising-detectives-death/): sáu thẻ manh mối, các bước suy luận, cảnh kết, ảnh bảng, ảnh manh mối và ảnh kết
 
+## Vụ án chính 05: Vụ án Cinderella (Cinderellas Case)
+
+- [Silver Palace 1.0 - Act 5: Off the Rails | Main Story Walkthrough (kênh Arie seventline)](https://www.youtube.com/watch?v=6aFY0YcZeQo): trọn Act V, nguồn lời thoại
+- [Silver Palace 1.0 - Act 6: Farewell (Ending) | Main Story Walkthrough (kênh Arie seventline)](https://www.youtube.com/watch?v=dLpZyEhgSuM): đầu video, để xác định điểm kết của Hồi V
+- [Silver Palace 1.0 - Full Game Playthrough (Female MC) (kênh Segiri)](https://www.youtube.com/watch?v=w66TBiNwSu0): Act V (từ 8:51:10), đối chiếu theo bản nhân vật nữ, tên người nói và ranh giới Cảnh
+- [SilverPalace.life: Cinderellas Case](https://silverpalace.life/database/cases/cinderellas-case/): mười hai thẻ manh mối, các bước suy luận, cảnh mở, cảnh kết, ảnh bảng, ảnh manh mối và ảnh kết
+- [Nerd's Chalk: Silver Palace Her Heart Walkthrough](https://nerdschalk.com/her-heart-walkthrough-silver-palace/): điểm bắt đầu và kết thúc của Cảnh Her Heart
+
 ## Kỳ án bên lề 01: Rắc rối của Lorin (Lorin's Troubles)
 
 - [A Terrible Role Model Walkthrough (kênh Mobile Game)](https://www.youtube.com/watch?v=ej7WKyoRJBk): playthrough nhiệm vụ chứa vụ án
