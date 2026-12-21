@@ -179,12 +179,26 @@ import { createDeck } from './deck.js';
       if (r.top < vh * 0.35) on = id;
     }
     readerEl.querySelectorAll('[data-go]').forEach(b => b.classList.toggle('on', b.dataset.go === on));
+    // Trên màn hẹp, Mục lục của trang đọc là một dải ngang: kéo mục đang đọc vào tầm nhìn.
+    if (on !== tocOn) {
+      tocOn = on;
+      const btn = readerEl.querySelector(`[data-go="${on}"]`), ol = btn?.closest('ol');
+      if (ol && ol.scrollWidth > ol.clientWidth) ol.scrollTo({ left: btn.parentElement.offsetLeft - ol.offsetLeft - 8, behavior: reduce ? 'auto' : 'smooth' });
+    }
   }
+  let tocOn = null;
+  // Khoảng chừa khi nhảy tới một phần: thanh trên cùng, cộng dải Mục lục khi nó dính ngang ở màn hẹp
+  // và phần đích nằm trong cùng khối truyện (ra ngoài khối đó thì dải Mục lục không còn dính).
+  const jumpOffset = target => {
+    const toc = readerEl.querySelector('.r-toc');
+    const sticky = toc && toc.parentElement.contains(target) && getComputedStyle(toc).position === 'sticky' && toc.getBoundingClientRect().width > innerWidth * 0.8;
+    return -(document.querySelector('.bar').offsetHeight + (sticky ? toc.offsetHeight : 0) + 16);
+  };
   const bar = document.querySelector('.bar');
   lenis.on('scroll', () => { trackToc(); bar.classList.toggle('scrolled', scrollY > 40); });
   readerEl.addEventListener('click', e => {
     const go = e.target.closest('[data-go]');
-    if (go) lenis.scrollTo('#' + go.dataset.go, { offset: -80, duration: reduce ? 0 : 1.2 });
+    if (go) lenis.scrollTo('#' + go.dataset.go, { offset: jumpOffset(document.getElementById(go.dataset.go)), duration: reduce ? 0 : 1.2 });
   });
 
   function apply() {
