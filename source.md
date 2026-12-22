@@ -181,6 +181,7 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 - [The Resurrection Mystery Evidence Board (Endings 2 & 3)](https://www.youtube.com/watch?v=QnUn7XP4aPY): hai kết còn lại trên Bảng bằng chứng
 - [SilverPalace.life: The Resurrection Mystery](https://silverpalace.life/database/cases/the-resurrection-mystery/): manh mối, bảng suy luận, ba kết, tóm tắt sự thật
 - [Kaiden.gg: The Resurrection Mystery](https://www.kaiden.gg/silver-palace/cases/the-resurrection-mystery-3001/): ảnh Bảng bằng chứng và manh mối
+- [Silver Palace - Firtho Curious Deduction Story Quest - The Resurrection Mystery (Full Playthrough), kênh Streetwise Rhapsody](https://www.youtube.com/watch?v=SG1L0WVk4bU): trọn vụ có lồng tiếng
 
 ## Chuyện xưa 01: Truyền thuyết chó sói người (Legend of the Werehound)
 
