@@ -591,3 +591,4 @@ Vụ thứ ba và cuối cùng của mục Old Tales (Chuyện xưa) trên Silve
 - 22.12.2026: bỏ viền tối (vignette) ở đoạn mở đầu, nền trở lại đen phẳng #0b0a08; giữ hạt phim.
 - 22.12.2026: viết Vụ án chính 05 (Cinderellas Case, Hồi V, hai Cảnh Off the Rails và Her Heart).
 - 22.12.2026: tối ưu cho điện thoại: dãy vạch chỉ vị trí carousel co giãn theo bề ngang (27 vạch cố định trước đây tràn khỏi màn hình); nhảy tới một phần từ dải Mục lục ngang chừa đủ chỗ cho dải ấy, và mục đang đọc tự cuộn vào tầm nhìn; thẻ manh mối xếp ảnh nhỏ bên trái, chữ bên phải; dấu Case Closed nhỏ lại; hàng trong danh mục gọn hơn; hiệu ứng hover chỉ bật trên thiết bị có chuột để không bị dính sau khi chạm.
+- 22.12.2026: đổi danh xưng của Grimm từ “gã” sang “cậu” trong Vụ án chính 01, 02, 03 và 05 theo yêu cầu.
