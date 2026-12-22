@@ -11,6 +11,8 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 - [Kênh Mobile Game trên YouTube](https://www.youtube.com/watch?v=Zej19AcGJZo): video playthrough, nguồn đọc lời thoại trong game
 - [Silver Palace Fan Content & Streaming Guidelines](https://silverpalace.elementagames.com/en-us/newsDetail?id=86): trang chính thức của Elementa
 - [Phosphor Icons](https://phosphoricons.com) (giấy phép MIT, Copyright (c) 2023 Phosphor Icons): kính lúp `magnifying-glass` (nét bold) trong icon trang
+- [Silver Palace PS5 - Full Playthrough (kênh Admiralvic)](https://www.youtube.com/watch?v=uXqrzKEV3fw): bản chơi nhân vật chính nữ, lồng tiếng và phụ đề tiếng Anh, dùng để đối chiếu sáu Vụ án chính và Suy luận kỳ thú 01
+- [Wiki Silver Palace trên Fandom](https://silver-palace.fandom.com/): đối chiếu tên riêng và lời thoại
 
 ## Vụ án chính 01: Vụ tro tàn vô danh (The Nameless Ashes Case)
 
@@ -98,6 +100,8 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 - [Silver Palace - Exploration Part 2 | Between Meals Quest (kênh Senifler)](https://www.youtube.com/watch?v=ve5W2t5pMkg): đoạn nói chuyện với viên cảnh sát sau kết luận
 - [SilverPalace.life: Between Meals](https://silverpalace.life/database/cases/between-meals/): manh mối, bảng suy luận, tóm tắt sự thật
 - [Kaiden.gg: Between Meals](https://www.kaiden.gg/silver-palace/cases/between-meals-2006/): ảnh Bảng bằng chứng và manh mối
+- [Entre comidas (kênh Ese_Uri ES)](https://www.youtube.com/watch?v=IvQLYyjqu1M): trọn vụ, phụ đề tiếng Tây Ban Nha
+- [Legend of the Werehound Quest Guide (kênh Ren & Ryl)](https://www.youtube.com/watch?v=2T_d_8l85aw&t=12s): đoạn đầu là Between Meals, lời thoại tiếng Anh
 
 ## Kỳ án bên lề 07: Chất độc màu son (The Scarlet Poison)
 
@@ -170,6 +174,7 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 - [Donde hay voluntad (kênh Ese_Uri ES)](https://www.youtube.com/watch?v=UejFW6zNM38): trọn vụ, cả hai kết, phụ đề tiếng Tây Ban Nha
 - [SilverPalace.life: Where There's a Will](https://silverpalace.life/database/cases/where-theres-a-will/): manh mối, bảng suy luận, tóm tắt sự thật
 - [Kaiden.gg: The Immaterial Bludgeon](https://www.kaiden.gg/silver-palace/cases/the-immaterial-bludgeon-2016/): ảnh Bảng bằng chứng và manh mối (Kaiden.gg dùng tên này cho vụ)
+- [Bản phát trực tiếp tiếng Anh (kênh CGInferno)](https://www.youtube.com/watch?v=l-8Co_4a_No&t=6750s): vụ này từ 1:52:30
 
 ## Kỳ án bên lề 17: Chậu hồng trà (The Potted Rose)
 
@@ -178,12 +183,14 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 - [La rosa en maceta (kênh Ese_Uri ES)](https://www.youtube.com/watch?v=d9QKoXn-HH8): trọn vụ, cả hai kết, phụ đề tiếng Tây Ban Nha
 - [SilverPalace.life: The Potted Rose](https://silverpalace.life/database/cases/the-potted-rose/): manh mối, bảng suy luận, tóm tắt sự thật
 - [Kaiden.gg: The Potted Rose](https://www.kaiden.gg/silver-palace/cases/the-potted-rose-2017/): ảnh Bảng bằng chứng và manh mối
+- [Silver Palace (kênh Pk-Gaming)](https://www.youtube.com/watch?v=QwhKhPNeUcs&t=330s): vụ này từ 5:30, lời thoại tiếng Anh
 
 ## Kỳ án bên lề 18: Bóng người biến mất (The Vanishing Silhouette)
 
 - [Untold Cases Part 2 (kênh Mobile Game)](https://www.youtube.com/watch?v=Zej19AcGJZo&t=2450s): playthrough từ 40:50
 - [SilverPalace.life: The Vanishing Silhouette](https://silverpalace.life/database/cases/the-vanishing-silhouette/): manh mối, bảng suy luận, tóm tắt sự thật
 - [Kaiden.gg: The Vanishing Silhouette](https://www.kaiden.gg/silver-palace/cases/the-vanishing-silhouette-2018/): ảnh Bảng bằng chứng và manh mối
+- [Bản phát trực tiếp tiếng Anh (kênh CGInferno)](https://www.youtube.com/watch?v=l-8Co_4a_No&t=8064s): vụ này từ 2:14:24
 
 ## Suy luận kỳ thú 01: Bí ẩn hồi sinh (The Resurrection Mystery)
 
@@ -192,6 +199,7 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 - [SilverPalace.life: The Resurrection Mystery](https://silverpalace.life/database/cases/the-resurrection-mystery/): manh mối, bảng suy luận, ba kết, tóm tắt sự thật
 - [Kaiden.gg: The Resurrection Mystery](https://www.kaiden.gg/silver-palace/cases/the-resurrection-mystery-3001/): ảnh Bảng bằng chứng và manh mối
 - [Silver Palace - Firtho Curious Deduction Story Quest - The Resurrection Mystery (Full Playthrough), kênh Streetwise Rhapsody](https://www.youtube.com/watch?v=SG1L0WVk4bU): trọn vụ có lồng tiếng
+- [Silver Palace PS5 - Full Playthrough (kênh Admiralvic)](https://www.youtube.com/watch?v=uXqrzKEV3fw&t=10440s): trọn vụ từ 2:54:00 tới 5:13:40, nguồn lời thoại của phần sau Bảng bằng chứng
 
 ## Chuyện xưa 01: Truyền thuyết ma chó săn (Legend of the Werehound)
 
@@ -200,6 +208,8 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 - [SilverPalace.life: Legend of the Werehound](https://silverpalace.life/database/cases/legend-of-the-werehound/): manh mối, bảng suy luận, cảnh kết
 - [Kaiden.gg: Legend of the Werehound](https://www.kaiden.gg/silver-palace/cases/legend-of-the-werehound-4001/): ảnh Bảng bằng chứng và manh mối
 - [Silver Palace - Exploration Part 7 | Legend of the Werehound Quest (kênh Senifler)](https://www.youtube.com/watch?v=K1z92RcDd-g): đoạn ở quán cà phê và cuộc gặp Rex sau hang ổ
+- [Leyenda del sabueso (kênh Ese_Uri ES)](https://www.youtube.com/watch?v=j9Xp6Q5zARE): trọn vụ, phụ đề tiếng Tây Ban Nha
+- [Legend of the Werehound Quest Guide (kênh Ren & Ryl)](https://www.youtube.com/watch?v=2T_d_8l85aw): trọn vụ, lời thoại tiếng Anh
 
 ## Chuyện xưa 02: Giai thoại người ngoài hành tinh (Extraterrestrial Tales)
 
