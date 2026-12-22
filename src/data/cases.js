@@ -878,17 +878,23 @@ export const cases = [
     brief: 'Một người đàn ông chết trong giấc ngủ vì ngộ độc khí than, cửa sổ đóng kín, lò sưởi cháy suốt đêm. Mấy ngày trước, anh vừa cãi nhau to với em gái về chuyện cô sắp lấy chồng.',
     story: [
       { h: 'Người đàn ông bồn chồn', p: [
-        'Ở Riverside trên phố Morgue, một người đàn ông bồn chồn lẩm bẩm rằng báo cảnh sát chỉ làm mọi chuyện tệ thêm. Thám tử dừng lại hỏi: có chuyện gì sao, sao lại nhắc tới cảnh sát?',
-        'Căn hộ của người chết là kiểu nhà thường thấy: phòng ngoài thông thẳng vào một phòng ngủ nhỏ. Người em gái đứng đó, mặt buồn rười rượi; bên cạnh là một chàng trai mặc áo khoác đỏ. Thi thể vẫn còn trong phòng, Thám tử phải cẩn thận để không xáo trộn gì.',
-        'Căn hộ chật, chỉ có một lò sưởi nhỏ, vẫn còn ấm, hẳn vừa tắt chưa lâu.',
-        'Người em gái, Marsha, chưa gặp lại anh mình từ sau trận cãi nhau. Sáng nay tan ca đêm ở xưởng dệt, cô ghé qua nhà anh trên đường về và là người đầu tiên phát hiện thi thể. <span class="clue" data-clue="sister">Danh tính người em gái.</span>'
+        'Ở Riverside trên phố Morgue, một người đàn ông bồn chồn lẩm bẩm rằng báo cảnh sát chỉ làm mọi chuyện tệ thêm. Thám tử dừng lại hỏi: có chuyện gì sao, sao lại nhắc tới cảnh sát? Anh ta gạt đi, bảo chỉ là chuyện trong nhà. Nhưng cô gái đứng khóc bên cạnh nhận ra Thám tử: nếu là thám tử thì họ chẳng còn gì phải lo nữa.',
+        'Người đàn ông không vui. Thuê thám tử làm gì, cũng chỉ là một viên cảnh sát có tiếng hơn chút thôi; Marsha đã có anh ta đây rồi. Marsha đáp cô biết, nhưng nếu không thử, cô sẽ không bao giờ tha thứ cho mình. Tốn bao nhiêu cô cũng trả.',
+        'Thám tử nhận lời. Lúc này người đàn ông mới chịu kể: anh ta tên Henry, Marsha là vợ chưa cưới của anh ta. Anh trai Marsha, Martin, sống ở đây. Sáng sớm nay họ thấy Martin chết trên giường. Chắc anh ấy quên mở ống khói lò sưởi nên ngạt khí. Marsha thì sợ một khi thành vụ án, người ta sẽ động tới thi thể anh mình. Henry thêm vào: dạo này bao nhiêu chuyện lạ mà chuyện nào rồi cũng bị gọi là tai nạn, chuyện của họ chắc cũng thế thôi.',
+        'Marsha xin Thám tử đừng làm phiền tới anh cô. Điều tra mà không được khám người chết thì khó, nhưng Thám tử hứa sẽ giữ lời, và nhờ hai người báo cho Sở Cảnh sát. Henry ngạc nhiên: vẫn phải báo sao? Vẫn phải báo. Đây có thể là án mạng, mà tin đồn thì lan nhanh lắm. Thám tử vẫn lo phần điều tra, khi cảnh sát tới sẽ nói cho cả hai biết mình tìm được gì.'
       ]},
       { h: 'Phòng ngủ khép kín', p: [
-        'Vẫn phải xác định nguyên nhân cái chết. Thi thể có dấu hiệu điển hình của ngộ độc khí than. Người chết ra đi trong giấc ngủ, mọi cửa sổ đóng chặt, và cả phòng ngủ sực mùi băng phiến. <span class="clue" data-clue="odour">Mùi lạ ở hiện trường.</span> May là chưa ai mở cửa sổ cho thoáng, nên hiện trường vẫn còn nguyên.',
+        'Căn hộ của Martin là kiểu nhà thường thấy: phòng ngoài thông thẳng vào một phòng ngủ nhỏ. Cả căn chỉ có một lò sưởi nhỏ ở phòng ngoài, vẫn còn ấm, hẳn vừa tắt chưa lâu.',
+        'Thi thể vẫn nằm trong phòng ngủ, Thám tử phải cẩn thận để không xáo trộn gì. Nhìn qua cũng thấy dấu hiệu điển hình của ngộ độc khí than. Martin ra đi trong giấc ngủ, mọi cửa sổ đóng chặt. Nhưng khí than không màu, không mùi, vậy mà cả phòng ngủ lại sực mùi băng phiến. <span class="clue" data-clue="odour">Mùi lạ ở hiện trường.</span> May là chưa ai mở cửa sổ cho thoáng, nên hiện trường vẫn còn nguyên.',
         'Ở một góc phòng ngủ, một cỗ máy làm lạnh Glacies Reactor đang chạy rì rì, đặt khuất nên rất dễ bỏ qua. <span class="clue" data-clue="reactor">Máy Glacies Reactor.</span> Thảo nào lò sưởi cháy suốt đêm mà phòng vẫn không thấy bí.',
         'Ống khói bị đóng, khói không thoát ra được. Lá chắn ống khói của lò sưởi đóng kín, và đó là nguyên nhân chính sinh ra khói độc. <span class="clue" data-clue="flue">Ống khói bị đóng.</span>',
-        'Trong đám tro có một mảnh dẹt màu xanh lục, không giống than củi hay gỗ. Mảnh cháy ấy to cỡ móng tay cái người lớn. <span class="clue" data-clue="residue">Mảnh cháy trong lò sưởi.</span> Trên lớp gạch lót lò sưởi có thứ gì đó chảy thành giọt. Là sáp? Lá chắn ống khói cũng dính đúng thứ sáp ấy. <span class="clue" data-clue="wax">Giọt sáp.</span>',
-        'Hàng xóm kể vài hôm trước nghe hai anh em cãi nhau dữ dội về chuyện cô em đính hôn. Không ưng mối này, người anh mắng em gái dám cãi lời, thề không bỏ ra một đồng hồi môn nào, còn dọa làm ầm lên ở xưởng để cô bị đuổi việc. <span class="clue" data-clue="objection">Người anh phản đối.</span>',
+        'Trong đám tro có một mảnh dẹt màu xanh lục, không giống than củi hay gỗ. Mảnh cháy ấy to cỡ móng tay cái người lớn. <span class="clue" data-clue="residue">Mảnh cháy trong lò sưởi.</span> Trên lớp gạch lót lò sưởi có thứ gì đó chảy thành giọt. Là sáp? Lá chắn ống khói cũng dính đúng thứ sáp ấy. <span class="clue" data-clue="wax">Giọt sáp.</span>'
+      ]},
+      { h: 'Ba người ở phòng ngoài', p: [
+        'Trong nhà còn một người đàn ông lạ, vừa thấy Thám tử đã reo lên rằng mình đang đi tìm. Ông ta ở gần đây, sáng nay thấy có chuyện nên sang giúp. Lúc ấy hai người kia rối tới mức đứng còn không vững, nên chính ông đã lo dập cái lò sưởi. Rồi ông quả quyết: đây là án mạng! Mấy hôm trước Martin vừa cãi nhau to với em gái, hôm nay đã chết, trùng hợp sao được.',
+        'Cãi nhau trong nhà mấy khi thành án mạng, Thám tử hỏi ông có nghe được họ cãi vì chuyện gì không. Hai anh em lúc nào cũng cãi, tường nhà lại dày nên ông chẳng bao giờ nghe ra, nhưng hôm ấy to tiếng tới mức nghe rõ mồn một. Martin không cho Marsha lấy chồng, thề nếu cô cưới thì đừng hòng có một xu hồi môn, còn dọa sẽ làm ầm lên ở xưởng cho cô bị đuổi việc. <span class="clue" data-clue="objection">Người anh phản đối.</span> Thám tử cảm ơn và khuyên ông về nhà trước cho an toàn.',
+        'Henry đang dỗ dành Marsha rằng anh ta sẽ không bao giờ bỏ cô. Bị hỏi tới, anh ta nói mình chẳng biết gì. Sáng nay có người trong xóm bảo khu này xảy ra chuyện, nhớ ra anh trai Marsha ở gần đấy nên anh ta qua xem. Cũng chẳng làm được gì nhiều, chỉ biết cố an ủi cô.',
+        'Marsha vẫn chưa nguôi: sao những lời cuối cùng anh nói với cô lại là mấy lời ấy? Thám tử để ý váy cô bám đầy xơ vải. Cô làm ở xưởng dệt, phủi mãi vẫn bám lại nên quen rồi. Từ trận cãi nhau đến giờ cô chưa gặp lại anh. Sáng nay tan ca đêm, cô đi dạo, rồi lúc nào không hay đã đứng trước cửa nhà anh. Cô còn đang nghĩ xem nên nói gì thì gõ mãi không ai ra mở. Cô lấy chìa khóa dự phòng mở cửa, và thấy anh mình nằm đó. <span class="clue" data-clue="sister">Danh tính người em gái.</span> Martin sống một mình, thỉnh thoảng cô vẫn tới dọn dẹp giúp anh.',
         'Vậy là đủ. Đến lúc bắt đầu suy luận.'
       ]}
     ],
@@ -914,11 +920,16 @@ export const cases = [
       p: [
         'Miếng gảy đàn guitar thường làm bằng celluloid, một chất rất dễ cháy, khi cháy lại bốc mùi long não hắc. Rõ ràng đêm ấy, một thứ như thế đã rơi vào lò sưởi.',
         'Tức giận vì người anh một mực ngăn cản hôn sự, chàng hôn phu của cô em, vốn là một tay chơi guitar, đã lên kế hoạch giết người. Anh giấu một cỗ Glacies Reactor trong phòng nạn nhân để buộc nạn nhân phải đốt lò cho ấm. Nạn nhân đóng cửa sổ, nhưng lẽ ra ống khói vẫn thoát khói an toàn. Hung thủ đã dựng cơ quan bằng sáp trên lá chắn ống khói; lò cháy lên, sáp chảy, ống khói không còn mở được nữa.',
-        'Trong lúc dựng bẫy, anh lỡ đánh rơi miếng gảy đàn. Nó cháy trong lò, để lại thứ mùi đến sáng hôm sau vẫn còn. Hôn phu của cô em gái mới là hung thủ thật. Đến lúc nói chuyện với cậu ta.'
+        'Trong lúc dựng bẫy, anh lỡ đánh rơi miếng gảy đàn. Nó cháy trong lò, để lại thứ mùi đến sáng hôm sau vẫn còn. Hôn phu của cô em gái mới là hung thủ thật.',
+        'Trước mặt Marsha, Henry và viên cảnh sát, Thám tử nói điều sắp kể sẽ rất khó nghe, rồi kể hết: cỗ máy làm lạnh, lò sưởi, lá chắn sập xuống. Vậy là có người sắp đặt, Marsha bàng hoàng, nhưng làm sao tìm ra kẻ ấy? Mùi băng phiến trong phòng là từ một miếng gảy đàn bị cháy. Marsha hiểu ra. Thám tử quay sang Henry: có lẽ chính anh nên nói sự thật cho vợ chưa cưới của mình.',
+        'Henry lẩm bẩm rằng mình thiếu mất một miếng gảy, hóa ra là rơi ở đây. Marsha gào lên: Martin là người thân duy nhất cô còn lại, sao anh nỡ giết anh ấy? Henry nói mình không thể để Martin làm hại cô, rằng thứ tình cảm Martin dành cho em gái đã méo mó từ lâu mà cô không nhận ra. Anh ta tính chuyện này đã lâu, biết có ngày bị phát hiện mà chưa từng sợ, vì yêu cô. Martin còn sống thì hai người không bao giờ cưới được nhau.',
+        'Cô có thể khuyên được anh ấy, có thể nói chuyện với anh ấy mà, Marsha đáp. Còn việc Henry đã làm... Cô không nói hết câu. Lời ủy thác đã xong, hung thủ đã rõ. Viên cảnh sát cảm ơn Thám tử rồi giải Henry đi.'
       ]},
     alt: { h: 'Tình yêu tìm đường thoát', orig: 'Love Seeking Flight', img: 'alt', p: [
       'Nếu chọn <span class="clue">Danh tính người em gái</span> và <span class="clue">Mùi lạ ở hiện trường</span>, lời giải sẽ là: cô em gái làm ở xưởng dệt, nơi người ta dùng rất nhiều băng phiến để giữ vải. Người làm dệt thì có sẵn băng phiến.',
-      'Khi tới dựng cơ quan bằng sáp, Marsha đã mang theo mùi ấy vào phòng mà quên giũ đi. Căn phòng đóng kín suốt đêm, nên đến sáng mùi vẫn còn. Cô em gái là hung thủ. Đến lúc nói chuyện với cô.'
+      'Khi tới dựng cơ quan bằng sáp, Marsha đã mang theo mùi ấy vào phòng mà quên giũ đi. Căn phòng đóng kín suốt đêm, nên đến sáng mùi vẫn còn. Cô em gái là hung thủ.',
+      'Nghe Thám tử buộc tội, Marsha chết lặng: cô giết chính anh mình ư? Henry phản bác ngay. Nếu Marsha là hung thủ thì theo chính lời Thám tử, cô phải dựng bẫy xong rồi đi từ trước khi Martin về. Suốt lúc ấy cửa sổ giữa nhà vẫn mở, mùi gì bám trên áo cô cũng đã bay hết từ lâu.',
+      'Viên cảnh sát nghe cả hai bên rồi thừa nhận chưa đủ bằng chứng để buộc tội cô. Henry hừ một tiếng: đã bảo mà, thám tử cũng đâu phải lúc nào cũng tin được. Anh ta khuyên Marsha rằng cái chết của Martin là một tai nạn đáng buồn, còn hai người vẫn có cả cuộc đời phía trước. Marsha xin lỗi Thám tử, và xin khép vụ này lại ở đây.'
     ]},
     clues: [
       { k: 'wax', vn: 'Giọt sáp', en: 'Droplet-Shaped Wax', d: 'Những giọt sáp bắn trên gạch lò sưởi; lá chắn ống khói cũng dính đúng thứ sáp ấy.' },
@@ -1079,7 +1090,9 @@ export const cases = [
       { h: 'Lá thư của phu nhân Maria', p: [
         'Chánh thanh tra Lorin đang than thở với Thám tử: phân loại báo cáo tội phạm hải quân với sổ bảo trì thiết bị mới thật là đau đầu, ông chỉ muốn trốn đống ấy thêm chút nữa.',
         'Thám tử nhận được một lá thư của phu nhân Maria. Thư viết rằng trong dinh thự nhà Williams có một hồn ma không yên. Có gì đó không ổn. Thám tử quyết định đến xem.',
-        'Ở dinh thự, cô hầu gái Sidney cho biết từ sau chuyện đêm qua, phu nhân cứ ở lì trong phòng làm việc. Phu nhân Maria nói thật ngại khi làm phiền đột ngột thế này, nhưng Thám tử là người duy nhất bà tin được. Thám tử đáp đó là việc của mình, và đề nghị bắt đầu từ chuyện đêm qua.'
+        'Ở dinh thự, cô hầu gái Sidney ra đón, mừng vì Thám tử tới đúng lúc, chỉ không ngờ hai người gặp lại trong hoàn cảnh này. Từ sau chuyện đêm qua, phu nhân cứ ở lì trong phòng làm việc, còn Sidney thì chẳng biết phải làm sao. Phu nhân Maria nói thật ngại khi làm phiền đột ngột thế này, nhưng Thám tử là người duy nhất bà tin được. Thám tử đáp đó là việc của mình, và đề nghị bắt đầu từ chuyện đêm qua.',
+        'Bữa tối hôm qua, phu nhân linh cảm có điều chẳng lành. Bà bảo Sidney khóa hết cửa nẻo rồi về phòng ngủ. Từ ngày chồng mất, cuốn nhật ký ông để lại là thứ duy nhất khiến bà còn thấy ông ở gần. Chín giờ trời đổ mưa, bà vẫn đang đọc nhật ký, tim đập nhanh, bồn chồn không yên, cố thức chứ không chịu ngủ.',
+        'Khoảng một tiếng sau, ngoài cửa sổ vọng tới giọng một người đàn ông. Bà xuống xem thì trong phòng làm việc chỉ có Sidney, mặt cắt không còn giọt máu. Sidney nói cô thấy một bóng người đi vào phòng, nhưng khi cô bước vào thì bóng ấy đã tan mất. Phu nhân ngập ngừng: bà đã nghĩ, đã mong đó là Howard trở về. Rồi bà lại ho. Sức khỏe bà vốn yếu. Thám tử cứ xem bất cứ chỗ nào trong nhà, cần biết thêm gì thì hỏi Sidney.'
       ]},
       { h: 'Phòng làm việc', p: [
         'Hiện trường gần như chưa ai đụng tới. Thám tử bắt đầu xem xét xung quanh.',
@@ -1088,10 +1101,11 @@ export const cases = [
         'Giữa các kệ sách có một tấm áo choàng thêu hoa diên vĩ, huy hiệu của nhà Flora. Có ai cố tình giấu nó ở đây? Bên trong bọc một con dao găm chế tác tinh xảo. <span class="clue" data-clue="cloak">Áo choàng trên kệ sách.</span> Trên chuôi khắc hai chữ cái: E. W. <span class="clue" data-clue="dagger">Dao găm khắc chữ.</span>'
       ]},
       { h: 'Người thứ ba', p: [
-        'Ở sảnh vào, tấm thảm dính đất ẩm. Hôm nay lúc Thám tử ra ngoài, mặt đất đã khô, nên dấu đất này không thể do giày của mình. <span class="clue" data-clue="tracks">Dấu bùn trên thảm.</span> Sidney kể trong khoảng tám đến chín giờ tối qua, cô vừa trải một tấm thảm mới ở lối vào. <span class="clue" data-clue="rug">Tấm thảm mới.</span>',
-        'Cũng khoảng tám giờ tối qua, dưới sự giám sát của phu nhân, Sidney đã kiểm tra và khóa hết mọi cửa ra vào, cửa sổ trong dinh thự. <span class="clue" data-clue="door">Cửa đã khóa.</span> Sau thảm kịch của Howard, dinh thự đã thay toàn bộ ổ khóa kiểu mới không thể cạy. Chìa duy nhất luôn nằm trong tay phu nhân. <span class="clue" data-clue="lock">Ổ khóa chắc chắn.</span>',
-        'Sidney thấy một bóng đen, phu nhân Maria nghe thấy giọng đàn ông. Chắc chắn đêm qua trong dinh thự có người thứ ba.',
-        'Trên kệ có cuốn gia huấn của nhà Williams. Nhà Williams vẫn còn giữ nó? Phải xem thử. Mặt trong bìa trước ghi tên các thế hệ trong dòng họ, trong đó có Edgar và Madeline. <span class="clue" data-clue="scripture">Tên trong gia huấn.</span>'
+        'Ở sảnh vào, tấm thảm dính đất ẩm. Hôm nay lúc Thám tử ra ngoài, mặt đất đã khô, nên dấu đất này không thể do giày của mình. <span class="clue" data-clue="tracks">Dấu bùn trên thảm.</span>',
+        'Sidney lo cho phu nhân. Nghe nói bà tin linh hồn ông Howard đã gây ra chuyện đêm qua, cô ngạc nhiên lắm, và sẵn lòng giúp. Giờ trong nhà chỉ còn cô với phu nhân. Ông Howard mất chưa lâu thì Grant cũng xin nghỉ đi tìm chủ mới. Cậu Boris vẫn ở viện điều dưỡng, thỉnh thoảng về thăm, lần gần nhất đã hai tuần. Còn phu nhân thì như quyết tâm nối tiếp công việc nghiên cứu của chồng, cả ngày đóng cửa, không tiếp ai.',
+        'Khoảng tám giờ tối qua, phu nhân sợ đêm có mưa nên dặn Sidney xem lại từng cánh cửa ra vào, cửa sổ, và cô đã khóa hết. <span class="clue" data-clue="door">Cửa đã khóa.</span> Có ai trốn sẵn trong nhà không? Khó lắm, họ đã soát từng góc. Sau thảm kịch của Howard, dinh thự đã thay toàn bộ ổ khóa kiểu mới không thể cạy, chìa duy nhất luôn nằm trong tay phu nhân. <span class="clue" data-clue="lock">Ổ khóa chắc chắn.</span> Cửa sổ thì không mở được từ bên ngoài.',
+        'Khóa cửa xong, phu nhân về phòng, còn Sidney ở lại dọn sảnh và trải một tấm thảm mới ở lối vào. <span class="clue" data-clue="rug">Tấm thảm mới.</span> Chín giờ trời mưa, cô soát cả nhà thêm lần nữa rồi mới ngồi nghỉ, và ngủ quên lúc nào không hay. Khi mở mắt ra, cô thấy một bóng đen chạy vụt đi. Sau đó phu nhân xuống, hai người cùng xem khắp phòng làm việc mà chẳng thấy gì. Cô không nhìn rõ kẻ ấy. Nó biến mất cũng nhanh như lúc hiện ra.',
+        'Sidney thấy một bóng đen, phu nhân Maria nghe thấy giọng đàn ông. Chắc chắn đêm qua trong dinh thự có người thứ ba.'
       ]}
     ],
     deduction: {
@@ -1111,10 +1125,14 @@ export const cases = [
         ]},
         { q: 'Ai là kẻ đồng lõa?', uses: ['desk', 'cloak'], p: [
           'Lúc phu nhân Maria xem phòng làm việc, chỗ đó không có vết nước nào. Nước mưa không thể chỉ rơi đúng lên tờ báo. Có người đã dùng tấm áo choàng lau nước mưa, nhưng người thứ ba thì đã trốn thoát.',
-          'Người duy nhất có cơ hội lau sạch những chỗ còn lại là Sidney. Phải hỏi cô kỹ hơn về vị khách bí ẩn này.'
+          'Người duy nhất có cơ hội lau sạch hiện trường trước khi phu nhân vào là Sidney.',
+          'Thám tử đưa tấm áo choàng ra: kẻ kia vào bằng cửa chính nhờ có người giúp, làm phu nhân tỉnh giấc thì trốn qua cửa sổ, còn người giúp hắn ở lại dùng áo choàng lau nước mưa. Riêng con dao găm thì có chuyện khác, cái đó để Sidney tự kể.',
+          'Sidney xin lỗi, cô không cố ý lừa ai, chỉ là không dám trái lời người ấy. Đêm qua khi mưa vừa ngớt, có tiếng gõ cửa rất khẽ. Cô mở ra thì thấy một người trùm áo choàng kín mặt. Cô chắc chắn mình chưa nghe giọng ấy bao giờ, vậy mà cách nói năng lại quen đến lạ. Người ấy chùi bùn dưới đế giày ở sảnh, cởi áo choàng đưa cho cô vì vải bắt đầu phai màu, rồi đi thẳng tới phòng làm việc như thể thuộc từng ngóc ngách trong nhà.',
+          'Ở đó, người ấy đưa cô con dao găm, bảo là quà cưới cho cậu Boris và cô. Lỡ sau này cậu Boris đối xử tệ với cô, thì cô có thể... Sidney không dám nói tiếp. Mãi cô mới đủ can đảm hỏi người ấy là ai. Người ấy chỉ cười, nói cô biết rồi đấy; nếu thật sự không nhớ ra thì cứ xem cuốn gia huấn trên kệ. Chắc vì nói chuyện hơi to nên họ làm phu nhân thức giấc, và người ấy trèo qua cửa sổ đi mất. Cô hoảng quá, vớ ngay áo choàng lau nước mưa, rồi bọc con dao lại nhét vào giữa các kệ sách.'
         ]},
         { q: 'Nếu Sidney nói thật, vị khách bí ẩn là ai?', uses: ['scripture', 'dagger'], p: [
-          'Tấm áo choàng xuất hiện khó hiểu giữa các kệ sách hẳn có liên quan tới chuyện ở hiện trường. Chuôi dao găm khắc E. W., còn trong gia huấn nhà Williams có cái tên Edgar.',
+          'Cuốn gia huấn vẫn nằm trên kệ. Mặt trong bìa trước ghi tên các thế hệ trong dòng họ, trong đó có Edgar và Madeline. <span class="clue" data-clue="scripture">Tên trong gia huấn.</span> Sidney từng nghe ông chủ nhắc tới nó một lần, hình như bên trong có gia phả nhà Williams. Người khách đêm qua còn nói sẽ ghi cả tên cô vào đó.',
+          'Edgar, Madeline: trùng hợp thôi sao? Chuôi dao găm lại khắc E. W. Firtho từng nói Nam tước Edgar không hề già đi.',
           'Nếu đó thật sự là Nam tước, thì ông ta không chỉ là tổ tiên nhà Williams. Ông ta đã sống từ thời Nữ hoàng Mary? Nếu đến thời gian cũng không giết được Nam tước, e rằng lửa cũng vậy.'
         ]}
       ]
@@ -1125,7 +1143,9 @@ export const cases = [
         'Nam tước Edgar, người tưởng đã chết trong đám cháy, chính là bóng ma đã vào dinh thự đêm ấy. Và tên thật của ông ta là Edgar Williams.',
         'Edgar Williams, rốt cuộc ông là ai? Hay nên hỏi, ông là cái gì?',
         'Một bí ẩn, và người chết sẽ còn trỗi dậy thêm lần nữa trước khi trời sáng.',
-        'Tạm thời mọi chuyện đã rõ. Thám tử dặn phu nhân Maria giữ gìn sức khỏe rồi xin phép cáo từ.'
+        'Nếu nói với phu nhân Maria rằng kẻ giết chồng bà vẫn còn tự do, mà lại chẳng phải con người, thì chỉ gây thêm náo loạn. Thám tử chọn kể chuyện khác: giữa Boris và Sidney hình như có điều gì đó. Phu nhân nói chính bà đã bảo Boris rời khỏi dinh thự, một đứa như thế không xứng với Sidney. Thám tử đáp có lẽ Sidney có suy nghĩ của riêng mình. Phu nhân cảm ơn và gửi Thám tử chút quà tạ ơn.',
+        'Ra tới cổng, Sidney vẫn rối bời: nào tổ tiên, nào hồn ma, cô chẳng biết phải nghĩ sao nữa. Thám tử bảo cô đừng nghĩ nhiều, giữ gìn sức khỏe, chăm sóc phu nhân, và lần sau đừng mở cửa cho người lạ. Cô ngập ngừng hỏi mình có nên lấy cậu Boris không. Hai người qua lại từ trước khi cậu rời nhà. Mỗi lần từ viện điều dưỡng về, cậu lại mang cho cô một món quà nhỏ tự tay làm, nói rằng mình đã thay đổi. Cậu có nhiều điểm tốt, nhưng những lúc không khỏe thì... Cô thật sự không biết nữa.',
+        'Còn cô thì muốn gì? Thám tử hỏi. Chuyện tình cảm thì phải nghe theo lòng mình. Sidney cảm ơn, rồi nhờ Thám tử mang con dao găm đi giúp. Nghĩ lại vị khách đêm qua, cô nói, có lẽ người ấy thật ra cũng có ý tốt.'
       ]},
     clues: [
       { k: 'rug', vn: 'Tấm thảm mới', en: 'New Rug', d: 'Lời Sidney: trong khoảng tám đến chín giờ tối qua, cô trải một tấm thảm mới ở lối vào dinh thự.' },

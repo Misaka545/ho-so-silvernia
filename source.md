@@ -80,12 +80,14 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 
 - [In the Name of Love – Crime Scene & Evidence Board (kênh Mobile Game)](https://www.youtube.com/watch?v=vZRPJRH5C1U): playthrough vụ án và kết khác
 - [Untold Cases Part 1 (kênh Mobile Game)](https://www.youtube.com/watch?v=Yb-KECGBxj4): kết thật
+- [En nombre del amor (kênh Ese_Uri ES)](https://www.youtube.com/watch?v=Zi7TB5i1KVk): trọn vụ, phụ đề tiếng Tây Ban Nha, có lời thoại sau cả hai kết
 - [SilverPalace.life: In the Name of Love](https://silverpalace.life/database/cases/in-the-name-of-love/): manh mối, bảng suy luận, tóm tắt sự thật
 - [Kaiden.gg: In the Name of Love](https://www.kaiden.gg/silver-palace/cases/in-the-name-of-love-2004/): ảnh Bảng bằng chứng và manh mối
 
 ## Kỳ án bên lề 05: Từ trong cơn mưa (Out of the Downpour)
 
 - [Out of the Downpour Walkthrough (kênh Mobile Game)](https://www.youtube.com/watch?v=jBve4IQ1flw): playthrough vụ án
+- [Fuera del aguacero (kênh Ese_Uri ES)](https://www.youtube.com/watch?v=KBEcnQNnyto): trọn vụ, phụ đề tiếng Tây Ban Nha
 - [SilverPalace.life: Out of the Downpour](https://silverpalace.life/database/cases/out-of-the-downpour/): manh mối, bảng suy luận, cảnh kết
 - [Kaiden.gg: Out of the Downpour](https://www.kaiden.gg/silver-palace/cases/out-of-the-downpour-2005/): ảnh Bảng bằng chứng và manh mối
 

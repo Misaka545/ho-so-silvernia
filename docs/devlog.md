@@ -175,11 +175,12 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 
 **Đã đối chiếu.** Đối chiếu với playthrough riêng của vụ: người đàn ông bồn chồn sợ báo cảnh sát; căn hộ có phòng ngoài thông vào phòng ngủ nhỏ; lò sưởi còn ấm; dấu hiệu ngộ độc khí than; máy Glacies Reactor ở góc phòng; cửa sổ chưa mở; ống khói đóng; mảnh dẹt màu xanh lục trong tro; giọt sáp trên gạch; các câu suy luận trên bảng; tên người em gái là Marsha. Kết thật đối chiếu với video Untold Cases Part 1 (0:00–0:51): miếng gảy đàn rơi trong ống khói, cháy ra mùi long não như băng phiến.
 
+**Xem lại bằng video (22.12.2026).** Đối chiếu với bản chơi trọn vụ của kênh Ese_Uri ES (phụ đề tiếng Tây Ban Nha): người đàn ông bồn chồn mặc áo đỏ là Henry, chồng chưa cưới của Marsha và là tay chơi guitar; người anh tên Martin; Marsha muốn thuê Thám tử, Henry thì ngăn; Thám tử vẫn yêu cầu báo Sở Cảnh sát. Thêm lời khai của người hàng xóm nhiều chuyện (chính ông dập lò sưởi), của Henry và của Marsha (váy bám xơ vải, dùng chìa khóa dự phòng). Thêm cảnh đối chất sau cả hai kết: kết thật Henry nhận tội vì yêu; kết khác Henry bác lời buộc tội, viên cảnh sát nói chưa đủ bằng chứng và Marsha xin khép vụ. Bản cũ viết cuộc gặp Marsha trong căn hộ; trong game họ gặp nhau ngoài phố.
+
 **Chưa có nguồn xác nhận.**
 
-- Video không cho biết người đàn ông bồn chồn ở đầu vụ là ai, cũng không có tên người anh và chàng hôn phu.
-- Lời thoại trong video nói lò sưởi nhỏ ở phòng ngoài, còn thẻ “Closed Flue” ghi lò sưởi phòng ngủ; truyện không nói rõ lò nằm ở phòng nào.
-- Đoạn nói chuyện với Marsha (2:55) và với chàng hôn phu sau lời giải không có lời thoại trong video.
+- Lời thoại nói lò sưởi nhỏ nằm ở phòng ngoài, còn thẻ “Closed Flue” ghi lò sưởi phòng ngủ; truyện theo lời thoại.
+- Henry nói tình cảm Martin dành cho em gái là “méo mó”; không có lời nào khác xác nhận, nên truyện chỉ ghi là lời Henry.
 
 **Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
 
@@ -189,10 +190,13 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 
 **Đã đối chiếu.** Đối chiếu với playthrough riêng của vụ: Lorin than chuyện giấy tờ; lá thư của phu nhân Maria về hồn ma ở dinh thự nhà Williams; Sidney nói phu nhân ở lì trong phòng làm việc; lời phu nhân và Thám tử khi gặp nhau; tờ báo dính nước, cửa sổ đóng, bàn sạch; áo choàng thêu diên vĩ bọc dao găm khắc E. W.; dấu đất không phải của Thám tử; Sidney thấy bóng đen, phu nhân nghe giọng đàn ông; các câu suy luận trên bảng; gia huấn nhà Williams có tên Edgar và Madeline; câu hỏi về Nam tước và Nữ hoàng Mary; lời chào cuối.
 
+**Xem lại bằng video (22.12.2026).** Đối chiếu với bản chơi trọn vụ của kênh Ese_Uri ES (phụ đề tiếng Tây Ban Nha): thêm lời kể của phu nhân Maria về đêm hôm trước; lời khai đầy đủ của Sidney (Grant đã nghỉ, Boris ở viện điều dưỡng, thảm mới, ngủ quên); lời thú nhận của Sidney giữa hai lần suy luận (người khách trùm áo choàng, con dao găm là quà cưới, cuốn gia huấn); Thám tử giấu phu nhân Maria sự thật về kẻ giết chồng bà; cuộc nói chuyện cuối với Sidney về Boris. Cuốn gia huấn chuyển sang bước suy luận cuối vì trong game chỉ xem được sau lời thú nhận.
+
 **Chưa có nguồn xác nhận.**
 
+- Bản phụ đề Tây Ban Nha gọi hoa văn trên áo choàng là hoa hồng, còn thẻ tiếng Anh ghi hoa diên vĩ (huy hiệu nhà Flora); truyện theo thẻ tiếng Anh.
+
 - Vụ này nối tiếp The Resurrection Mystery (Suy luận kỳ thú 01, mục Curious Deduction). Truyện chỉ nhắc “thảm kịch của Howard” và “đám cháy” như thẻ manh mối, không kể lại vụ trước.
-- Video bỏ qua lời thoại khi hỏi Sidney (3:45); lời khai trong truyện lấy từ thẻ manh mối.
 - Vụ chỉ có một cái kết, không có tên kết; tiêu đề “Trở về trong đêm mưa” là do dự án đặt.
 
 **Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
