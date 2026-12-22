@@ -1,7 +1,7 @@
 import Lenis from 'lenis';
 import 'lenis/dist/lenis.css';
 import './style.css';
-import { cases, collections, writtenCases, legacyIds } from './data/cases.js';
+import { cases, collections, legacyIds } from './data/cases.js';
 
 // Trang source.md trên GitHub: toàn bộ nguồn của dự án nằm ở đó, footer chỉ để một link.
 const SOURCE_URL = 'https://github.com/Misaka545/ho-so-silvernia/blob/main/source.md';
@@ -21,31 +21,38 @@ import { createDeck } from './deck.js';
 
   // Danh mục: theo từng mục lớn trong game, mỗi mục đánh số riêng từ 01;
   // vụ thuộc một chuỗi thì ghi tên chuỗi cạnh tên gốc. Dùng cho cả trang chủ và lớp Mục lục.
+  // Mục có chapters thì chia tiếp theo Chương, dưới mỗi Chương là các Hồi.
+  function rowsHTML(ids) {
+    return `<ol class="cat-rows cat-list">${ids.map(id => {
+      const c = byId[id];
+      const tag = c.acts || (c.chain !== 'Vụ lẻ' ? c.chain : '');
+      const inner = `<b class="cat-no">${c.label}</b>
+            <span class="cat-title">${esc(c.title)}</span>
+            <span class="cat-names"><span lang="en">${esc(c.orig)}</span>${tag ? `<span class="cat-chain-tag">${esc(tag)}</span>` : ''}</span>
+            <span class="cat-state">${c.locked ? 'Đang viết' : '→'}</span>`;
+      return `<li data-reveal="rise">${c.locked
+        ? `<span class="cat-row is-locked">${inner}</span>`
+        : `<a class="cat-row" href="#${c.id}" style="--c:${c.accent}">${inner}</a>`}</li>`;
+    }).join('')}</ol>`;
+  }
   function catalogHTML(compact) {
     return collections.map((col, ci) => `
       <div class="cat">
         <div class="cat-head">
           <div class="mark" data-reveal><b>${pad(ci + 1)}</b><i></i><span>${pad(collections.length)}</span></div>
           <h2 ${compact ? '' : 'data-split'}>${esc(col.vn)}</h2>
-          <p class="names"><span lang="en">${esc(col.en)}</span><span>${col.cases.length} vụ</span></p>
+          <p class="names"><span lang="en">${esc(col.en)}</span></p>
         </div>
-        <ol class="cat-rows cat-list">${col.cases.map(id => {
-          const c = byId[id];
-          const chain = c.chain && c.chain !== 'Vụ lẻ' ? `<span class="cat-chain-tag">${esc(c.chain)}</span>` : '';
-          const inner = `<b class="cat-no">${c.label}</b>
-            <span class="cat-title">${esc(c.title)}</span>
-            <span class="cat-names"><span lang="en">${esc(c.orig)}</span>${c.sub ? `<span class="cat-chain-tag">${esc(c.sub)}</span>` : ''}${chain}</span>
-            <span class="cat-state">${c.locked ? 'Đang viết' : '→'}</span>`;
-          return `<li data-reveal="rise">${c.locked
-            ? `<span class="cat-row is-locked">${inner}</span>`
-            : `<a class="cat-row" href="#${c.id}" style="--c:${c.accent}">${inner}</a>`}</li>`;
-        }).join('')}</ol>
+        ${col.chapters ? col.chapters.map(ch => `<div class="cat-chap">
+          <h3>${esc(ch.vn)}</h3>
+          <p class="names"><span lang="en">${esc(ch.en)}</span></p>
+        </div>
+        ${rowsHTML(ch.cases)}`).join('') : rowsHTML(col.cases)}
       </div>`).join('');
   }
 
   $('catalog').innerHTML = `<div class="grid">${catalogHTML(false)}</div>`;
   $('index-list').innerHTML = catalogHTML(true);
-  $('index-count').textContent = `${pad(writtenCases().length)}/${pad(cases.length)}`;
 
   $('foot').innerHTML = `
     <div class="grid foot-in">
@@ -71,7 +78,7 @@ import { createDeck } from './deck.js';
         <h2>Ấn bản</h2>
         <ul>
           <li>Dữ kiện theo game phiên bản 1.0</li>
-          <li>Cập nhật 21.12.2026</li>
+          <li>Cập nhật 23.12.2026</li>
         </ul>
       </div>
     </div>
@@ -188,17 +195,17 @@ import { createDeck } from './deck.js';
   }
   let tocOn = null;
   // Khoảng chừa khi nhảy tới một phần: thanh trên cùng, cộng dải Mục lục khi nó dính ngang ở màn hẹp
-  // và phần đích nằm trong cùng khối truyện (ra ngoài khối đó thì dải Mục lục không còn dính).
-  const jumpOffset = target => {
+  // (ở đó dải dính suốt trang, xem .r-body trong style.css).
+  const jumpOffset = () => {
     const toc = readerEl.querySelector('.r-toc');
-    const sticky = toc && toc.parentElement.contains(target) && getComputedStyle(toc).position === 'sticky' && toc.getBoundingClientRect().width > innerWidth * 0.8;
+    const sticky = toc && getComputedStyle(toc).position === 'sticky' && toc.getBoundingClientRect().width > innerWidth * 0.8;
     return -(document.querySelector('.bar').offsetHeight + (sticky ? toc.offsetHeight : 0) + 16);
   };
   const bar = document.querySelector('.bar');
   lenis.on('scroll', () => { trackToc(); bar.classList.toggle('scrolled', scrollY > 40); });
   readerEl.addEventListener('click', e => {
     const go = e.target.closest('[data-go]');
-    if (go) lenis.scrollTo('#' + go.dataset.go, { offset: jumpOffset(document.getElementById(go.dataset.go)), duration: reduce ? 0 : 1.2 });
+    if (go) lenis.scrollTo('#' + go.dataset.go, { offset: jumpOffset(), duration: reduce ? 0 : 1.2 });
   });
 
   function apply() {

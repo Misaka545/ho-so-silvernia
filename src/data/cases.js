@@ -5,8 +5,12 @@
 
 const A = './assets/';
 
+// chapters: mục chia theo Chương (Vụ án chính). Thứ bậc: Chương, rồi Hồi (Act), rồi Cảnh (Scene).
+// Danh sách cases của mục đó được suy ra từ các chương ở cuối file.
 export const collections = [
-  { id: 'vu-an-chinh', vn: 'Vụ án chính', en: 'Main Cases', by: 'act', cases: ['the-nameless-ashes-case', 'case-of-the-journalists-death', 'theft-at-the-royal-bank', 'case-of-the-rising-detectives-death', 'cinderellas-case', 'the-stolen-silver-mystery'] },
+  { id: 'vu-an-chinh', vn: 'Vụ án chính', en: 'Main Cases', chapters: [
+    { no: 1, en: 'Burned to Cinders', cases: ['the-nameless-ashes-case', 'case-of-the-journalists-death', 'theft-at-the-royal-bank', 'case-of-the-rising-detectives-death', 'cinderellas-case', 'the-stolen-silver-mystery'] }
+  ] },
   { id: 'ky-an-ben-le', vn: 'Kỳ án bên lề', en: 'Untold Cases', cases: ['lorins-troubles', 'death-of-a-writer', 'one-pot-parted-fates', 'in-the-name-of-love', 'out-of-the-downpour', 'between-meals', 'the-scarlet-poison', 'the-macabre-soiree', 'between-breaths', 'miracle-of-the-waterways', 'death-of-an-artist', 'the-gutter-wraith', 'the-perfect-blend', 'kith-kin-and-craftsmanship', 'descriptive-notation', 'where-theres-a-will', 'the-potted-rose', 'the-vanishing-silhouette'] },
   { id: 'suy-luan-ky-thu', vn: 'Suy luận kỳ thú', en: 'Curious Deduction', cases: ['the-resurrection-mystery'] },
   { id: 'chuyen-xua', vn: 'Chuyện xưa', en: 'Old Tales', cases: ['legend-of-the-werehound', 'extraterrestrial-tales', 'the-horseshoe-enigma'] }
@@ -16,11 +20,10 @@ export const cases = [
   {
     id: 'the-nameless-ashes-case',
     code: 1001,
-    // Mục Vụ án chính theo cấu trúc trong game: mỗi hồ sơ là một Hồi (Act), các phần truyện ghi Cảnh (Scene) tương ứng.
+    // Mục Vụ án chính theo cấu trúc trong game: mỗi Chương gồm nhiều Hồi (Act), mỗi hồ sơ là một Hồi, các phần truyện ghi Cảnh (Scene) tương ứng.
     act: 1, scenes: 'Cảnh I–III',
     title: 'Vụ tro tàn vô danh',
     orig: 'The Nameless Ashes Case',
-    chain: 'Chương I · Burned to Cinders',
     place: 'Ngoại ô High Peers · Silvernia',
     board: A + 'boards/board-1001.webp',
     lqip: A + 'boards/board-1001-lqip.webp',
@@ -118,7 +121,6 @@ export const cases = [
     act: 2, scenes: 'Cảnh I–III',
     title: 'Cái chết của phóng viên',
     orig: 'Case of the Journalist\'s Death',
-    chain: 'Chương I · Burned to Cinders',
     place: 'Một con hẻm ở High Peers · Silvernia',
     board: A + 'boards/board-1003.webp',
     lqip: A + 'boards/board-1003-lqip.webp',
@@ -203,7 +205,6 @@ export const cases = [
     act: 3, scenes: 'Cảnh I–III',
     title: 'Vụ trộm Ngân hàng Hoàng gia',
     orig: 'Theft at the Royal Bank',
-    chain: 'Chương I · Burned to Cinders',
     place: 'Phố Four Crowns · Silvernia',
     board: A + 'boards/board-1004.webp',
     lqip: A + 'boards/board-1004-lqip.webp',
@@ -297,7 +298,6 @@ export const cases = [
     act: 4, scenes: 'Cảnh I–IV',
     title: 'Cái chết của thám tử đang lên',
     orig: 'Case of the Rising Detective\'s Death',
-    chain: 'Chương I · Burned to Cinders',
     place: 'Khu Bridgehead · Silvernia',
     board: A + 'boards/board-1005.webp',
     lqip: A + 'boards/board-1005-lqip.webp',
@@ -395,7 +395,6 @@ export const cases = [
     act: 5, scenes: 'Cảnh I–II',
     title: 'Vụ án Cinderella',
     orig: 'Cinderellas Case',
-    chain: 'Chương I · Burned to Cinders',
     place: 'Chuyến tàu đêm của Boulden · ngoại ô Silvernia',
     board: A + 'boards/board-1006.webp',
     lqip: A + 'boards/board-1006-lqip.webp',
@@ -520,7 +519,6 @@ export const cases = [
     act: 6, scenes: 'Cảnh I',
     title: 'Bí ẩn bạc bị trộm',
     orig: 'The Stolen Silver Mystery',
-    chain: 'Chương I · Burned to Cinders',
     place: 'Phòng khám của Firtho · văn phòng thám tử · trạm xe ray',
     board: A + 'boards/board-1002.webp',
     lqip: A + 'boards/board-1002-lqip.webp',
@@ -2448,15 +2446,23 @@ export const cases = [
 // không làm đổi số của mục khác. id (đường dẫn #…) và code (mã vụ trên Kaiden.gg, dùng đặt tên ảnh) là cố định.
 const roman = n => ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'][n] || String(n);
 {
+  for (const col of collections) if (col.chapters) col.cases = col.chapters.flatMap(ch => ch.cases);
   const order = collections.flatMap(col => col.cases);
   cases.sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
   for (const col of collections) col.cases.forEach((id, i) => {
     const c = cases.find(x => x.id === id);
     c.no = i + 1;
     c.col = col;
-    // label: số lớn hiển thị trên tem, danh mục, trang đọc. Mục theo Hồi thì đó là số Hồi; sub ghi Hồi (La Mã) và các Cảnh.
-    c.label = String(col.by === 'act' ? c.act : c.no).padStart(2, '0');
-    if (col.by === 'act') c.sub = `Hồi ${roman(c.act)} · ${c.scenes}`;
+    // label: số lớn hiển thị trên tem, danh mục, trang đọc. Mục chia theo Chương thì đó là số Hồi.
+    // acts ghi Hồi và các Cảnh (dùng khi đã nằm dưới đầu đề Chương); sub thêm Chương đứng trước.
+    const ch = col.chapters?.find(x => x.cases.includes(id));
+    c.label = String(ch ? c.act : c.no).padStart(2, '0');
+    if (ch) {
+      ch.vn = `Chương ${roman(ch.no)}`;
+      c.acts = `Hồi ${roman(c.act)} · ${c.scenes}`;
+      c.sub = `${ch.vn} · ${c.acts}`;
+      c.chain = `${ch.vn} · ${ch.en}`;
+    }
   });
 }
 
@@ -2464,4 +2470,3 @@ const roman = n => ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 
 export const legacyIds = { 'vu-1': 'lorins-troubles', 'vu-2': 'death-of-a-writer', 'vu-3': 'one-pot-parted-fates', 'vu-4': 'in-the-name-of-love', 'vu-5': 'the-resurrection-mystery', 'vu-6': 'out-of-the-downpour', 'vu-7': 'between-meals', 'vu-8': 'legend-of-the-werehound', 'vu-9': 'the-scarlet-poison', 'vu-10': 'the-macabre-soiree', 'vu-11': 'between-breaths', 'vu-12': 'miracle-of-the-waterways', 'vu-13': 'death-of-an-artist', 'vu-14': 'the-gutter-wraith', 'vu-15': 'the-perfect-blend', 'vu-16': 'kith-kin-and-craftsmanship', 'vu-17': 'descriptive-notation', 'vu-18': 'where-theres-a-will', 'vu-19': 'the-potted-rose', 'vu-20': 'the-vanishing-silhouette', 'vu-21': 'extraterrestrial-tales', 'vu-22': 'the-horseshoe-enigma' };
 
 export const clueImg = (c, k) => `${A}clues/clue-${c.code}-${k}.webp`;
-export const writtenCases = () => cases.filter(c => !c.locked);
