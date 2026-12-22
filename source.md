@@ -159,6 +159,7 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 
 - [Descriptive Notation: All 6 Clues & Evidence Board Solution (kênh Mobile Game)](https://www.youtube.com/watch?v=kP3iing9HMQ): playthrough vụ án và kết thật
 - [Untold Cases Part 1 (kênh Mobile Game)](https://www.youtube.com/watch?v=Yb-KECGBxj4&t=455s): kết khác, từ 7:35
+- [Notación descriptiva (kênh Ese_Uri ES)](https://www.youtube.com/watch?v=wqiXFklMpIY): trọn vụ, cả hai kết, phụ đề tiếng Tây Ban Nha
 - [SilverPalace.life: Descriptive Notation](https://silverpalace.life/database/cases/descriptive-notation/): manh mối, bảng suy luận, tóm tắt sự thật
 - [Kaiden.gg: Descriptive Notation](https://www.kaiden.gg/silver-palace/cases/descriptive-notation-2015/): ảnh Bảng bằng chứng và manh mối
 

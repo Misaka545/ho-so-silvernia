@@ -339,10 +339,11 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 
 **Đã đối chiếu.** Đối chiếu với playthrough riêng của vụ (kênh Mobile Game) và video Untold Cases Part 1 (7:35–8:30): ông Eckhart quát đòi “tài liệu”, ông Barnet bảo mình không lấy gì; tủ cổ khóa còn nguyên, cửa và cửa sổ không bị phá; thuốc bổ cho đầu óc; chìa khóa trong túi áo khoác ông Eckhart; tờ giấy trong sách cũ trông như hóa đơn quá hạn, dính vệt trà; dãy nước cờ ở mặt sau là khai cuộc Ruy López; các câu suy luận trên bảng của cả hai kết.
 
+**Xem lại bằng video (22.12.2026).** Đối chiếu với bản chơi trọn vụ của kênh Ese_Uri ES: thêm cảnh gặp hai ông ngoài phố, phần hỏi chuyện về ván cờ đêm qua, đoạn kết sau kết thật (ông Eckhart nhớ ra mình đã tự giấu, ông Barnet nói về tuổi già) và màn “gián điệp” hài hước sau kết khác.
+
 **Chưa có nguồn xác nhận.**
 
-- Video tua nhanh đoạn hỏi chuyện hai ông; lời khai lấy từ thẻ manh mối.
-- Video không có đoạn nói chuyện với ông Eckhart sau khi trình bày kết luận (chỉ thấy câu mở đầu của ông).
+- Minnie, người từng bị ông Eckhart đổ oan lấy ví, chỉ được nhắc tên một lần; không rõ là ai.
 - Tên vụ nói tới kiểu ghi cờ mô tả (P-K4, N-KB3...); “Ký hiệu nước cờ” là tên dịch tạm.
 
 **Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
