@@ -192,9 +192,9 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 
 ## Kỳ án bên lề 05: Từ trong cơn mưa (Out of the Downpour)
 
-**Đã đối chiếu.** Đối chiếu với playthrough riêng của vụ: Lorin than chuyện giấy tờ; lá thư của phu nhân Maria về hồn ma ở dinh thự nhà Williams; Sidney nói phu nhân ở lì trong phòng làm việc; lời phu nhân và Thám tử khi gặp nhau; tờ báo dính nước, cửa sổ đóng, bàn sạch; áo choàng thêu diên vĩ bọc dao găm khắc E. W.; dấu đất không phải của Thám tử; Sidney thấy bóng đen, phu nhân nghe giọng đàn ông; các câu suy luận trên bảng; gia huấn nhà Williams có tên Edgar và Madeline; câu hỏi về Nam tước và Nữ hoàng Mary; lời chào cuối.
+**Đã đối chiếu.** Đối chiếu với playthrough riêng của vụ: Lorin than chuyện giấy tờ; lá thư của phu nhân Maria về hồn ma ở dinh thự nhà Williams; Sidney nói phu nhân ở lì trong phòng làm việc; lời phu nhân và Thám tử khi gặp nhau; tờ báo dính nước, cửa sổ đóng, bàn sạch; áo choàng thêu diên vĩ bọc dao găm khắc E. W.; dấu đất không phải của Thám tử; Sidney thấy bóng đen, phu nhân nghe giọng đàn ông; các câu suy luận trên bảng; cuốn kinh gia truyền nhà Williams có tên Edgar và Madeline; câu hỏi về Nam tước và Nữ hoàng Mary; lời chào cuối.
 
-**Xem lại bằng video (22.12.2026).** Đối chiếu với bản chơi trọn vụ của kênh Ese_Uri ES (phụ đề tiếng Tây Ban Nha): thêm lời kể của phu nhân Maria về đêm hôm trước; lời khai đầy đủ của Sidney (Grant đã nghỉ, Boris ở viện điều dưỡng, thảm mới, ngủ quên); lời thú nhận của Sidney giữa hai lần suy luận (người khách trùm áo choàng, con dao găm là quà cưới, cuốn gia huấn); Thám tử giấu phu nhân Maria sự thật về kẻ giết chồng bà; cuộc nói chuyện cuối với Sidney về Boris. Cuốn gia huấn chuyển sang bước suy luận cuối vì trong game chỉ xem được sau lời thú nhận. Bản tiếng Anh của kênh CGInferno (1:26:55–1:40) xác nhận hoa văn trên áo choàng là hoa diên vĩ; bản Tây Ban Nha gọi là hoa hồng.
+**Xem lại bằng video (22.12.2026).** Đối chiếu với bản chơi trọn vụ của kênh Ese_Uri ES (phụ đề tiếng Tây Ban Nha): thêm lời kể của phu nhân Maria về đêm hôm trước; lời khai đầy đủ của Sidney (Grant đã nghỉ, Boris ở viện điều dưỡng, thảm mới, ngủ quên); lời thú nhận của Sidney giữa hai lần suy luận (người khách trùm áo choàng, con dao găm là quà cưới, cuốn kinh gia truyền); Thám tử giấu phu nhân Maria sự thật về kẻ giết chồng bà; cuộc nói chuyện cuối với Sidney về Boris. Cuốn kinh gia truyền chuyển sang bước suy luận cuối vì trong game chỉ xem được sau lời thú nhận. Bản tiếng Anh của kênh CGInferno (1:26:55–1:40) xác nhận hoa văn trên áo choàng là hoa diên vĩ; bản Tây Ban Nha gọi là hoa hồng.
 
 **Chưa có nguồn xác nhận.**
 
@@ -505,7 +505,6 @@ Vụ thứ ba và cuối cùng của mục Old Tales (Chuyện xưa) trên Silve
 | Bệnh viện tư Skea | Skea Private Hospital |
 | Chất chống cháy | Fireproofing Agent |
 | Viên Giám sát (Rex) | Superintendent |
-| Phòng khám góc phố | Corner Clinic |
 | Cung điện ký ức | Mind Palace |
 | Hồ sơ vụ án | Case File |
 | Dấu vết trong tro | Traces in the Ashes |
@@ -534,7 +533,7 @@ Vụ thứ ba và cuối cùng của mục Old Tales (Chuyện xưa) trên Silve
 | Tình yêu không lối thoát | Inescapable Love |
 | Tình yêu tìm đường thoát | Love Seeking Flight |
 | Máy Glacies Reactor | Glacies Reactor |
-| Gia huấn | (family) scripture, precepts |
+| Kinh gia truyền | (family) scripture |
 | Chứng hóa thú | Theriomania |
 | Tận tụy chết người | Lethal Devotion |
 | Sức mạnh của tin dữ | The Power of Bad News |
@@ -636,3 +635,4 @@ Vụ thứ ba và cuối cùng của mục Old Tales (Chuyện xưa) trên Silve
 - 22.12.2026: đổi danh xưng của Grimm từ “gã” sang “cậu” trong Vụ án chính 01, 02, 03 và 05 theo yêu cầu.
 - 22.12.2026: viết Vụ án chính 06 (The Stolen Silver Mystery, Hồi VI, Cảnh Farewell), khép lại chương I.
 - 22.12.2026: rà xong các vụ bằng cách phát lại video (trừ Chuyện xưa 03 chưa có bản chơi trọn vụ). Viết lại hoặc bổ sung Kỳ án bên lề 04, 05, 10, 12–17 theo bản chơi trọn vụ của kênh Ese_Uri ES; thêm vài câu cho 08, 09, 11, 18 và Chuyện xưa 02; 02, 03, 07 giữ nguyên.
+- 22.12.2026: đọc lại toàn bộ 28 vụ để biên tập lời văn. Sửa các câu dịch gượng hoặc thiếu chủ ngữ; thống nhất tên gọi (Giám sát Rex, phòng khám The Corner, cuốn kinh gia truyền, tên người sói, bọn Thuần khiết), xưng hô của phu nhân Catherine (bà), cách gọi tầng (tầng trệt, lầu một, lầu hai; “first floor” là lầu một) và dấu ba chấm. Sửa chỗ truyện lệch với thẻ manh mối hoặc lệch giữa các vụ: số La Mã trên thư giả của Siêu trộm (Vụ án chính 03), nhà kho nơi Ashley thoát chết (Vụ án chính 05, 06), người quản lý ở tiệm Solferino (Kỳ án bên lề 11). Câu mở suy luận của Kỳ án bên lề 16 trên SilverPalace.life ghi người khách và cô hầu gái phát hiện xác, trái với lời thoại trong game (hai viên cảnh sát tìm thấy); truyện theo lời thoại. Lời Red Rose ở xưởng UVW (Vụ án chính 04) bản gốc nói hai người mới gặp “chưa tới một ngày”; truyện viết “mới gặp nhau đó” vì vũ hội diễn ra từ hôm trước nữa.
