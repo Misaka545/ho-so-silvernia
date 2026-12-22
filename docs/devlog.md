@@ -72,13 +72,12 @@ Hồi III của chương I, mã 1004 trên Kaiden.gg. Ba Cảnh: Going Deeper (�
 
 Hai bản khác nhau ở hai chỗ do lựa chọn của người chơi, truyện theo bản nhân vật nữ: ở tiệm hoa, Thám tử tả Ashley “tốt bụng, biết cảm thông” (bản Arie: “không bao giờ bỏ cuộc”); trước phép thử chiếc giày, bản Segiri có thêm đoạn loại trừ lời gã côn đồ và quần áo sang trọng.
 
+**Xem lại bằng video (22.12.2026).** Phát lại từng đoạn bản Segiri trên trình duyệt. Sau khi bắt Boulden, bản Segiri không có câu “Switched to a more suitable weapon” (câu này chỉ có ở bản Arie); Rex (nhãn “Rex | Superintendent”) cảm ơn Thám tử rồi khen hai con chó săn của mình, “Radar, Chalky”, chúng có mặt trong cảnh vây bắt; truyện viết theo bản Segiri. Câu “It takes quite a detective…” mang nhãn “Lorin | Chief Inspector”. Đoạn sau trận đánh ở bệnh viện: Red Rose (váy đỏ đen) hạ đám sát thủ ngoài phố và nói “All taken care of… you've been keeping me busy”; câu “Detective! Are you alright?” là của Ashley; câu “After all the times I've helped you… isn't it time we officially work together?” Red Rose nói khi quay sang Ashley; câu “I alerted the constabulary, but feared they wouldn't make it in time. So…” mang nhãn “Ashley | Assistant”; câu “Unless you've spoken before… How'd you know how to find her?” và “Someone's gravely wounded on the second floor” mang nhãn “Detective”. Lời nhân viên tiệm giày được Lorin thuật lại: người phụ nữ mua giày có “a full head of blue hair”.
+
 **Chưa có nguồn xác nhận.**
 
-- Câu “Switched to a more suitable weapon” sau khi bắt Boulden không rõ ai nói; truyện hiểu là Rex đã đổi vũ khí (nối với lời Munin nhận xét ở Hồi II), chưa đối chiếu trên khung hình.
-- Câu “It takes quite a detective to elicit a grateful nod from that stone-faced fellow” được hiểu là lời Lorin; chưa đối chiếu tên người nói.
-- Đoạn sau trận đánh ở bệnh viện (“Did you lead her here?…”) bản chép lời gộp lời nhiều người; truyện kể gián tiếp, không gán chắc câu nào cho ai.
-- Tên cửa hiệu quần áo (bản chép lời ghi “Sul”), mẫu ngựa cũ sẽ đem phá dỡ ở phố nào, tên cô gái bán hoa (“Bry”) nghe chưa chắc; truyện bỏ tên cửa hiệu và tên phố, giữ tên Bry.
-- Chi tiết “tóc xanh, như tóc Ashley” suy từ câu “Blue hair? Huh?” và hình Ashley trong game; lời của nhân viên tiệm giày bị bản chép lời cắt mất một đoạn.
+- Tên cửa hiệu quần áo (bản chép lời ghi “Sul”) và phố của mẫu ngựa cũ sẽ đem phá dỡ chưa đọc được trên phụ đề; truyện bỏ tên cửa hiệu và tên phố. Tên Bry của Hypnos Garden đọc được trong bản chép lời, chưa đối chiếu trên khung hình.
+- Tên chó săn “Chalky” đọc trên phụ đề bản Segiri; chưa có nguồn khác.
 - Tên phần kết “Lá thư giả danh” do dự án đặt; trang vụ chỉ có cảnh kết không tên.
 
 **Phần viết thêm.** Vài câu nối đoạn, tên các phần. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
