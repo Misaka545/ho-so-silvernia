@@ -141,15 +141,13 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 
 **Đã đối chiếu.** Đối chiếu với playthrough nhiệm vụ “A Terrible Role Model” (kênh Mobile Game): Lorin ngủ gục ở bàn, chính ông gọi Thám tử quay lại Silvernia; găng đấm bốc sờn rách; cốc cà phê còn bốc hơi; chồng hồ sơ có ghi chú và chữ ký của Lorin; Thám tử lần theo đơn khiếu nại, đuổi theo và đánh bại bộ ba côn đồ; nửa huy hiệu Trường Luyện kim; bức graffiti và chữ ký “Silverfist”; các câu suy luận trên bảng (chữ S và R quen thuộc); câu cuối định tìm lại đám côn đồ.
 
+**Xem lại bằng video (22.12.2026).** Bản Segiri (Full Game Playthrough, Female MC) có trọn nhiệm vụ, khoảng 4:31:48–5:00:54. Truyện bổ sung theo video: viên cảnh sát đi tới đi lui trước Sở với bản báo cáo vụ người sói, Thám tử nhận mang giúp; một viên cảnh sát kể chuyện Lorin bị đám côn đồ đánh; lời người viết đơn và người qua đường; tên bộ ba Alex, Bobo, Caesar; cảnh bộ ba nói về Silverfist “đi mãi rồi” và lời hứa của Thám tử; lời Thám tử vạch Lorin là Silverfist (dòng chữ khắc ở cổ găng, lý do ông không đỡ đòn); phần sau lời giải: chiếc găng và lời nhắn “quay lại trường học”, câu hỏi thử “găng gì” và câu đáp “tay không”, mật mã, cuộc trò chuyện của Lorin, cái tên “Lady Silverarm”. Mật mã trong lời nhắn chỉ được kể lại đại ý.
+
 **Chưa có nguồn xác nhận.**
 
-- Video bỏ qua đoạn gặp viên cảnh sát lúc đầu nhiệm vụ (0:00–0:22).
 - Vụ chỉ có một cái kết, không có tên kết; tiêu đề “Sự thật sau rắc rối” là do dự án đặt.
 - Thẻ “Vết thương của Lorin” nhắc tới người sói, liên quan tới vụ Legend of the Werehound; truyện chưa giải thích thêm.
-
-**Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
-
-**Nguồn.** Xem [source.md](../source.md).
+- Tên nhiệm vụ trên bảng nhiệm vụ là “A Terrible Role Model”; “Lady Silverarm” để nguyên tiếng Anh, truyện dịch là “Quý cô Silverarm”.
 
 ## Kỳ án bên lề 02: Cái chết của nhà văn (Death of a Writer)
 

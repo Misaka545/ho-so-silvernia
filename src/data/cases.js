@@ -660,15 +660,17 @@ export const cases = [
     brief: 'Một băng côn đồ quấy phá dân phố, và Chánh thanh tra Lorin lại không trị nổi chúng. Mặt ông còn mang vết thương. Đằng sau rắc rối ấy là gì?',
     story: [
       { h: 'Bàn làm việc của Chánh thanh tra', p: [
-        'Thám tử tìm tới Sở Cảnh sát River thì thấy Chánh thanh tra Lorin đã ngủ gục trên bàn. Chính ông là người gọi Thám tử quay lại Silvernia để lo vụ án. Lúc nào cũng vùi đầu vào công việc, giờ thì ngủ luôn trong đó.',
+        'Trước cổng Sở Cảnh sát River, một viên cảnh sát cứ đi tới đi lui. Anh vừa viết xong bản báo cáo về vụ người sói ở xe diễu hành, biết chắc Chánh thanh tra sẽ không ưng, mà nộp vào thì bị giảng cả buổi. Thám tử nhận mang giúp. Vào tới nơi, cô thấy Chánh thanh tra Lorin đã ngủ gục trên bàn. Chính ông là người gọi Thám tử quay lại Silvernia để lo vụ án. Lúc nào cũng vùi đầu vào công việc, giờ thì ngủ luôn trong đó.',
         'Đây là dịp tốt để xem kỹ chỗ làm việc của ông. Cốc cà phê chưa đụng tới vẫn còn bốc chút hơi, hẳn ông vừa mới thiếp đi. Bên cạnh là đôi găng đấm bốc ông yêu thích, đã sờn vì dùng nhiều năm, rách và thủng mấy chỗ. <span class="clue" data-clue="glove">Găng đấm bốc của Lorin.</span>',
         'Một chồng hồ sơ đang chờ xử lý, tờ nào cũng có ghi chú và chữ ký của Lorin. Trong đó có một đơn khiếu nại: một người dân phản ánh có băng côn đồ gây rối, làm ồn và phá hoại của công. Cảnh sát đã nhắc nhở bằng lời, nhưng người dân vẫn tiếp tục báo bị quấy phá; cần theo dõi thêm. Cuối hồ sơ là lời phê và chữ ký của Lorin, nét chữ rất đẹp. <span class="clue" data-clue="complaints">Đơn khiếu nại của dân phố.</span>',
-        'Trên mặt Lorin còn dán một miếng băng. Vết thương nhỏ, khó mà do người sói gây ra. Có vẻ ông bị bầm khi cố bắt một tên côn đồ. <span class="clue" data-clue="wound">Vết thương của Lorin.</span>'
+        'Lorin choàng tỉnh, xin lỗi vì ngủ quên rồi vội đi họp. Lúc ấy Thám tử mới thấy miếng băng trên mặt ông. Vết bầm nhỏ, chẳng phải người sói nào gây ra. Một viên cảnh sát kể: dân báo có một đám côn đồ ăn mặc lạ gây rối trong phố, Chánh thanh tra tới đuổi thì bị chúng quay lại đánh. Lorin gạt đi, bảo chuyện vặt, Thám tử không cần dính vào. <span class="clue" data-clue="wound">Vết thương của Lorin.</span>',
+        'Thám tử thừa biết, nếu muốn, ông thừa sức đánh bọn chúng bầm dập. Vậy sao ông không ra tay? Ông lúng túng, không nói được. Thám tử bảo ông đã mời cô về, lại vất vả tìm trợ lý cho cô; coi như cô trả nợ, việc này để cô lo.'
       ]},
       { h: 'Bộ ba rắc rối', p: [
         'Dẹp mấy tên côn đồ ngỗ nghịch thì có gì khó. Thám tử quyết định lần theo thông tin trong đơn khiếu nại.',
-        'Không lâu sau, Thám tử chạm mặt chúng: một bộ ba ra dáng kịch tính hết mức. Chúng chạy nhanh, nhưng đi tắt đường này thì đuổi kịp. Một trận đánh, và cả ba hết còn hung hăng.',
-        'Thám tử nhận ra nửa cái huy hiệu, trông như của Trường Luyện kim.',
+        'Người viết đơn kể cảnh sát tới hôm qua mà đám ấy chẳng sợ, chỉ sợ chúng quay lại trả thù; chúng hay tụ tập quanh tòa nhà bên phải. Một người qua đường chỉ hướng: ba đứa, mỗi đứa một màu áo, không lẫn được. Thám tử hỏi có phải chúng đã đánh một cảnh sát hôm qua. Thì sao, chúng đáp, rồi chạy biến, thách cô đuổi theo. Chúng chạy nhanh, nhưng đi tắt đường này thì đuổi kịp.',
+        'Trong hang ổ, cả bộ ba ra dáng kịch tính hết mức: Alex, Bobo và Caesar. Một trận đánh, và cả ba hết còn hung hăng. Một đứa còn gào lên trước bức vẽ trên tường: đừng xóa, đó là Chúa tể Silverfist; cứ bẻ gãy thân này, nhưng tinh thần thì đừng hòng. Câu ấy nghe sâu sắc lạ với một tên côn đồ đường phố. Thám tử nhận ra trên áo chúng nửa cái huy hiệu, trông như của Trường Luyện kim.',
+        'Thám tử hỏi Silverfist ở đâu. Chẳng ai tìm được nữa, chúng bảo, ông ấy đi mãi rồi. Đánh chúng thêm cũng vô ích. Thám tử đổi cách: cô là thám tử tư, không phải cảnh sát; chúng hứa thôi gây rối thì cô sẽ tìm Silverfist giúp. Còn chúng, lo học chữ cho tử tế thay vì học thói đường phố.',
         'Manh mối để biết “Silverfist” thực ra là ai nằm ở bức vẽ graffiti gần đó. Bức tranh tường do đám côn đồ vẽ, hình một người đàn ông bị che mặt, và có vẻ mang ý nghĩa đặc biệt với chúng. Hình dáng người ấy, nhất là cánh tay đeo găng đấm bốc, trông quen quen. <span class="clue" data-clue="wall">Bức tường graffiti.</span>',
         'Đám côn đồ quý bức vẽ này nhất vì nó có chữ ký của “Silverfist”. Chữ ký xiêu vẹo, như viết bằng tay không thuận. <span class="clue" data-clue="tag">Chữ ký trong hang ổ.</span>'
       ]}
@@ -690,8 +692,17 @@ export const cases = [
       line: 'Một bóng người quen thuộc trên tường, và một nét chữ quen thuộc.',
       p: [
         'Bức graffiti ngoài phố vẽ một dáng người khá quen, còn chữ ký của Chánh thanh tra thì có nét na ná chữ ký của Silverfist. Sự thật đằng sau những rắc rối của Lorin cuối cùng đã lộ ra.',
-        'Thám tử định sẽ tìm lại đám côn đồ để nói chuyện một chút, xem chúng đã chịu sửa mình chưa.'
+        'Thám tử đặt chiếc găng cạnh bức vẽ trong tâm trí: hình dáng giống hệt, dòng chữ khắc ở cổ găng cũng chính là dòng chữ ấy. Đó là lý do Lorin không đỡ đòn khi bị chúng đánh. Lorin thở dài: ông đã định mang bí mật này xuống mồ. Thám tử không cười ông. Đánh mãi đám trẻ ấy cũng không chừa; phải dùng chính thần tượng của chúng.'
       ]},
+    after: [
+      { h: 'Lời nhắn của Silverfist', p: [
+        'Lorin nhất quyết không đóng vai Silverfist nữa; ông đã thề bỏ hẳn chuyện ấy, mà ông bây giờ cũng khác xa Lorin của mười năm trước. Nhưng chúng chỉ là học trò, cần một người chỉ đường. Ai bảo phải lộ mặt? Thám tử bảo ông mang chiếc găng theo.',
+        'Bộ ba đã chờ sẵn, la lên rằng biết ngay cô theo phe cớm, rồi lao vào đánh thêm một trận. Xong, Thám tử nói mình đã liên lạc được với Silverfist; vì nhiều lẽ ông không tới được, chỉ gửi cảnh sát chuyển lại món đồ này và một lời nhắn. Chúng không tin, liền thử bằng một câu hỏi: trận cuối, Silverfist dùng găng gì? Lorin đáp ngay: tay không. Vậy là thật, Chúa tể Silverfist còn sống.',
+        'Lời nhắn là: quay lại trường học. Kèm theo một mật mã để tìm ra chỗ Silverfist đang ở, cần đủ thứ kiến thức trên lớp mới giải nổi. Bộ ba đoán ông đang bị giam ở đâu đó. Lorin dặn nếu còn gặp chúng gây rối thì ông sẽ bắt; ông đoán bọn chúng cũng chẳng đủ sáng dạ mà giải. Chúng hậm hực thề sẽ giải được, cứu Silverfist ra rồi quay lại đánh cho cớm một trận. Lorin bảo ông sẽ chờ.',
+        'Còn lại hai người, Lorin hỏi ông dỗ trẻ con có khéo không. Khéo bất ngờ. Ông kể ngày xưa mình cũng mê phá án, giải đố, làm anh hùng, săn kho báu như chúng; khi ấy ông khắc mấy chữ lên găng. Giờ găng đã trao, Silverfist đã sống lại, mong chúng tin mà sống cho tử tế. Ông nhờ Thám tử thỉnh thoảng ghé xem chúng.',
+        'Thám tử tìm lại đám côn đồ để nói chuyện một chút. Chúng xin lỗi vì đã coi thường cô, hứa từ mai không trốn học nữa, dù đứa thì có vé xem nhạc tuần sau, đứa thì thức khuya quen rồi không dậy nổi. Rồi chúng bàn nhau: trong lúc Chúa tể Silverfist còn bị giam, cần một thủ lĩnh mới, một người thầy đúng nghĩa. Mạnh, nhanh, tay bạc: Quý cô Silverarm! Chúng đòi cuối tuần tới nhà cô liên hoan. Thám tử bảo mình phải đi rồi, còn chúng thì lũ lượt chạy theo sau.'
+      ]}
+    ],
     clues: [
       { k: 'wound', vn: 'Vết thương của Lorin', en: 'Lorin\'s Wound', d: 'Lorin dán băng lên một vết thương trên mặt. Vết thương nhỏ, khó mà do người sói gây ra. Có vẻ ông bị bầm khi cố bắt một tên côn đồ.' },
       { k: 'complaints', vn: 'Đơn khiếu nại của dân phố', en: 'Citizen\'s Complaints', d: 'Một người dân phản ánh có băng côn đồ gây rối, làm ồn và phá hoại. Đã nhắc nhở bằng lời nhưng vẫn bị quấy phá; cần theo dõi thêm. Cuối hồ sơ có lời phê và chữ ký của Lorin.' },
