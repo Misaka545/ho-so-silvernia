@@ -193,7 +193,7 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 - [Kaiden.gg: The Resurrection Mystery](https://www.kaiden.gg/silver-palace/cases/the-resurrection-mystery-3001/): ảnh Bảng bằng chứng và manh mối
 - [Silver Palace - Firtho Curious Deduction Story Quest - The Resurrection Mystery (Full Playthrough), kênh Streetwise Rhapsody](https://www.youtube.com/watch?v=SG1L0WVk4bU): trọn vụ có lồng tiếng
 
-## Chuyện xưa 01: Truyền thuyết chó sói người (Legend of the Werehound)
+## Chuyện xưa 01: Truyền thuyết ma chó săn (Legend of the Werehound)
 
 - [Legend of the Werehound – Where to Find All 4 Riverside Clues (kênh Mobile Game)](https://www.youtube.com/watch?v=7BaAzPhbDCk&t=60s): playthrough từ cuối Between Meals tới khi xong Bảng bằng chứng
 - [Silver Palace Legend of the Werehound walkthrough and solution (kênh Gachahub)](https://www.youtube.com/watch?v=u9U72Q-NuTs): playthrough trọn nhiệm vụ, có đoạn quán cà phê và trận đánh cuối

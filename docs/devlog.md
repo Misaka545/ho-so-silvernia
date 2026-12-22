@@ -20,7 +20,7 @@ Mỗi vụ có hai khóa cố định: đường dẫn trên trang lấy từ t�
 Một vài vụ ở các mục khác nhau nối tiếp nhau về cốt truyện:
 
 - The Resurrection Mystery (Suy luận kỳ thú 01) mở ra hai nhiệm vụ nối tiếp là Out of the Downpour (Kỳ án bên lề 05) và Between Meals (Kỳ án bên lề 06); Out of the Downpour dùng lại các nhân vật của vụ này.
-- Legend of the Werehound (Chuyện xưa 01) mở đầu bằng chính câu hỏi về chó sói người còn bỏ ngỏ ở cuối Between Meals.
+- Legend of the Werehound (Chuyện xưa 01) mở đầu bằng chính câu hỏi về ma chó săn còn bỏ ngỏ ở cuối Between Meals.
 - Hai chuỗi Án mạng giới thượng lưu (Kỳ án bên lề 03, 07, 08) và hội Red Herring (Kỳ án bên lề 02, 11) nằm xen kẽ với các vụ khác, đúng như trong game; vụ thuộc một chuỗi thì ghi tên chuỗi bên cạnh.
 
 Tên trên Bảng bằng chứng trong game khác Kaiden.gg ở hai vụ: Kith, Kin, and Craftsmanship (Kaiden.gg: House of the Artisan) và Where There's a Will (Kaiden.gg: The Immaterial Bludgeon).
@@ -207,9 +207,9 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 
 ## Kỳ án bên lề 06: Giữa hai bữa ăn (Between Meals)
 
-**Đã đối chiếu.** Đối chiếu với playthrough của kênh Sneaky Crayon: viên cảnh sát trẻ bối rối (một con chó chết, một người đàn ông không nói được, một chiếc bánh mì); chủ con chó quá đau lòng, người đầy vết cắn; chẳng ai quanh đó ưa hai kẻ ấy; tờ cáo thị “chó hoang hay chó sói người”; các câu suy luận trên bảng (vết cắn là của chính con chó; chiếc bánh có nhân nhưng nhân nằm chỗ khác; miếng thịt từ đó mà ra). Manh mối, kết và tóm tắt sự thật lấy từ SilverPalace.life.
+**Đã đối chiếu.** Đối chiếu với playthrough của kênh Sneaky Crayon: viên cảnh sát trẻ bối rối (một con chó chết, một người đàn ông không nói được, một chiếc bánh mì); chủ con chó quá đau lòng, người đầy vết cắn; chẳng ai quanh đó ưa hai kẻ ấy; tờ cáo thị “chó hoang hay ma chó săn”; các câu suy luận trên bảng (vết cắn là của chính con chó; chiếc bánh có nhân nhưng nhân nằm chỗ khác; miếng thịt từ đó mà ra). Manh mối, kết và tóm tắt sự thật lấy từ SilverPalace.life.
 
-**Xem lại bằng video (22.12.2026).** Video “Silver Palace - Exploration Part 2 | Between Meals Quest” của kênh Senifler (19:20–20:40) có đoạn sau khi trình bày kết luận, đọc trên khung hình (lời thoại không lồng tiếng): Thám tử nói với viên cảnh sát đây là vụ đầu độc nhắm vào con chó, nhắc tờ cáo thị về “werehound”; viên cảnh sát kể về loạt vụ quái vật nửa người nửa chó ở Riverside và nói theo Sở thì đó là người thường bị biến đổi; cậu sẽ bắt đầu từ những người dân phản đối con chó gay gắt nhất. Truyện thêm đoạn “Lời đồn về chó sói người”.
+**Xem lại bằng video (22.12.2026).** Video “Silver Palace - Exploration Part 2 | Between Meals Quest” của kênh Senifler (19:20–20:40) có đoạn sau khi trình bày kết luận, đọc trên khung hình (lời thoại không lồng tiếng): Thám tử nói với viên cảnh sát đây là vụ đầu độc nhắm vào con chó, nhắc tờ cáo thị về “werehound”; viên cảnh sát kể về loạt vụ quái vật nửa người nửa chó ở Riverside và nói theo Sở thì đó là người thường bị biến đổi; cậu sẽ bắt đầu từ những người dân phản đối con chó gay gắt nhất. Truyện thêm đoạn “Lời đồn về ma chó săn”.
 
 **Chưa có nguồn xác nhận.**
 
@@ -426,11 +426,11 @@ Vụ đầu tiên của mục Curious Deduction (Suy luận kỳ thú) trên Sil
 
 **Nguồn.** Xem [source.md](../source.md).
 
-## Chuyện xưa 01: Truyền thuyết chó sói người (Legend of the Werehound)
+## Chuyện xưa 01: Truyền thuyết ma chó săn (Legend of the Werehound)
 
-Vụ đầu tiên của mục Old Tales (Chuyện xưa) trên SilverPalace.life, mã 4001 trên Kaiden.gg. Vụ bắt đầu ngay sau Between Meals (Kỳ án bên lề 06): tờ cáo thị về chó sói người và câu Thám tử định hỏi viên cảnh sát ở Kỳ án bên lề 06 được trả lời ở đây. Vụ chỉ có một kết luận, không có kết khác; SilverPalace.life không ghi tên kết, nên tên “Thức uống của bầy sói” là do dự án đặt, và ảnh phần kết dùng ảnh manh mối Kho máu người sói.
+Vụ đầu tiên của mục Old Tales (Chuyện xưa) trên SilverPalace.life, mã 4001 trên Kaiden.gg. Vụ bắt đầu ngay sau Between Meals (Kỳ án bên lề 06): tờ cáo thị về ma chó săn và câu Thám tử định hỏi viên cảnh sát ở Kỳ án bên lề 06 được trả lời ở đây. Vụ chỉ có một kết luận, không có kết khác; SilverPalace.life không ghi tên kết, nên tên “Thức uống của bầy sói” là do dự án đặt, và ảnh phần kết dùng ảnh manh mối Kho máu người sói.
 
-**Đã đối chiếu.** Đối chiếu với playthrough của kênh Mobile Game (từ cuối Between Meals tới khi xong bảng 8/8) và playthrough của kênh Gachahub: Thám tử định hỏi viên cảnh sát về chó sói người sau khi điều tra; đụng độ chó sói người gần Memoir Bar và nhặt được nhật ký (người viết nằm viện, mẹ mang tới thứ đồ uống tanh như cá chết, đuôi và đầu ngứa, vị ngọt lạ trong miệng); túi đồ uống lấy từ tên côn đồ đánh Thám tử gần Quảng trường Đài phun nước; tờ quảng cáo Botilin trên cây cột đá dưới vòm cổng, câu “đuôi với tai” của Thám tử; người đàn ông cạnh hòm thư đỏ bảo mình yếu tim, nói Thám tử khỏe thế thì cần gì thứ đó; được chỉ tới bãi cỏ hình chữ Z; con chó sói người là gã từng tìm đồ uống gần Văn phòng Thám tử, câu “giá tới sớm hơn”; sổ kê hàng trong nhà kho băng đảng; định gặp Lorin trước khi ra tay, chờ tới chập tối, tới quán cà phê chỉ gặp một viên cảnh sát của Lorin; đánh bại thủ lĩnh “Glutton” (tên trận đánh: The Devourer); túi Botilin rỗng và mùi máu giống Botilin trong hang ổ. Các câu suy luận trên bảng và cảnh kết lấy từ SilverPalace.life.
+**Đã đối chiếu.** Đối chiếu với playthrough của kênh Mobile Game (từ cuối Between Meals tới khi xong bảng 8/8) và playthrough của kênh Gachahub: Thám tử định hỏi viên cảnh sát về ma chó săn sau khi điều tra; đụng độ ma chó săn gần Memoir Bar và nhặt được nhật ký (người viết nằm viện, mẹ mang tới thứ đồ uống tanh như cá chết, đuôi và đầu ngứa, vị ngọt lạ trong miệng); túi đồ uống lấy từ tên côn đồ đánh Thám tử gần Quảng trường Đài phun nước; tờ quảng cáo Botilin trên cây cột đá dưới vòm cổng, câu “đuôi với tai” của Thám tử; người đàn ông cạnh hòm thư đỏ bảo mình yếu tim, nói Thám tử khỏe thế thì cần gì thứ đó; được chỉ tới bãi cỏ hình chữ Z; con ma chó săn là gã từng tìm đồ uống gần Văn phòng Thám tử, câu “giá tới sớm hơn”; sổ kê hàng trong nhà kho băng đảng; định gặp Lorin trước khi ra tay, chờ tới chập tối, tới quán cà phê chỉ gặp một viên cảnh sát của Lorin; đánh bại thủ lĩnh “Glutton” (tên trận đánh: The Devourer); túi Botilin rỗng và mùi máu giống Botilin trong hang ổ. Các câu suy luận trên bảng và cảnh kết lấy từ SilverPalace.life.
 
 **Xem lại bằng video (22.12.2026).** Video “Silver Palace - Exploration Part 7 | Legend of the Werehound Quest” của kênh Senifler đọc được phụ đề trên khung hình. Đoạn ở quán cà phê Voicepipe (13:20–14:25): viên cảnh sát của Lorin giải thích ông bị Giám đốc cảnh sát Rex kéo về Sở vì việc gấp; con người sói ở xe diễu hành bị tóm gần Chợ Gourmet; Thám tử đoán Lorin cho rằng đám người mắc chứng hóa thú (Theriomania) liên quan tới nguồn Botilin; cô nhờ nhắn Lorin rằng cô sẽ lo tiếp. Sau hang ổ (19:25–20:10), Rex chờ Thám tử: yêu cầu cô không dính vào các vụ Botilin nữa, nhắc lời đồn về Crag Edgers và việc chúng đe dọa giới High Peers. Truyện thêm hai đoạn này.
 
@@ -439,7 +439,7 @@ Vụ đầu tiên của mục Old Tales (Chuyện xưa) trên SilverPalace.life,
 - Video Senifler lướt nhanh đoạn cắt cảnh trong hang ổ trước trận với “Glutton”; truyện không viết lời thoại đoạn này.
 - “Crag Edgers” để nguyên tên tiếng Anh; nguồn không giải thích thêm.
 - Thẻ manh mối nói lời đồn đến từ “một người thợ điện”; video gọi người cạnh hòm thư đỏ là “Odd Man”, còn người chỉ đường tới bãi cỏ là “Cheerful Man”. Chưa rõ đó là một hay hai người. Truyện coi người kể lời đồn là người thợ điện, và chỉ ghi Thám tử “hỏi lại người đàn ông ven sông”.
-- Câu thoại khi nhặt nhật ký nhắc tới “chủ nhân” của con chó sói người gần Memoir Bar; chưa rõ là ai, truyện không viết.
+- Câu thoại khi nhặt nhật ký nhắc tới “chủ nhân” của con ma chó săn gần Memoir Bar; chưa rõ là ai, truyện không viết.
 - Trong video của kênh Gachahub, ngay sau cảnh ở quán cà phê là cảnh ông Eckhart và ông Barnet cãi nhau (mở đầu Descriptive Notation, Kỳ án bên lề 15) và một trận đánh. Có vẻ người chơi vô tình gặp nhiệm vụ khác, nên truyện không đưa vào.
 - Thẻ “Thư giới thiệu chưa gửi” không nói thư giới thiệu cho ai.
 
@@ -574,8 +574,8 @@ Vụ thứ ba và cuối cùng của mục Old Tales (Chuyện xưa) trên Silve
 | Thuốc mê đặc chế | Specialised Anaesthetic |
 | Huyết thanh ma cà rồng | Vampiric Serum |
 | Nghi thức hóa thân ma cà rồng | Rite of Vampiric Metamorphosis |
-| Truyền thuyết chó sói người | Legend of the Werehound |
-| Chó sói người | Werehound |
+| Truyền thuyết ma chó săn | Legend of the Werehound |
+| Ma chó săn | Werehound |
 | Người sói | Werewolf |
 | Quảng trường Đài phun nước | Fountain Square |
 | Sổ kê hàng | Manifest |
@@ -636,3 +636,4 @@ Vụ thứ ba và cuối cùng của mục Old Tales (Chuyện xưa) trên Silve
 - 22.12.2026: viết Vụ án chính 06 (The Stolen Silver Mystery, Hồi VI, Cảnh Farewell), khép lại chương I.
 - 22.12.2026: rà xong các vụ bằng cách phát lại video (trừ Chuyện xưa 03 chưa có bản chơi trọn vụ). Viết lại hoặc bổ sung Kỳ án bên lề 04, 05, 10, 12–17 theo bản chơi trọn vụ của kênh Ese_Uri ES; thêm vài câu cho 08, 09, 11, 18 và Chuyện xưa 02; 02, 03, 07 giữ nguyên.
 - 22.12.2026: đọc lại toàn bộ 28 vụ để biên tập lời văn. Sửa các câu dịch gượng hoặc thiếu chủ ngữ; thống nhất tên gọi (Giám sát Rex, phòng khám The Corner, cuốn kinh gia truyền, tên người sói, bọn Thuần khiết), xưng hô của phu nhân Catherine (bà), cách gọi tầng (tầng trệt, lầu một, lầu hai; “first floor” là lầu một) và dấu ba chấm. Sửa chỗ truyện lệch với thẻ manh mối hoặc lệch giữa các vụ: số La Mã trên thư giả của Siêu trộm (Vụ án chính 03), nhà kho nơi Ashley thoát chết (Vụ án chính 05, 06), người quản lý ở tiệm Solferino (Kỳ án bên lề 11). Câu mở suy luận của Kỳ án bên lề 16 trên SilverPalace.life ghi người khách và cô hầu gái phát hiện xác, trái với lời thoại trong game (hai viên cảnh sát tìm thấy); truyện theo lời thoại. Lời Red Rose ở xưởng UVW (Vụ án chính 04) bản gốc nói hai người mới gặp “chưa tới một ngày”; truyện viết “mới gặp nhau đó” vì vũ hội diễn ra từ hôm trước nữa.
+- 22.12.2026: đổi cách gọi Werehound từ “chó sói người” thành “ma chó săn” theo lựa chọn của người dùng (Kỳ án bên lề 06, Chuyện xưa 01).

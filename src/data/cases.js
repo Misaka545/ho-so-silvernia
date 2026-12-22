@@ -1182,7 +1182,7 @@ export const cases = [
       { h: 'Người lang thang và con chó', p: [
         'Chủ con chó đau lòng quá, chưa thể nói chuyện được. Ông là một kẻ lang thang nửa tỉnh nửa mê, tay chân đầy vết cào, vết cắn, giờ đang khóc nức nở bên xác người bạn trung thành, gần như không hỏi được gì. <span class="clue" data-clue="vagrant">Người lang thang bị thương.</span>',
         'Nghe như ông rất quen thuộc khu này. Thám tử hỏi viên cảnh sát: người quanh đây nghĩ gì về ông? Cậu ta đáp chẳng ai ở đây ưa gì hai kẻ ấy, cứ hỏi thử là biết.',
-        'Trên tường gần đó dán một tờ cáo thị: “Chó hoang? Không, chó sói người! Hãy diệt sạch chó hoang để giữ phố phường an toàn.” Chó sói người? Thám tử định điều tra xong sẽ hỏi viên cảnh sát.',
+        'Trên tường gần đó dán một tờ cáo thị: “Chó hoang? Không, ma chó săn! Hãy diệt sạch chó hoang để giữ phố phường an toàn.” Ma chó săn? Thám tử định điều tra xong sẽ hỏi viên cảnh sát.',
         'Ở hiện trường có một chiếc bánh mì nướng bị cắn đúng một miếng. Dấu răng cho thấy miếng ấy là của người lang thang. <span class="clue" data-clue="sandwich">Chiếc bánh mì cắn dở.</span> Còn một chiếc bánh mì nướng khác thì rỗng ruột, nhân bên trong biến mất. <span class="clue" data-clue="filling">Phần nhân biến mất.</span>',
         'Giữa hai hàm con chó còn dính vụn thịt sống. <span class="clue" data-clue="meat">Thịt trong miệng con chó.</span>',
         'Chừng ấy là đủ. Giờ để Thám tử nghĩ.'
@@ -1209,9 +1209,9 @@ export const cases = [
         'Người lang thang khóc thương người bạn thân nhất của mình. Chỉ có sự thật là còn ở lại. Đến lúc báo kết luận cho viên cảnh sát.'
       ]},
     after: [
-      { h: 'Lời đồn về chó sói người', p: [
-        'Thám tử báo với viên cảnh sát: rõ ràng đây là một vụ đầu độc có tính toán, nhưng mục tiêu là con chó. Giờ nên điều tra gì tiếp? Nếu kẻ ra tay không muốn giết người, đầu độc con chó để cảnh cáo người chủ nghe cũng có lý. Thám tử nhắc tới tờ cáo thị gần đó, đòi giết con chó và nói tới “chó sói người”; có lẽ vì thế mà dân quanh đây ghét nó đến vậy.',
-        'Giết chó chỉ vì chó sói người ư? Viên cảnh sát thấy thật vô lý. Thám tử hỏi cậu có vẻ rành chuyện chó sói người lắm, là chuyên gia chăng? Cậu bảo còn xa mới tới, nhưng hẳn Thám tử đã nghe: ở Riverside đã xảy ra một loạt vụ dính tới thứ quái vật nửa người nửa chó. Sở Cảnh sát vẫn đang điều tra, còn lời đồn thì cứ lan. Mà những thứ ấy chắc chắn không phải chó; theo Sở, đó là người thường đã biến đổi theo cách nào đó.',
+      { h: 'Lời đồn về ma chó săn', p: [
+        'Thám tử báo với viên cảnh sát: rõ ràng đây là một vụ đầu độc có tính toán, nhưng mục tiêu là con chó. Giờ nên điều tra gì tiếp? Nếu kẻ ra tay không muốn giết người, đầu độc con chó để cảnh cáo người chủ nghe cũng có lý. Thám tử nhắc tới tờ cáo thị gần đó, đòi giết con chó và nói tới “ma chó săn”; có lẽ vì thế mà dân quanh đây ghét nó đến vậy.',
+        'Giết chó chỉ vì ma chó săn ư? Viên cảnh sát thấy thật vô lý. Thám tử hỏi cậu có vẻ rành chuyện ma chó săn lắm, là chuyên gia chăng? Cậu bảo còn xa mới tới, nhưng hẳn Thám tử đã nghe: ở Riverside đã xảy ra một loạt vụ dính tới thứ quái vật nửa người nửa chó. Sở Cảnh sát vẫn đang điều tra, còn lời đồn thì cứ lan. Mà những thứ ấy chắc chắn không phải chó; theo Sở, đó là người thường đã biến đổi theo cách nào đó.',
         'Thám tử dặn cậu mấy ngày tới để ý mọi chuyện bất thường. Viên cảnh sát nhận lời, sẽ bắt đầu từ những người dân lên tiếng gay gắt nhất về con chó; cậu nghĩ khả năng họ làm cao hơn là người bán bánh.'
       ]}
     ],
@@ -1230,7 +1230,7 @@ export const cases = [
   {
     id: 'legend-of-the-werehound',
     code: 4001,
-    title: 'Truyền thuyết chó sói người',
+    title: 'Truyền thuyết ma chó săn',
     orig: 'Legend of the Werehound',
     chain: 'Vụ lẻ',
     place: 'Riverside · Phố Morgue',
@@ -1241,19 +1241,19 @@ export const cases = [
     brief: 'Lời đồn về một sinh vật nửa người nửa chó lan khắp phố Morgue, nhiều người quả quyết đã tận mắt thấy. Thứ ấy có thật không, và nó từ đâu tới? Thám tử đi khắp Riverside để tìm câu trả lời.',
     story: [
       { h: 'Lời đồn ở phố Morgue', p: [
-        'Vụ con chó bị đầu độc ở Felix vừa khép lại, nhưng tờ cáo thị dán trên tường vẫn còn đó: chó sói người. Xong việc, Thám tử hỏi các viên cảnh sát cho ra lẽ.',
-        'Họ kể dạo gần đây khắp Riverside liên tiếp có những vụ chó sói người tấn công. Và nghe đâu, tất cả những con chó sói người ấy từng là người. <span class="clue" data-clue="encounter">Cuộc chạm trán của Thám tử.</span>',
+        'Vụ con chó bị đầu độc ở Felix vừa khép lại, nhưng tờ cáo thị dán trên tường vẫn còn đó: ma chó săn. Xong việc, Thám tử hỏi các viên cảnh sát cho ra lẽ.',
+        'Họ kể dạo gần đây khắp Riverside liên tiếp có những vụ ma chó săn tấn công. Và nghe đâu, tất cả những con ma chó săn ấy từng là người. <span class="clue" data-clue="encounter">Cuộc chạm trán của Thám tử.</span>',
         'Chuyện lạ có vẻ hay xảy ra ở con hẻm cạnh Willie\'s Teas and Coffees. Nhưng Riverside trải rộng, ngóc ngách nào cũng có thể giấu manh mối. Thám tử quyết định đi một vòng: con phố chính chạy dọc bờ sông từ Văn phòng Thám tử, Quảng trường Đài phun nước phía tây cầu, những con phố tách ra từ Meadow ở phía bắc, nơi lắm kẻ khả nghi, và những con hẻm phía bắc quán Memoir Bar, nơi dân thạo tin hay lui tới.'
       ]},
       { h: 'Bốn góc Riverside', p: [
-        'Ở mấy con hẻm phía bắc Memoir Bar, Thám tử đụng độ một con chó sói người. Nó để rơi lại một cuốn nhật ký, chữ viết nguệch ngoạc, khó đọc. Người viết đang nằm viện. Mẹ cậu mang tới một thứ đồ uống tanh như cá chết, cậu cố nhấp một ngụm cho mẹ vui. Lần sau cậu uống được nửa cốc, mùi đã bớt khó chịu, mẹ bảo cứ thế này là sắp được xuất viện. Vài ngày sau, đuôi và đầu cậu ngứa không chịu nổi. Đuôi ư? Người thì làm gì có đuôi… Trong miệng cậu cứ vương một vị ngọt kỳ lạ. Từng trang nhật ký là từng bước tâm trí cậu trượt dần vào điên loạn. <span class="clue" data-clue="notes">Ghi chép gần quán rượu.</span>',
+        'Ở mấy con hẻm phía bắc Memoir Bar, Thám tử đụng độ một con ma chó săn. Nó để rơi lại một cuốn nhật ký, chữ viết nguệch ngoạc, khó đọc. Người viết đang nằm viện. Mẹ cậu mang tới một thứ đồ uống tanh như cá chết, cậu cố nhấp một ngụm cho mẹ vui. Lần sau cậu uống được nửa cốc, mùi đã bớt khó chịu, mẹ bảo cứ thế này là sắp được xuất viện. Vài ngày sau, đuôi và đầu cậu ngứa không chịu nổi. Đuôi ư? Người thì làm gì có đuôi… Trong miệng cậu cứ vương một vị ngọt kỳ lạ. Từng trang nhật ký là từng bước tâm trí cậu trượt dần vào điên loạn. <span class="clue" data-clue="notes">Ghi chép gần quán rượu.</span>',
         'Gần Quảng trường Đài phun nước, nơi chỉ một mồi lửa nhỏ cũng đủ bùng thành hỗn loạn, một tên trong băng đảng lao vào đánh Thám tử. Hạ được hắn, Thám tử lấy từ người hắn một túi đồ uống đã cạn, dưới đáy còn vài giọt chất lỏng màu đỏ, nồng mùi tanh của máu. <span class="clue" data-clue="fountain">Phát hiện ở Quảng trường Đài phun nước.</span>',
         'Trên cây cột đá dưới vòm cổng ở con phố chính, có ai đó dán một tờ quảng cáo in rẻ tiền, vẽ vời cẩu thả. Nó rao bán một thứ đồ uống màu đỏ tên Botilin: uống vào sẽ mọc tạm thời một cái đuôi và thêm một đôi tai. Đuôi với tai…? Thôi thì mỗi người một sở thích. <span class="clue" data-clue="ad">Quảng cáo trên phố chính.</span>',
         'Ở mấy con phố phía bắc, cạnh hòm thư đỏ, một người đàn ông giật thót khi Thám tử tới gần, bảo sức khỏe ông kém lắm, dọa thêm lần nữa là ông đi đời. Đó là một người thợ điện, và ông thì thầm kể một bí mật: ở phố Morgue có bán một thứ đồ uống làm cơ thể khỏe lên, cơ bắp cuồn cuộn, đi lại nhanh nhẹn, mũi thính hẳn ra. Ông còn nói Thám tử trông khỏe mạnh thế này thì cần gì tới nó, trừ phi đang giấu bệnh gì. Nghe tả thì giống một con thú hơn là một con người. <span class="clue" data-clue="north">Lời đồn từ phía bắc.</span>'
       ]},
       { h: 'Gã đàn ông đi tìm đồ uống', p: [
         'Botilin đã được bán ra ngoài, vậy hẳn phải có người từng thấy kẻ bán. Hỏi một người đàn ông ven sông, Thám tử được chỉ tới một bãi cỏ hình chữ Z: cứ tới đó tìm, may ra gặp.',
-        'Ở đó là một con chó sói người. Thám tử nhận ra hắn: chính gã đàn ông từng lảng vảng tìm mua đồ uống gần Văn phòng Thám tử. Giá tới sớm hơn một chút, có lẽ hắn vẫn còn chút tỉnh táo.',
+        'Ở đó là một con ma chó săn. Thám tử nhận ra hắn: chính gã đàn ông từng lảng vảng tìm mua đồ uống gần Văn phòng Thám tử. Giá tới sớm hơn một chút, có lẽ hắn vẫn còn chút tỉnh táo.',
         'Hắn để lại một lá thư viết từ hồi còn là người, chưa kịp gửi đi. Trong thư, hắn kể đã mua được một liều Botilin từ một người sói. <span class="clue" data-clue="letter">Thư giới thiệu chưa gửi.</span>',
         'Còn băng đảng dọc bờ sông thì chắc chắn dính líu tới vụ này. Trong một nhà kho của chúng, Thám tử tìm thấy sổ kê hàng: nhiều chuyến Botilin đã được nhập về, địa chỉ nhà cung cấp nằm ở North Felix Lane. <span class="clue" data-clue="manifest">Sổ kê hàng trong kho.</span>',
         'Người sói ở phía bắc khu Felix. Đã tới lúc chấm dứt chuyện này. Nhưng trước khi ra tay, Thám tử muốn gặp Lorin. Chập tối, Thám tử tới quán cà phê Voicepipe như đã hẹn, nhưng chỉ thấy một viên cảnh sát của ông. Cậu ta lúng túng giải thích: Chánh thanh tra muốn gặp ở đây cho kín đáo, đúng tư cách một người làm việc tận tụy, nên mới mời cà phê giữa giờ làm. Nhưng Sở có việc gấp, Giám sát Rex kéo ông đi mất. Hẳn Lorin không chỉ sai cậu tới xin lỗi? Không, cậu nói: chắc Thám tử còn nhớ tên người sói tấn công xe diễu hành; từ đó hắn quậy phá suốt, tới khi bị tóm ở gần Chợ Gourmet. Một đám người mắc chứng hóa thú, Thám tử đoán, Lorin cho rằng chuyện này dính tới nguồn gốc của Botilin. Cậu cảnh sát thán phục ra mặt; tóm lại là cảnh sát vẫn đang theo dõi mọi rắc rối do Botilin gây ra. Thám tử nhờ cậu nhắn Lorin: từ đây cô sẽ lo.'
@@ -1265,15 +1265,15 @@ export const cases = [
       ]}
     ],
     deduction: {
-      intro: 'Kẻ mắc chứng hóa thú, chó sói người, gọi thế nào cũng được: những sinh vật kỳ dị ấy từng là người. Chúng từ đâu ra?',
+      intro: 'Kẻ mắc chứng hóa thú, ma chó săn, gọi thế nào cũng được: những sinh vật kỳ dị ấy từng là người. Chúng từ đâu ra?',
       steps: [
-        { q: 'Chó sói người từ đâu ra?', uses: ['encounter', 'notes'], p: [
-          'Cảnh sát nói chó sói người từng là người. Cuốn nhật ký cho thấy rõ hơn: một người bình thường, sau những lần uống một thứ đồ uống tanh tưởi, mọc đuôi và mất dần lý trí.',
+        { q: 'Ma chó săn từ đâu ra?', uses: ['encounter', 'notes'], p: [
+          'Cảnh sát nói ma chó săn từng là người. Cuốn nhật ký cho thấy rõ hơn: một người bình thường, sau những lần uống một thứ đồ uống tanh tưởi, mọc đuôi và mất dần lý trí.',
           'Vậy thứ đồ uống ấy là gì?'
         ]},
         { q: 'Thứ đồ uống ấy là gì?', uses: ['ad', 'fountain', 'north'], p: [
           'Tờ quảng cáo hứa hẹn đuôi và tai. Túi đồ uống lấy từ tên côn đồ còn vương mùi máu. Lời đồn tả một cơ thể khỏe hơn, nhanh hơn, mũi thính hơn, giống thú hơn người. Điều tra tới đâu cũng vấp phải đúng một cái tên: Botilin.',
-          'Chó sói người xuất hiện có liên quan tới Botilin. Vậy Botilin là gì, và ai làm ra nó?'
+          'Ma chó săn xuất hiện có liên quan tới Botilin. Vậy Botilin là gì, và ai làm ra nó?'
         ]},
         { q: 'Ai đang cung cấp Botilin?', uses: ['manifest', 'letter'], p: [
           'Sổ kê hàng của băng đảng ghi địa chỉ nhà cung cấp ở North Felix Lane. Lá thư của gã đàn ông xấu số cho biết hắn mua Botilin từ một người sói.',
@@ -1288,16 +1288,16 @@ export const cases = [
       line: 'Vuốt sắc, đuôi xù, những hiểm họa kỳ quái thỉnh thoảng lại trồi lên trên phố và trong hẻm tối. Vết máu được lặng lẽ lau sạch, mọi thứ lại yên. Chỉ là tạm thời.',
       p: [
         'Botilin thực chất là máu người sói, khoác lốt một thứ đồ uống để dụ con người uống vào. Người uống không hề biết mình đang nuốt chất xúc tác cho một cuộc biến đổi ghê rợn.',
-        'Với kẻ người sói cực đoan đứng sau tất cả, đây là một nước đi hiệu quả đến lạnh người: biến con người thành chó sói người không chỉ loại bỏ kẻ yếu, mà còn là xóa sổ cả loài người.'
+        'Với kẻ người sói cực đoan đứng sau tất cả, đây là một nước đi hiệu quả đến lạnh người: biến con người thành ma chó săn không chỉ loại bỏ kẻ yếu, mà còn là xóa sổ cả loài người.'
       ]},
     clues: [
-      { k: 'encounter', vn: 'Cuộc chạm trán của Thám tử', en: 'Detective\'s Encounter', d: 'Trong lúc lo vụ con chó bị đầu độc, Thám tử nghe lời đồn về chó sói người. Cảnh sát cho biết gần đây khắp Riverside có nhiều vụ chó sói người tấn công, và có vẻ tất cả chúng từng là người.' },
+      { k: 'encounter', vn: 'Cuộc chạm trán của Thám tử', en: 'Detective\'s Encounter', d: 'Trong lúc lo vụ con chó bị đầu độc, Thám tử nghe lời đồn về ma chó săn. Cảnh sát cho biết gần đây khắp Riverside có nhiều vụ ma chó săn tấn công, và có vẻ tất cả chúng từng là người.' },
       { k: 'ad', vn: 'Quảng cáo trên phố chính', en: 'Ad on Main Street', d: 'Tờ quảng cáo tìm thấy trong một con hẻm, in rẻ tiền, vẽ cẩu thả. Nó rao bán thứ đồ uống màu đỏ tên Botilin, uống vào sẽ mọc tạm thời một cái đuôi và thêm một đôi tai.' },
       { k: 'fountain', vn: 'Phát hiện ở Quảng trường Đài phun nước', en: 'Discovery at Fountain Square', d: 'Vỏ túi đồ uống đã cạn, còn vài giọt chất lỏng màu đỏ, nồng mùi tanh của máu.' },
       { k: 'north', vn: 'Lời đồn từ phía bắc', en: 'Rumours From the North', d: 'Một người thợ điện kể ở phố Morgue có bán một thứ đồ uống làm cơ thể khỏe lên: cơ bắp to ra, đi lại nhanh hơn, mũi thính hơn. Nghe giống thú hơn là người.' },
-      { k: 'notes', vn: 'Ghi chép gần quán rượu', en: 'Notes Near the Pub', d: 'Cuốn nhật ký một con chó sói người để lại, chữ nguệch ngoạc khó đọc. Nó ghi lại những gì xảy ra sau khi người viết uống Botilin, từng trang là từng bước trượt dần vào điên loạn.' },
+      { k: 'notes', vn: 'Ghi chép gần quán rượu', en: 'Notes Near the Pub', d: 'Cuốn nhật ký một con ma chó săn để lại, chữ nguệch ngoạc khó đọc. Nó ghi lại những gì xảy ra sau khi người viết uống Botilin, từng trang là từng bước trượt dần vào điên loạn.' },
       { k: 'manifest', vn: 'Sổ kê hàng trong kho', en: 'Warehouse Manifest', d: 'Sổ kê hàng tìm thấy trong nhà kho của băng đảng. Có nhiều chuyến Botilin, địa chỉ nhà cung cấp nằm ở North Felix Lane.' },
-      { k: 'letter', vn: 'Thư giới thiệu chưa gửi', en: 'Unsent Recommendation Letter', d: 'Lá thư một con chó sói người viết từ hồi còn là người, kể chuyện đã mua được một liều Botilin từ một người sói.' },
+      { k: 'letter', vn: 'Thư giới thiệu chưa gửi', en: 'Unsent Recommendation Letter', d: 'Lá thư một con ma chó săn viết từ hồi còn là người, kể chuyện đã mua được một liều Botilin từ một người sói.' },
       { k: 'blood', vn: 'Kho máu người sói', en: 'Stockpile of Werewolf Blood', d: 'Sau khi hạ thủ lĩnh bầy người sói ở North Felix Lane, Thám tử lục soát hang ổ và thấy cả một kho máu người sói, mùi gần như giống hệt Botilin.' }
     ]
   },
