@@ -213,3 +213,4 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 - [Evidence Board All 18 Untold Cases/ Curiosities Locations Guide (kênh Takamine Sho)](https://www.youtube.com/watch?v=O56Yw5y42yA&t=261s): cảnh kích hoạt vụ ở South Church Quarter (giao diện tiếng Nhật)
 - [SilverPalace.life: The Horseshoe Enigma](https://silverpalace.life/database/cases/the-horseshoe-enigma/): manh mối, bảng suy luận, cảnh kết
 - [Kaiden.gg: The Horseshoe Enigma](https://www.kaiden.gg/silver-palace/cases/the-horseshoe-enigma-4003/): ảnh Bảng bằng chứng và manh mối
+- [ShowGamer: The Horseshoe Enigma: All 8 Clues and Answers](https://showgamer.com/en/guides/9974-tayna-podkovy-v-silver-palace-gde-nayti-vse-vosem-ulik): vòng đổi đồ giữa ba người nhận quà

@@ -135,6 +135,7 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 
 - Lời cuối của Ashley ở trạm xe ray bị bỏ dở (“when I can stand tall and say with certainty…”), tiếp theo là gần hai mươi giây không lời: xe ray tới, cánh hoa bay, máy quay lia xuống chân hai người rồi lên gương mặt sững sờ của Thám tử. Không thấy rõ chuyện gì xảy ra giữa hai người; truyện chỉ tả những gì hiện trên màn hình.
 - Sau bức thư, bản Segiri tiếp tục với cảnh nghĩa địa trong cung điện ký ức (người giữ mộ) và nhà kính trên phố, mở đầu cho phần sau; chưa viết vào hồ sơ này.
+- Thẻ “Sự che chở của Lorin” nhắc ánh mắt hiểu ý Lorin nhìn Munin nhưng không nói vào lúc nào; truyện đặt manh mối này ở cảnh Rex hỏi về Ashley và Lorin chuyển đề tài, không tả thêm ánh mắt.
 - Tên trang kết “Con kiến bước ra khỏi két” do dự án đặt.
 
 ## Kỳ án bên lề 01: Rắc rối của Lorin (Lorin's Troubles)
@@ -482,7 +483,7 @@ Vụ thứ ba và cuối cùng của mục Old Tales (Chuyện xưa) trên Silve
 - Không có video nào cho thấy cảnh Thám tử gặp bà Mita, ông Nelson, Torin, cậu bán hàng, hay cảnh ở Quảng trường Belfry. Truyện chỉ kể lại nội dung thẻ manh mối, không thêm lời thoại.
 - Không rõ Thám tử biết chuyện “lời nguyền móng ngựa” bằng cách nào (hỏi đám côn đồ, đọc được giấy tờ hay đối đầu với chúng). Truyện chỉ ghi “lần theo đám côn đồ ở Quảng trường Belfry”.
 - Không rõ tên côn đồ giật báo ở cảnh mở đầu có thuộc đám ở Quảng trường Belfry hay không, và Thám tử xử lý hắn thế nào.
-- Bảng chỉ nói có “mối liên hệ lạ lùng” giữa thứ được và thứ mất. Truyện không khẳng định từng món quà là đồ của ai (ví dụ chiếc bàn của bà Mita có phải là bàn đạo cụ của Torin hay không).
+- Bảng trong game chỉ nói có “mối liên hệ lạ lùng” giữa thứ được và thứ mất, rồi hỏi vì sao côn đồ lại giúp người ta “đổi quà”; không câu nào nói thẳng món nào là của ai. Vòng đổi đồ trong truyện (bàn của Torin sang bà Mita, lọ muối của bà Mita sang ông Nelson, mũ của ông Nelson sang Torin) theo bài hướng dẫn của ShowGamer (20.12.2026) và khớp với ba cặp được, mất trên thẻ manh mối, nên truyện viết thành suy luận của Thám tử.
 - SilverPalace.life ghi nơi gặp ông Nelson là “Research Academy”; như ở Suy luận kỳ thú 01, truyện chỉ ghi “Học viện”.
 
 **Phần viết thêm.** Vài câu nối đoạn và tên phần kết. Lời thoại và nội dung thẻ viết lại bằng tiếng Việt, không chép nguyên văn.
@@ -637,3 +638,4 @@ Vụ thứ ba và cuối cùng của mục Old Tales (Chuyện xưa) trên Silve
 - 22.12.2026: rà xong các vụ bằng cách phát lại video (trừ Chuyện xưa 03 chưa có bản chơi trọn vụ). Viết lại hoặc bổ sung Kỳ án bên lề 04, 05, 10, 12–17 theo bản chơi trọn vụ của kênh Ese_Uri ES; thêm vài câu cho 08, 09, 11, 18 và Chuyện xưa 02; 02, 03, 07 giữ nguyên.
 - 22.12.2026: đọc lại toàn bộ 28 vụ để biên tập lời văn. Sửa các câu dịch gượng hoặc thiếu chủ ngữ; thống nhất tên gọi (Giám sát Rex, phòng khám The Corner, cuốn kinh gia truyền, tên người sói, bọn Thuần khiết), xưng hô của phu nhân Catherine (bà), cách gọi tầng (tầng trệt, lầu một, lầu hai; “first floor” là lầu một) và dấu ba chấm. Sửa chỗ truyện lệch với thẻ manh mối hoặc lệch giữa các vụ: số La Mã trên thư giả của Siêu trộm (Vụ án chính 03), nhà kho nơi Ashley thoát chết (Vụ án chính 05, 06), người quản lý ở tiệm Solferino (Kỳ án bên lề 11). Câu mở suy luận của Kỳ án bên lề 16 trên SilverPalace.life ghi người khách và cô hầu gái phát hiện xác, trái với lời thoại trong game (hai viên cảnh sát tìm thấy); truyện theo lời thoại. Lời Red Rose ở xưởng UVW (Vụ án chính 04) bản gốc nói hai người mới gặp “chưa tới một ngày”; truyện viết “mới gặp nhau đó” vì vũ hội diễn ra từ hôm trước nữa.
 - 22.12.2026: đổi cách gọi Werehound từ “chó sói người” thành “ma chó săn” theo lựa chọn của người dùng (Kỳ án bên lề 06, Chuyện xưa 01).
+- 23.12.2026: rà các chỗ bỏ sót. Vụ án chính 06: đánh dấu bảy manh mối trong truyện và thêm đoạn Munin ôn lại câu đố. Chuyện xưa 03: viết rõ vòng đổi đồ giữa Torin, bà Mita và ông Nelson.
