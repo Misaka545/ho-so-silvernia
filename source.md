@@ -48,6 +48,12 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 - [SilverPalace.life: Cinderellas Case](https://silverpalace.life/database/cases/cinderellas-case/): mười hai thẻ manh mối, các bước suy luận, cảnh mở, cảnh kết, ảnh bảng, ảnh manh mối và ảnh kết
 - [Nerd's Chalk: Silver Palace Her Heart Walkthrough](https://nerdschalk.com/her-heart-walkthrough-silver-palace/): điểm bắt đầu và kết thúc của Cảnh Her Heart
 
+## Vụ án chính 06: Bí ẩn bạc bị trộm (The Stolen Silver Mystery)
+
+- [Silver Palace 1.0 - Act 6: Farewell (Ending) | Main Story Walkthrough (kênh Arie seventline)](https://www.youtube.com/watch?v=dLpZyEhgSuM): trọn Act VI, nguồn lời thoại
+- [Silver Palace 1.0 - Full Game Playthrough (Female MC) (kênh Segiri)](https://www.youtube.com/watch?v=w66TBiNwSu0): Act VI (từ khoảng 9:53:10 tới bức thư của Ashley, 10:42:44), đối chiếu theo bản nhân vật nữ và tên Cảnh
+- [SilverPalace.life: The Stolen Silver Mystery](https://silverpalace.life/database/cases/the-stolen-silver-mystery/): bảy thẻ manh mối, các bước suy luận, cảnh kết, ảnh bảng, ảnh manh mối và ảnh kết
+
 ## Kỳ án bên lề 01: Rắc rối của Lorin (Lorin's Troubles)
 
 - [A Terrible Role Model Walkthrough (kênh Mobile Game)](https://www.youtube.com/watch?v=ej7WKyoRJBk): playthrough nhiệm vụ chứa vụ án

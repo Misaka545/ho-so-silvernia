@@ -125,6 +125,21 @@ Hồi V của chương I, mã 1006 trên Kaiden.gg (tên vụ trong game viết 
 
 **Nguồn.** Xem [source.md](../source.md).
 
+## Vụ án chính 06: Bí ẩn bạc bị trộm (The Stolen Silver Mystery)
+
+Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đặt ra ở Hồi I (Cảnh Assistant), lời giải đã có trong Hồi V, nhưng bảng của vụ chỉ khép lại ở Hồi VI khi Thám tử thêm ba manh mối về bạn bè. Bảng nhiệm vụ bản Segiri ghi một tên Cảnh duy nhất, “Farewell”, ở cả ba bước đã xem (đi tìm Grimm, quay lại phòng khám, tìm Ashley trước lúc lên đường), nên Hồi VI viết thành một Cảnh. Vụ khép lại ở cung điện ký ức của Thám tử; phần tiễn Ashley và bức thư nằm trong trường `after`.
+
+**Đã đối chiếu.** Lời thoại theo video “Silver Palace 1.0 - Act 6: Farewell (Ending)” của kênh Arie seventline (từ phòng khám Firtho tới bức thư của Ashley), đối chiếu với đoạn Act VI trong bản nhân vật nữ của kênh Segiri. Chỗ khác theo giới tính, truyện theo bản Segiri: Hugin là người đã chết trên khinh khí cầu và sống lại nhờ chia chung mạng sống với chị; Hugin đào Munin ra khỏi đống đổ nát, cho máu, tự thử thuốc ổn định một tháng; câu “Tôi là cái bóng của chị mình”. Bản Segiri có thêm hai đoạn bản Arie không có: Ashley nói ở cổng nhà tù rằng Thám tử đã làm cho cô nhiều hơn cô dám nghĩ nhưng cũng là người cản đường cô, và cảnh chiếc váy may từ rèm vải mà Rachel, Miya tặng. Bảy manh mối, năm giả thuyết và cảnh kết lấy theo trang vụ trên SilverPalace.life; ảnh bảng, ảnh manh mối và ảnh kết là ảnh trong game từ trang ấy. yt-dlp không tải được video Segiri (YouTube trả 403), nên tên Cảnh được đọc bằng cách phóng to khung hình trên trình duyệt.
+
+**Chưa có nguồn xác nhận.**
+
+- Đoạn hồi tưởng ba năm trước không có nhãn người nói. Các câu “This is the bullet…”, “The truth itself is the point for me… However, your life is more important than anything” chưa rõ của Munin hay Hugin; truyện tránh gán người nói cho câu về viên đạn, còn câu về sự thật gán cho Hugin theo mạch đoạn (người đáp lại Firtho trước khi Firtho quay sang dặn về Hugin).
+- Cách Ashley giết Vorch trong nhà tù Hải quân không được tả bằng lời; bản chép lời chỉ có lời van xin, tiếng thét và tiếng lính gác. Truyện chỉ viết tới đó.
+- Lời cuối của Ashley ở trạm xe ray bị bỏ dở (“when I can stand tall and say with certainty…”), sau đó gần hai mươi giây không lời. Truyện không viết thêm.
+- Lộ trình đi trốn có tên hai nơi nghe như “upper/lower Fauculent” trong bản chép lời, chưa đọc được trên phụ đề; truyện chỉ ghi “phía bắc”, “phía đông” và bến cảng.
+- Sau bức thư, bản Segiri tiếp tục với cảnh nghĩa địa trong cung điện ký ức (người giữ mộ) và nhà kính trên phố, mở đầu cho phần sau; chưa viết vào hồ sơ này.
+- Tên trang kết “Con kiến bước ra khỏi két” do dự án đặt.
+
 ## Kỳ án bên lề 01: Rắc rối của Lorin (Lorin's Troubles)
 
 **Đã đối chiếu.** Đối chiếu với playthrough nhiệm vụ “A Terrible Role Model” (kênh Mobile Game): Lorin ngủ gục ở bàn, chính ông gọi Thám tử quay lại Silvernia; găng đấm bốc sờn rách; cốc cà phê còn bốc hơi; chồng hồ sơ có ghi chú và chữ ký của Lorin; Thám tử lần theo đơn khiếu nại, đuổi theo và đánh bại bộ ba côn đồ; nửa huy hiệu Trường Luyện kim; bức graffiti và chữ ký “Silverfist”; các câu suy luận trên bảng (chữ S và R quen thuộc); câu cuối định tìm lại đám côn đồ.
@@ -592,3 +607,4 @@ Vụ thứ ba và cuối cùng của mục Old Tales (Chuyện xưa) trên Silve
 - 22.12.2026: viết Vụ án chính 05 (Cinderellas Case, Hồi V, hai Cảnh Off the Rails và Her Heart).
 - 22.12.2026: tối ưu cho điện thoại: dãy vạch chỉ vị trí carousel co giãn theo bề ngang (27 vạch cố định trước đây tràn khỏi màn hình); nhảy tới một phần từ dải Mục lục ngang chừa đủ chỗ cho dải ấy, và mục đang đọc tự cuộn vào tầm nhìn; thẻ manh mối xếp ảnh nhỏ bên trái, chữ bên phải; dấu Case Closed nhỏ lại; hàng trong danh mục gọn hơn; hiệu ứng hover chỉ bật trên thiết bị có chuột để không bị dính sau khi chạm.
 - 22.12.2026: đổi danh xưng của Grimm từ “gã” sang “cậu” trong Vụ án chính 01, 02, 03 và 05 theo yêu cầu.
+- 22.12.2026: viết Vụ án chính 06 (The Stolen Silver Mystery, Hồi VI, Cảnh Farewell), khép lại chương I.
