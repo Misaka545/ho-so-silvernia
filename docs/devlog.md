@@ -203,10 +203,12 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 
 **Đã đối chiếu.** Đối chiếu với playthrough của kênh Sneaky Crayon: viên cảnh sát trẻ bối rối (một con chó chết, một người đàn ông không nói được, một chiếc bánh mì); chủ con chó quá đau lòng, người đầy vết cắn; chẳng ai quanh đó ưa hai kẻ ấy; tờ cáo thị “chó hoang hay chó sói người”; các câu suy luận trên bảng (vết cắn là của chính con chó; chiếc bánh có nhân nhưng nhân nằm chỗ khác; miếng thịt từ đó mà ra). Manh mối, kết và tóm tắt sự thật lấy từ SilverPalace.life.
 
+**Xem lại bằng video (22.12.2026).** Video “Silver Palace - Exploration Part 2 | Between Meals Quest” của kênh Senifler (19:20–20:40) có đoạn sau khi trình bày kết luận, đọc trên khung hình (lời thoại không lồng tiếng): Thám tử nói với viên cảnh sát đây là vụ đầu độc nhắm vào con chó, nhắc tờ cáo thị về “werehound”; viên cảnh sát kể về loạt vụ quái vật nửa người nửa chó ở Riverside và nói theo Sở thì đó là người thường bị biến đổi; cậu sẽ bắt đầu từ những người dân phản đối con chó gay gắt nhất. Truyện thêm đoạn “Lời đồn về chó sói người”.
+
 **Chưa có nguồn xác nhận.**
 
 - Không rõ dân quanh đó cụ thể là ai đã đầu độc con chó; nguồn chỉ nói “cư dân quanh đó”.
-- Câu “Thám tử muốn hỏi viên cảnh sát về chó sói người” không có phần trả lời trong video của vụ này; câu trả lời nằm ở đầu Chuyện xưa 01 (Legend of the Werehound).
+- Trong video Senifler, câu cuối của viên cảnh sát nhắc “shopkeepers” mà không rõ là người bán hàng nào; truyện giữ nguyên ý.
 - “Chứng hóa thú” là cách dịch tạm cho Theriomania, liên quan tới vụ Legend of the Werehound.
 
 **Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.

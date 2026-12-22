@@ -1186,6 +1186,13 @@ export const cases = [
         'Người lang thang và con chó vốn gắn bó, cùng nhau lang thang khắp các ngõ hẻm. Dân quanh đó sợ những đợt bùng phát chứng hóa thú, tưởng con chó mang bệnh nên quyết đầu độc nó. Biết con chó chỉ ăn thứ gì chủ đưa tận tay, họ giấu thịt sống tẩm độc trong bánh mì.',
         'Người lang thang khóc thương người bạn thân nhất của mình. Chỉ có sự thật là còn ở lại. Đến lúc báo kết luận cho viên cảnh sát.'
       ]},
+    after: [
+      { h: 'Lời đồn về chó sói người', p: [
+        'Thám tử báo với viên cảnh sát: rõ ràng đây là một vụ đầu độc có tính toán, nhưng mục tiêu là con chó. Giờ nên điều tra gì tiếp? Nếu kẻ ra tay không muốn giết người, đầu độc con chó để cảnh cáo người chủ nghe cũng có lý. Thám tử nhắc tới tờ cáo thị gần đó, đòi giết con chó và nói tới “chó sói người”; có lẽ vì thế mà dân quanh đây ghét nó đến vậy.',
+        'Giết chó chỉ vì chó sói người ư? Viên cảnh sát thấy thật vô lý. Thám tử hỏi cậu có vẻ rành chuyện chó sói người lắm, là chuyên gia chăng? Cậu bảo còn xa mới tới, nhưng hẳn Thám tử đã nghe: ở Riverside đã xảy ra một loạt vụ dính tới thứ quái vật nửa người nửa chó. Sở Cảnh sát vẫn đang điều tra, còn lời đồn thì cứ lan. Mà những thứ ấy chắc chắn không phải chó; theo Sở, đó là người thường đã biến đổi theo cách nào đó.',
+        'Thám tử dặn cậu mấy ngày tới để ý mọi chuyện bất thường. Viên cảnh sát nhận lời, sẽ bắt đầu từ những người dân lên tiếng gay gắt nhất về con chó; cậu nghĩ nhiều khả năng là họ làm hơn là người bán hàng.'
+      ]}
+    ],
     alt: { h: 'Khúc ai ca cho con chó dại', orig: 'Dirge for a Mad Hound', img: 'alt', p: [
       'Nếu chọn <span class="clue">Người lang thang bị thương</span>, lời giải sẽ là: tay người đàn ông đầy vết cắn, có lẽ chính con chó đã cắn ông. Biết đâu miếng thịt sống trong miệng nó là từ người lang thang bị thương mà ra.',
       'Một con chó dại cắn chủ rồi chết trong đau đớn. Đó mới là sự thật đằng sau cái gọi là “đầu độc”. Đến lúc đem giả thuyết này nói với viên cảnh sát.'

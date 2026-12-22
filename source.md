@@ -59,6 +59,7 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 - [A Terrible Role Model Walkthrough (kênh Mobile Game)](https://www.youtube.com/watch?v=ej7WKyoRJBk): playthrough nhiệm vụ chứa vụ án
 - [SilverPalace.life: Lorin's Troubles](https://silverpalace.life/database/cases/lorins-troubles/): manh mối, bảng suy luận, cảnh kết
 - [Kaiden.gg: Lorin's Troubles](https://www.kaiden.gg/silver-palace/cases/lorins-troubles-2001/): ảnh Bảng bằng chứng và manh mối
+- [Silver Palace 1.0 - Full Game Playthrough (Female MC), kênh Segiri](https://www.youtube.com/watch?v=w66TBiNwSu0&t=16308s): trọn nhiệm vụ, khoảng 4:31:48–5:00:54
 
 ## Kỳ án bên lề 02: Cái chết của nhà văn (Death of a Writer)
 
@@ -91,6 +92,7 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 ## Kỳ án bên lề 06: Giữa hai bữa ăn (Between Meals)
 
 - [How To Find Between Meals Quest (kênh Sneaky Crayon)](https://www.youtube.com/watch?v=2Y0BCmQLE9Q): playthrough và cả hai kết
+- [Silver Palace - Exploration Part 2 | Between Meals Quest (kênh Senifler)](https://www.youtube.com/watch?v=ve5W2t5pMkg): đoạn nói chuyện với viên cảnh sát sau kết luận
 - [SilverPalace.life: Between Meals](https://silverpalace.life/database/cases/between-meals/): manh mối, bảng suy luận, tóm tắt sự thật
 - [Kaiden.gg: Between Meals](https://www.kaiden.gg/silver-palace/cases/between-meals-2006/): ảnh Bảng bằng chứng và manh mối
 
