@@ -174,6 +174,7 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 
 - [The Potted Rose Walkthrough: A Handful of Sand (kênh Mobile Game)](https://www.youtube.com/watch?v=37cZ3A-AZnE): playthrough vụ án và kết thật
 - [Untold Cases Part 1 (kênh Mobile Game)](https://www.youtube.com/watch?v=Yb-KECGBxj4&t=510s): kết khác, từ 8:30
+- [La rosa en maceta (kênh Ese_Uri ES)](https://www.youtube.com/watch?v=d9QKoXn-HH8): trọn vụ, cả hai kết, phụ đề tiếng Tây Ban Nha
 - [SilverPalace.life: The Potted Rose](https://silverpalace.life/database/cases/the-potted-rose/): manh mối, bảng suy luận, tóm tắt sự thật
 - [Kaiden.gg: The Potted Rose](https://www.kaiden.gg/silver-palace/cases/the-potted-rose-2017/): ảnh Bảng bằng chứng và manh mối
 

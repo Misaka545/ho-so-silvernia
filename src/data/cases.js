@@ -2156,16 +2156,19 @@ export const cases = [
     brief: 'Có vẻ như một chậu hoa đã tự dưng rơi xuống, trúng ngay đầu ông Harold. Nhưng liệu sự thật có đơn giản như vậy?',
     story: [
       { h: 'Tai nạn dưới cửa sổ', p: [
-        'Ở Felix trên phố Morgue, một viên cảnh sát vẫn chưa hết bàng hoàng: không ngờ ông Harold có thể mất mạng chỉ vì một chậu hoa...',
-        'Ngày nào ông Harold cũng tự lăn xe lăn xuống tầng dưới hóng gió, thỉnh thoảng lại ngủ gật một lúc. <span class="clue" data-clue="routine">Thói quen mỗi ngày.</span>',
-        'Viên cảnh sát nghe tiếng gốm vỡ, chạy tới thì thấy ông Harold bị đánh trúng sau đầu. Ông bị thương nặng ở sau gáy, đang nguy kịch và hôn mê. <span class="clue" data-clue="trauma">Chấn thương sau đầu.</span>',
+        'Ở Felix trên phố Morgue, một viên cảnh sát mừng rỡ khi thấy Thám tử, anh đang có một vụ khó cần cô giúp. Đang đi tuần ở con phố bên cạnh, anh nghe tiếng gốm vỡ nên chạy tới. Mảnh chậu hoa vương vãi khắp nơi, còn ông lão tên Harold thì bất tỉnh trên xe lăn. May mà anh ở gần, ông đã được đưa vào bệnh viện.',
+        'Một người đàn ông sốt ruột hỏi định giữ họ tới bao giờ. Người phụ nữ gầy yếu bên cạnh năn nỉ, hai anh em cô đang lo cho cha, đáng lẽ giờ này phải ở bên ông trong bệnh viện. Họ là con của ông Harold, viên cảnh sát giải thích, ba cha con sống chung trong nhà này. Lúc xảy ra chuyện, trong nhà chỉ có hai người họ, cô con gái ở trên lầu, còn anh trai ở dưới nhà.',
+        'Có khi nào người ngoài vào sân, tấn công ông Harold rồi mang hung khí đi không? E là không, cô con gái đáp. Dạo này cô buồn bực trong người, cả buổi chiều ngồi bên cửa sổ nhìn ra phố. Từ chỗ đó cô không thấy cha, nhưng cô chắc chắn không ai vào sân. Bị chính chậu hoa của mình rơi trúng, ngay trong sân nhà mình, viên cảnh sát lẩm bẩm, trông thì đúng là tai nạn. Thám tử nói hiện trường sẽ trả lời câu hỏi đó.',
+        'Lúc anh tới, đầu ông Harold gục sang một bên, hai mắt nhắm nghiền, gọi không thấy phản ứng. Anh kiểm tra ngay và thấy sau gáy có dấu vết rõ ràng của một cú đánh mạnh. <span class="clue" data-clue="trauma">Chấn thương sau đầu.</span> Không biết ông có qua nổi đêm nay không...',
         'Xe lăn đặt ở đây, ông lão ngồi quay lưng vào tường, cửa sổ tầng một ở ngay trên đầu. Xét kích thước và chất liệu, chậu hoa này phải nặng hơn mười pao, tức hơn bốn cân.',
         'Chỗ chậu hoa vỡ nằm ngay trước cửa sổ tầng một. Lúc sự việc xảy ra, trên lầu chỉ có con gái ông. <span class="clue" data-clue="windowsill">Chậu hoa ngay dưới bệ cửa sổ.</span>'
       ]},
       { h: 'Đất, cát và sỏi', p: [
         'Hiện trường bừa bộn: đất, cát mịn và sỏi vương vãi cạnh những mảnh chậu vỡ. <span class="clue" data-clue="markings">Dấu vết trên mặt đất.</span>',
-        'Hồng trà vốn nổi tiếng khó chiều. Cây cần đất trộn xơ dừa, lá thông và than bùn, tuyệt đối không có cát. Cây còn cần ánh sáng vừa phải và phải tránh nắng gắt chiếu thẳng. <span class="clue" data-clue="rose">Hồng trà khó chiều.</span>',
-        'Từ người con trai của ông Harold, Thám tử thu được một cục giấy báo vo tròn. Giấy ẩm, mực nhòe hết không đọc nổi, lại dính một thứ gì đó. Sờ vào thấy hơi ráp... là cát sao? <span class="clue" data-clue="newspaper">Tờ báo dính cát.</span>',
+        'Thám tử hỏi cô con gái có nhận ra bông hoa này không. Hình như có, cách đây ít lâu cha cô mua một cây hồng trà ở phiên đấu giá, chắc là cây này. Giống hiếm, đắt tiền và rất khó chiều, ngày nào cha cô cũng mất khá nhiều thời gian chăm nó. Đất phải trộn đúng lượng xơ dừa, lá thông và than bùn, tuyệt đối không có cát. Lại phải che gió, che mưa, tránh nắng gắt chiếu thẳng. <span class="clue" data-clue="rose">Hồng trà khó chiều.</span> Rơi thế này thì cây không sống nổi, cha cô mà biết sẽ đau lòng lắm.',
+        'Phòng cô ở tầng một, cùng tầng với phòng làm việc của cha, còn ô cửa sổ kia là của phòng làm việc. Chậu hoa vốn để ở đâu thì cô không rõ. Cha cô mê hoa, trong nhà chỗ nào cũng có, ông lại hay đổi chỗ. Dạo này cô ốm, hiếm khi ra khỏi phòng. Sáng nay ăn xong cô thấy mệt nên về phòng ngay, tới khi viên cảnh sát báo tin mới biết chuyện.',
+        'Người con trai thì chỉ muốn cho xong, có gì hỏi nhanh lên. Cha anh ta ra sân từ mấy tiếng trước, chắc vậy. Ông thích hóng gió ngoài đó, hôm nào đẹp trời như hôm nay thì phơi nắng ngủ một giấc. <span class="clue" data-clue="routine">Thói quen mỗi ngày.</span> Xong chưa, tôi đi được chưa? Khoan đã, Thám tử nói, trông anh căng thẳng quá, tay trái cứ run mãi. Trong túi có giấu gì không? Cái gì, vớ vẩn, trong túi chỉ có mẩu giấy nhàu này thôi!',
+        'Đó là một tờ báo vo tròn. Giấy ẩm, mực nhòe hết không đọc nổi, lại dính một thứ gì đó. Sờ vào thấy hơi ráp... là cát sao? <span class="clue" data-clue="newspaper">Tờ báo dính cát.</span> Ai lại bỏ thứ này trong túi? Anh ta miễn cưỡng giải thích: đọc tin về phiên đấu giá trên báo, anh ta mới biết cha đã vung bao nhiêu tiền cho bông hoa này. Không chịu cho con vay mở cửa hàng, vậy mà bỏ cả gia tài mua đúng một bông hoa! Anh ta tức quá, vo tờ báo vứt đi, lúc nguôi thì nhặt lại, định đem ra hỏi cho ra lẽ, nhưng chưa kịp thì... chuyện sau đó cô biết rồi. Còn cát thì làm sao anh ta biết, chắc dính vào lúc nào không hay.',
         'Chậu hoa, ô cửa sổ, thói quen của ông lão... Các manh mối đang dần khớp vào nhau.'
       ]}
     ],
@@ -2191,11 +2194,22 @@ export const cases = [
       p: [
         'Ông Harold không chịu cho con trai vay vốn mở cửa hàng, mà lại bỏ cả một khoản lớn ở phiên đấu giá để mua một cây hồng trà quý. Sự hoang phí ấy khiến người con oán hận cay đắng.',
         'Lòng hận thù cứ thế lớn dần. Người con đợi lúc cha ngủ gật dưới nhà, rồi đánh vào sau đầu ông bằng một món hung khí làm từ giấy báo nhồi sỏi và cát.',
-        'Để vụ tấn công trông như tai nạn, anh ta bê một chậu cây trên tầng một xuống, đập vỡ ngay dưới cửa sổ. Thế là hiện trường đã sẵn sàng, trông như một chậu hoa rơi từ trên cao trúng người cha. Và vụ này đến đây là khép lại.'
+        'Để vụ tấn công trông như tai nạn, anh ta bê một chậu cây trong nhà ra, đập vỡ ngay dưới cửa sổ. Thế là hiện trường đã sẵn sàng, trông như một chậu hoa rơi từ trên cao trúng người cha. Và vụ này đến đây là khép lại.'
       ]},
+    after: [
+      { h: 'Đất không có cát', p: [
+        'Chậu hoa không hề rơi trúng ông Harold, Thám tử nói với viên cảnh sát, đó chỉ là trò che mắt. Bọc cát trong giấy báo rồi thấm đủ nước là có ngay một món hung khí đủ sức giết người. Bởi thế tờ báo trong túi người con trai mới vừa ẩm vừa dính cát. Cô nói cái gì vậy, anh ta kêu lên, có mỗi mẩu giấy báo mà cũng bịa ra được!',
+        'Anh nói đúng, không có bằng chứng thì chỉ là đoán mò. Vậy nhờ viên cảnh sát mang mẩu báo về Sở xét nghiệm, xem vết ố trên đó có máu của ông Harold không nhé? Đánh cha xong, anh đổ cát ra đất rồi đập vỡ chậu hoa để che dấu vết. Chậu hoa chưa từng nằm trên bệ cửa sổ, anh lấy nó từ dưới nhà. Cát và sỏi trên mặt đất là phần còn lại của món hung khí.',
+        'Cô thì biết gì, nhà này mở tiệm hoa, đất trồng nào chẳng có cát với sỏi! Anh ta quay sang em gái, nói đi, nói là anh đúng đi! Không, anh sai rồi. Đất trồng tulip thì cần cát thô để thoát nước cho rễ khỏi úng, còn giống hồng này phải có đất ẩm, nhiều cát như thế nó sẽ héo rồi chết. Anh giận cha không cho vay tiền mở cửa hàng, giận cha không giao tiệm cho mình, vậy mà chưa bao giờ anh chịu...',
+        'Đủ rồi, im đi! Anh ta gào lên, nếu tay cảnh sát kia không xía vào thì tôi đã kịp bảo đảm lão già ngừng thở rồi! Các người ai cũng như lão, phán xét tôi, coi thường tôi! Viên cảnh sát ngắt lời: thế đủ rồi, về Sở mà than tiếp.',
+        'Còn lại hai người, cô con gái vẫn không tin nổi anh mình oán cha tới vậy. Nếu Thám tử không tìm ra sự thật, dù cha cô có hồi phục thì sớm muộn gì anh cô cũng ra tay lần nữa. Thám tử cầu mong ông Harold sẽ tỉnh lại. Cảm ơn cô, tôi cũng mong thế! Cô phải vào bệnh viện ngay cho kịp chuyến xe, rồi vội chào Thám tử.'
+      ]}
+    ],
     alt: { h: 'Tai họa từ chậu hoa', orig: 'Flowerpot Misfortune', img: 'alt', p: [
       'Nếu chọn <span class="clue">Chậu hoa ngay dưới bệ cửa sổ</span> và <span class="clue">Hồng trà khó chiều</span>, lời giải sẽ là: đặt chậu hồng trà trên bệ cửa sổ thì chẳng hợp chút nào. Có thể chắc rằng ông Harold sẽ không bao giờ đặt nó ở đó.',
-      'Hồng trà sẽ héo dưới nắng gắt, nên ông Harold không bao giờ để chậu trên bệ cửa sổ. Chậu hoa rơi không phải tai nạn. Con gái ông Harold đã cố tình ném nó từ tầng một xuống.'
+      'Hồng trà sẽ héo dưới nắng gắt, nên ông Harold không bao giờ để chậu trên bệ cửa sổ. Chậu hoa rơi không phải tai nạn. Con gái ông Harold đã cố tình ném nó từ tầng một xuống.',
+      'Em định giết cha à! Người anh quát. Em có làm gì đâu! Đừng chối nữa, Thám tử nói, xin anh cảnh sát đưa cô ấy đi. Khoan đã, viên cảnh sát thắc mắc, cô con gái đang ốm, phải nằm nghỉ, trông yếu lắm. Cô thật sự tin cô ấy đủ sức bê một chậu hoa nặng như thế rồi thả cho trúng đến vậy sao?',
+      'Đúng là không. Trông cô ấy thế kia thì chậu rỗng cũng khó mà bê được xa. Nhưng nếu chậu hoa là hung khí thì phải có ai khác ngoài ông Harold đặt nó ở đó, hay là Thám tử đã bỏ sót điều gì? Người anh sốt ruột chen vào: chuyện đơn giản mà, cha tôi già lẫn rồi, có lúc quên cả nhà mình ở đâu, quên chỗ để chậu hoa thì có gì lạ. Vậy đành coi là một tai nạn đáng tiếc, viên cảnh sát nói, mong ông Harold tỉnh lại để kể rõ hơn. Tốt, thế là xong, anh ta giục em gái đi nhanh, chậm nữa là lỡ chuyến xe cuối tới bệnh viện.'
     ]},
     clues: [
       { k: 'routine', vn: 'Thói quen mỗi ngày', en: 'Established Routine', d: 'Ngày nào ông Harold cũng tự lăn xe lăn xuống tầng dưới hóng gió, thỉnh thoảng lại ngủ gật một lúc.' },

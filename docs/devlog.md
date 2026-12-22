@@ -369,9 +369,12 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 
 **Đã đối chiếu.** Đối chiếu với playthrough riêng của vụ (kênh Mobile Game) và video Untold Cases Part 1 (8:30–hết): viên cảnh sát không tin ông Harold có thể chết vì một chậu hoa; xe lăn quay lưng vào tường, cửa sổ tầng một ngay trên; chậu nặng hơn mười pao; chỗ chậu vỡ ngay trước cửa sổ; tờ báo vo tròn, ẩm, mực nhòe, sờ thấy cát; viên cảnh sát nghe tiếng gốm vỡ rồi chạy tới; các câu suy luận trên bảng của cả hai kết; câu khép vụ.
 
+**Xem lại bằng video (22.12.2026).** Đối chiếu với bản chơi trọn vụ của kênh Ese_Uri ES: thêm lời khai của viên cảnh sát, cô con gái và người con trai, màn đối chất và lời thú tội sau kết thật, đoạn nghi ngờ của viên cảnh sát sau kết khác. Sửa chi tiết chậu hoa: Thám tử nói người con lấy chậu từ dưới nhà, không phải từ tầng một.
+
 **Chưa có nguồn xác nhận.**
 
-- Video tua nhanh đoạn hỏi chuyện người con trai và con gái; không có lời khai của họ.
+- Câu cuối của cô con gái bị anh trai cắt ngang; phụ đề đọc được chỉ tới “nhưng chưa bao giờ anh chịu”.
+- Trong màn đối chất, phụ đề Tây Ban Nha gọi cây là “rosas de China”; bản này giữ “hồng trà” theo thẻ tiếng Anh Tea Rose.
 - Truyện không nói ông Harold đã qua đời; theo thẻ manh mối, ông đang nguy kịch và hôn mê.
 
 **Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
