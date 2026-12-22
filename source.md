@@ -88,6 +88,7 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 
 - [Out of the Downpour Walkthrough (kênh Mobile Game)](https://www.youtube.com/watch?v=jBve4IQ1flw): playthrough vụ án
 - [Fuera del aguacero (kênh Ese_Uri ES)](https://www.youtube.com/watch?v=KBEcnQNnyto): trọn vụ, phụ đề tiếng Tây Ban Nha
+- [Bản phát trực tiếp tiếng Anh (kênh CGInferno)](https://www.youtube.com/watch?v=l-8Co_4a_No&t=5215s): vụ này từ 1:26:55, lời thoại tiếng Anh
 - [SilverPalace.life: Out of the Downpour](https://silverpalace.life/database/cases/out-of-the-downpour/): manh mối, bảng suy luận, cảnh kết
 - [Kaiden.gg: Out of the Downpour](https://www.kaiden.gg/silver-palace/cases/out-of-the-downpour-2005/): ảnh Bảng bằng chứng và manh mối
 

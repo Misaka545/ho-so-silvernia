@@ -153,6 +153,8 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 
 **Đã đối chiếu.** Đối chiếu với playthrough từ 0:00 đến 6:15: người dẫn trò rao “một căn phòng, một thi thể, hai nghi phạm”; Thám tử hỏi về án mạng ở khách sạn Viola Tricolor; Sổ tay vụ án (biên bản khám nghiệm, nhiệm vụ của Thám tử, ghi chú về lần đầu hội tổ chức sự kiện); ma-nơ-canh gỗ thay thi thể; nhân viên khách sạn lúng túng; đèn soi thấy dấu giày ở mặt trong khung giường; mở khóa cánh cửa trong phòng; “Nhật ký của người chết” cùng dòng góp ý về tựa đề và lời Thám tử chê đạo cụ làm ẩu; các câu suy luận trên bảng; câu hỏi của người dẫn trò ở cuối. Chuỗi hai vụ theo SilverPalace.life: Death of a Writer mở Death of an Artist, cả hai đều là thử thách hằng tháng của hội Red Herring.
 
+**Xem lại bằng video (22.12.2026).** Phát lại trọn đoạn trong video Untold Cases Part 2: truyện khớp với phụ đề, không phải sửa. Đã tìm thêm bản chơi trọn vụ trên YouTube (kênh Ese_Uri ES, CGInferno, GrayFiend, Shirrako và tìm theo tên vụ bằng nhiều thứ tiếng) nhưng không thấy bản nào có đủ lời thoại của vụ này.
+
 **Chưa có nguồn xác nhận.**
 
 - Video bỏ qua phần hỏi chuyện nhân chứng, người phục vụ và hai nghi phạm. Lời khai trong truyện lấy từ nội dung thẻ manh mối trên SilverPalace.life, không viết thêm lời thoại.
@@ -166,6 +168,8 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 ## Kỳ án bên lề 03: Cùng bình, khác phận (One Pot, Parted Fates)
 
 **Đã đối chiếu.** Đối chiếu với playthrough: Thám tử nhận ra ngay từ đầu “nạn nhân” còn thở và vẫn tỉnh; người bạn đi cùng là người kể chuyện nạn nhân nôn; sau lời giải, Eleanor ngồi dậy chỉnh lại váy áo; sau đó Thám tử nói chuyện với hai quý bà trước cửa quán. Người chơi cũng đã xác nhận phần kết là màn kịch dàn dựng.
+
+**Xem lại bằng video (22.12.2026).** Phát lại trọn đoạn trong video Untold Cases Part 2: truyện khớp với phụ đề, không phải sửa. Đã tìm thêm bản chơi trọn vụ trên YouTube (kênh Ese_Uri ES, CGInferno, GrayFiend, Shirrako và tìm theo tên vụ bằng nhiều thứ tiếng) nhưng không thấy bản nào có đủ lời thoại của vụ này.
 
 **Phần viết thêm.** Chỉ thêm vài câu tả cảnh và nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn. Video bỏ qua đoạn hội thoại trước cửa quán nên truyện không viết nội dung cuộc trò chuyện ấy.
 
@@ -190,11 +194,9 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 
 **Đã đối chiếu.** Đối chiếu với playthrough riêng của vụ: Lorin than chuyện giấy tờ; lá thư của phu nhân Maria về hồn ma ở dinh thự nhà Williams; Sidney nói phu nhân ở lì trong phòng làm việc; lời phu nhân và Thám tử khi gặp nhau; tờ báo dính nước, cửa sổ đóng, bàn sạch; áo choàng thêu diên vĩ bọc dao găm khắc E. W.; dấu đất không phải của Thám tử; Sidney thấy bóng đen, phu nhân nghe giọng đàn ông; các câu suy luận trên bảng; gia huấn nhà Williams có tên Edgar và Madeline; câu hỏi về Nam tước và Nữ hoàng Mary; lời chào cuối.
 
-**Xem lại bằng video (22.12.2026).** Đối chiếu với bản chơi trọn vụ của kênh Ese_Uri ES (phụ đề tiếng Tây Ban Nha): thêm lời kể của phu nhân Maria về đêm hôm trước; lời khai đầy đủ của Sidney (Grant đã nghỉ, Boris ở viện điều dưỡng, thảm mới, ngủ quên); lời thú nhận của Sidney giữa hai lần suy luận (người khách trùm áo choàng, con dao găm là quà cưới, cuốn gia huấn); Thám tử giấu phu nhân Maria sự thật về kẻ giết chồng bà; cuộc nói chuyện cuối với Sidney về Boris. Cuốn gia huấn chuyển sang bước suy luận cuối vì trong game chỉ xem được sau lời thú nhận.
+**Xem lại bằng video (22.12.2026).** Đối chiếu với bản chơi trọn vụ của kênh Ese_Uri ES (phụ đề tiếng Tây Ban Nha): thêm lời kể của phu nhân Maria về đêm hôm trước; lời khai đầy đủ của Sidney (Grant đã nghỉ, Boris ở viện điều dưỡng, thảm mới, ngủ quên); lời thú nhận của Sidney giữa hai lần suy luận (người khách trùm áo choàng, con dao găm là quà cưới, cuốn gia huấn); Thám tử giấu phu nhân Maria sự thật về kẻ giết chồng bà; cuộc nói chuyện cuối với Sidney về Boris. Cuốn gia huấn chuyển sang bước suy luận cuối vì trong game chỉ xem được sau lời thú nhận. Bản tiếng Anh của kênh CGInferno (1:26:55–1:40) xác nhận hoa văn trên áo choàng là hoa diên vĩ; bản Tây Ban Nha gọi là hoa hồng.
 
 **Chưa có nguồn xác nhận.**
-
-- Bản phụ đề Tây Ban Nha gọi hoa văn trên áo choàng là hoa hồng, còn thẻ tiếng Anh ghi hoa diên vĩ (huy hiệu nhà Flora); truyện theo thẻ tiếng Anh.
 
 - Vụ này nối tiếp The Resurrection Mystery (Suy luận kỳ thú 01, mục Curious Deduction). Truyện chỉ nhắc “thảm kịch của Howard” và “đám cháy” như thẻ manh mối, không kể lại vụ trước.
 - Vụ chỉ có một cái kết, không có tên kết; tiêu đề “Trở về trong đêm mưa” là do dự án đặt.
@@ -223,6 +225,8 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 
 **Đã đối chiếu.** Đối chiếu với playthrough: viên cảnh sát định tới văn phòng tìm Thám tử thì gặp ngoài phố; nạn nhân đi từ chỗ khác trong phòng tới bàn trang điểm rồi mới gục; trong kết khác, cô hầu gái bị tạm giữ và kết quả xét nghiệm cho thấy cây cọ không có độc; sau kết thật, hôm sau có một vị khách không báo trước và báo đăng tin Học viện Hoàng gia giúp Sở Cảnh sát phá án. Người chơi xác nhận vị khách ấy là Eleanor.
 
+**Xem lại bằng video (22.12.2026).** Phát lại trọn đoạn trong video Untold Cases Part 2: truyện khớp với phụ đề, không phải sửa. Đã tìm thêm bản chơi trọn vụ trên YouTube (kênh Ese_Uri ES, CGInferno, GrayFiend, Shirrako và tìm theo tên vụ bằng nhiều thứ tiếng) nhưng không thấy bản nào có đủ lời thoại của vụ này.
+
 **Chưa có nguồn xác nhận.**
 
 - Video bỏ qua đoạn hội thoại với Eleanor hôm sau, nên truyện không viết hai người nói gì với nhau, cũng không nói rõ ai trong nhà tham gia vở kịch.
@@ -234,6 +238,8 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 ## Kỳ án bên lề 08: Dạ tiệc rùng rợn (The Macabre Soirée)
 
 **Đã đối chiếu.** Đối chiếu với playthrough từ 15:25 đến 24:55: cô hầu gái ở lối vào lo bà chủ bị chính bạn mình giết; phòng làm việc ấm, lò không còn cháy nhưng vẫn tỏa hơi ấm, nhiều tro; lọ thuốc hen rỗng, nhãn dặn uống đúng giờ và pha loãng; cốc còn chút đồ uống, hơi nước đọng ngoài thành; khăn choàng vứt hờ; lò sưởi phòng ăn sạch tro; đồ ăn, đồ uống như nhau, thiếu một cốc; lịch để bàn ghi lời mời Catherine. Sau lời giải thứ nhất, Catherine vùng khỏi viên cảnh sát, uống cạn một cốc và nhai hết đá. Thám tử xem lại lọ thuốc (bột tinh thể dưới đáy), bàn có bút mực nhưng không có giấy, vết bụi của giấy tờ và cuốn sổ; viên cảnh sát gỡ dây chắn phòng ngủ; trong phòng ngủ có đơn thuốc mười ngày, hướng dẫn cấm uống khi có kết tủa, cuốn sổ hằn chữ “chia tài sản”, “chuyển giao”, “Catherine”, “Oliver”. Cơ chế axit trung hòa thuốc kiềm tạo kết tủa, quá liều ở lần uống cuối. Kết thật: Catherine và cô hầu gái chạy lên cứu nữ bá tước, cảnh sát bắt Oliver, sau đó Thám tử hỏi Eleanor đã tỉnh rằng thuốc giải có tác dụng không. Kết khác (theo bảng trong video): vị đắng làm bà phấn khích, lên cơn hen và ngạt thở.
+
+**Xem lại bằng video (22.12.2026).** Phát lại trọn đoạn trong video Untold Cases Part 2: truyện khớp với phụ đề; chỉ gắn thêm manh mối “Bệnh của người chết” vào đoạn xem thi thể vì trước đó truyện bỏ sót. Đã tìm thêm bản chơi trọn vụ trên YouTube (kênh Ese_Uri ES, CGInferno, GrayFiend, Shirrako và tìm theo tên vụ bằng nhiều thứ tiếng) nhưng không thấy bản nào có đủ lời thoại của vụ này.
 
 **Chưa có nguồn xác nhận.**
 
@@ -250,6 +256,8 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 ## Kỳ án bên lề 09: Giữa hai hơi thở (Between Breaths)
 
 **Đã đối chiếu.** Đối chiếu với video Untold Cases Part 2 (24:54–28:59): cô hầu gái nghiêm nghị nhờ Thám tử; Celine dẫn đường, bác sĩ của phu nhân Eleanor đang chăm Dersey; tít báo cổ phiếu ngành hóa chất lao dốc ngày thứ ba; Celine nói phần lớn tiền tiết kiệm nằm trong cổ phiếu ấy; đào rửa sạch mà vỏ có vết cạo; bình xịt rửa sạch xếp hàng, chiếc ngoài cùng bị cạy; thư thu hồi lô FB-0632; các câu suy luận trên bảng của cả hai kết.
+
+**Xem lại bằng video (22.12.2026).** Phát lại trọn đoạn trong video Untold Cases Part 2: thêm câu của cô hầu gái nghiêm nghị khi Thám tử tới trình bày kết luận (28:30). Bản của kênh CGInferno (1:20:41) cũng bỏ qua lời thoại của các nhân vật. Đã tìm thêm bản chơi trọn vụ trên YouTube (kênh Ese_Uri ES, CGInferno, GrayFiend, Shirrako và tìm theo tên vụ bằng nhiều thứ tiếng) nhưng không thấy bản nào có đủ lời thoại của vụ này.
 
 **Chưa có nguồn xác nhận.**
 
@@ -280,6 +288,8 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 ## Kỳ án bên lề 11: Cái chết của họa sĩ (Death of an Artist)
 
 **Đã đối chiếu.** Đối chiếu với playthrough từ 32:58 đến 36:58: “vẫn là những diễn viên quen mặt”; diễn viên vào vai ba nhân viên tiệm; Sổ tay vụ án (chi tiết vụ án và nhiệm vụ của Thám tử); sợi chỉ vàng; lời Thám tử về đạo cụ sơ sài và họa sĩ không bị gì lâu dài; tên sự kiện “Death of a Painter” chỉ để kịch tính; hồ sơ bệnh án (dị ứng xoài, lần đầu tới Silvernia, nằm viện ba ngày) cùng dòng góp ý của ban tổ chức; tấm thẻ thay đạo cụ; vệt sơn khô; hộp đồ nghề trống; bức tranh dang dở; các câu suy luận trên bảng (kể cả nhánh kết khác); câu hỏi của người dẫn trò.
+
+**Xem lại bằng video (22.12.2026).** Phát lại trọn đoạn trong video Untold Cases Part 2: thêm lời rao của người dẫn trò về người họa sĩ (14:42, nghe được lúc người chơi còn đang làm vụ khác). Đã tìm thêm bản chơi trọn vụ trên YouTube (kênh Ese_Uri ES, CGInferno, GrayFiend, Shirrako và tìm theo tên vụ bằng nhiều thứ tiếng) nhưng không thấy bản nào có đủ lời thoại của vụ này.
 
 **Chưa có nguồn xác nhận.**
 
@@ -385,6 +395,8 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 
 **Đã đối chiếu.** Đối chiếu với video Untold Cases Part 2 (40:50–hết): bà cụ thề tận mắt thấy người đàn bà treo cổ; Thám tử nghe viên cảnh sát bối rối kể trước rồi hỏi ba người trong cuộc; xem cửa sổ từ con hẻm theo lời khuyên của viên cảnh sát; sổ sách tiệm may vương trên đá lát, mang trả người anh; phòng ngoài cùng bên phải tầng một, khung cửa hẹp; các câu suy luận trên bảng của cả hai kết; tên vụ và tên kết thật trên bảng.
 
+**Xem lại bằng video (22.12.2026).** Phát lại trọn đoạn trong video Untold Cases Part 2: thêm câu của viên cảnh sát báo bà cụ choáng váng đã về nghỉ (44:32); “first floor” đổi thành “lầu một” cho khỏi nhầm với tầng trệt, vì tiệm may nằm bên dưới nhà kho. Đã tìm thêm bản chơi trọn vụ trên YouTube (kênh Ese_Uri ES, CGInferno, GrayFiend, Shirrako và tìm theo tên vụ bằng nhiều thứ tiếng) nhưng không thấy bản nào có đủ lời thoại của vụ này.
+
 **Chưa có nguồn xác nhận.**
 
 - Video tua nhanh đoạn hỏi chuyện bà cụ, hai anh em và viên cảnh sát; lời khai lấy từ thẻ manh mối.
@@ -441,6 +453,8 @@ Vụ thứ hai của mục Old Tales (Chuyện xưa) trên SilverPalace.life, m�
 
 **Đã đối chiếu.** Đối chiếu với video của kênh Dandruff (cách kích hoạt vụ) và playthrough của kênh Khye (từ lúc bảng có 4/8 manh mối tới hết): cảnh mở đầu ở Quảng trường Đài phun nước, người đàn ông can cô bé lẻn tới Central Toroid giữa đêm, cô bé chơi đàn ở quảng trường Toroid và bạn cô ra hát, câu “thực thể biết đáp lại tiếng đàn” của Thám tử; tên trong game của bốn manh mối đầu (Wonder Squad's Magnum Opus, Husband Files Claim, The Creeping Stain, Young Lady's Testimony); quý bà bán ảnh (thuê thợ chụp để bắt quả tang chồng ngoại tình, điện cũng bị cắt hồi đó, chồng bỏ bà một mình để “xem sửa chữa”, bà giữ phim gốc, đuổi Thám tử đi); nội dung Thông báo cắt điện (bảo trì và thử áp suất bảy ngày từ mùng ba, cắt điện 23:00–03:00 ở Toroid Spine); người đàn ông xin chữ ký đòi bồi thường, hàng hóa mất, chủ tiệm cạnh tòa nhà UMI định bỏ đi; người phụ nữ nhặt hàng trong đêm (vụng về, bánh mì, xà lách, sữa sắp hết hạn, nhẫn cưới quen quen), cô đập vỡ thứ gì đó rồi bỏ chạy và “thực thể” hiện ra; vợ chồng Bell, đề nghị chia sáu bốn, ông Bell sợ mất việc; UMI dỡ thiết bị cũ khỏi Toroid Spine đem cất kho; Thám tử bắt hai người ra sở cảnh sát và trả tiền cho các cửa tiệm; khối Silverium hình vũng nước trong kho; nội dung văn bản của UMI; câu “tác động tích cực”. Các câu suy luận trên bảng, thẻ manh mối và cảnh kết lấy từ SilverPalace.life và Kaiden.gg.
 
+**Xem lại bằng video (22.12.2026).** Phát lại trọn video của kênh Khye: thêm mẹo của Thám tử gọi người phụ nữ là nhân tình để vợ chồng Bell tự lộ, lời cô than đã làm việc này nửa tháng, và nhận xét Central Toroid cấp phần lớn điện cho High Peers. Tiêu đề video ghi CBT2, tức là bản thử nghiệm, nên lời thoại ở bản chính thức có thể khác.
+
 **Chưa có nguồn xác nhận.**
 
 - Playthrough bắt đầu khi bảng đã có 4/8 manh mối, còn video kích hoạt vụ dừng ở lúc mở bảng. Vì vậy đoạn tìm bốn manh mối đầu (ki-ốt, ngã tư, bãi thí nghiệm Fulmen) và Bài báo cạnh bức tường tương tác chỉ viết theo thẻ manh mối và câu suy luận trên bảng, không có lời thoại.
@@ -460,6 +474,8 @@ Vụ thứ hai của mục Old Tales (Chuyện xưa) trên SilverPalace.life, m�
 Vụ thứ ba và cuối cùng của mục Old Tales (Chuyện xưa) trên SilverPalace.life, mã 4003 trên Kaiden.gg, diễn ra ở South Church Quarter, Dayfair Way. Vụ chỉ có một kết luận, không có kết khác; SilverPalace.life không ghi tên kết, nên tên “Móng ngựa úp ngược” là do dự án đặt, và ảnh phần kết dùng ảnh manh mối Lời nguyền móng ngựa.
 
 **Đã đối chiếu.** Chưa tìm được playthrough trọn vụ. Chỉ đối chiếu được cảnh mở đầu với video hướng dẫn kích hoạt vụ của kênh Takamine Sho (giao diện tiếng Nhật, đoạn 4:21): tên côn đồ giật tờ báo của một đứa trẻ, Thám tử hỏi vì sao và hắn gắt bảo kệ hắn; Thám tử đem trả tờ báo; câu nhận xét quà của Người hùng Móng ngựa không đắt nhưng đúng thứ người ta cần; manh mối đầu tiên (1/8) là Người hùng chu đáo. Phần còn lại lấy từ thẻ manh mối, các câu suy luận trên bảng và cảnh kết trên SilverPalace.life và Kaiden.gg.
+
+**Xem lại bằng video (22.12.2026).** Vẫn chưa tìm được bản chơi trọn vụ, kể cả khi tìm theo tên vụ bằng nhiều thứ tiếng. Truyện giữ nguyên.
 
 **Chưa có nguồn xác nhận.**
 
@@ -619,3 +635,4 @@ Vụ thứ ba và cuối cùng của mục Old Tales (Chuyện xưa) trên Silve
 - 22.12.2026: tối ưu cho điện thoại: dãy vạch chỉ vị trí carousel co giãn theo bề ngang (27 vạch cố định trước đây tràn khỏi màn hình); nhảy tới một phần từ dải Mục lục ngang chừa đủ chỗ cho dải ấy, và mục đang đọc tự cuộn vào tầm nhìn; thẻ manh mối xếp ảnh nhỏ bên trái, chữ bên phải; dấu Case Closed nhỏ lại; hàng trong danh mục gọn hơn; hiệu ứng hover chỉ bật trên thiết bị có chuột để không bị dính sau khi chạm.
 - 22.12.2026: đổi danh xưng của Grimm từ “gã” sang “cậu” trong Vụ án chính 01, 02, 03 và 05 theo yêu cầu.
 - 22.12.2026: viết Vụ án chính 06 (The Stolen Silver Mystery, Hồi VI, Cảnh Farewell), khép lại chương I.
+- 22.12.2026: rà xong các vụ bằng cách phát lại video (trừ Chuyện xưa 03 chưa có bản chơi trọn vụ). Viết lại hoặc bổ sung Kỳ án bên lề 04, 05, 10, 12–17 theo bản chơi trọn vụ của kênh Ese_Uri ES; thêm vài câu cho 08, 09, 11, 18 và Chuyện xưa 02; 02, 03, 07 giữ nguyên.

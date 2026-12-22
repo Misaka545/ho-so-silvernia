@@ -1397,7 +1397,7 @@ export const cases = [
       { h: 'Căn phòng ấm', p: [
         'Nữ bá tước nằm trong phòng làm việc. Chẩn đoán ban đầu: chết vì trúng độc.',
         'Căn phòng ấm hơn hẳn những phòng khác. Lò sưởi lúc này không cháy nữa nhưng vẫn còn tỏa hơi ấm, và tro dưới lò khá nhiều. Có vẻ phòng này vẫn thường được đốt lò cho ấm.',
-        'Trong người nữ bá tước có một lọ thuốc trị hen suyễn. Nhãn lọ ghi rõ: uống đúng giờ và luôn pha loãng với nước. Thuốc đã uống hết, chỉ còn cái lọ rỗng. <span class="clue" data-clue="phial">Lọ thuốc rỗng.</span>',
+        'Nữ bá tước bị hen suyễn đã lâu, người thân cận đều biết. <span class="clue" data-clue="affliction">Bệnh của người chết.</span> Trong người bà có một lọ thuốc trị hen. Nhãn lọ ghi rõ: uống đúng giờ và luôn pha loãng với nước. Thuốc đã uống hết, chỉ còn cái lọ rỗng. <span class="clue" data-clue="phial">Lọ thuốc rỗng.</span>',
         'Trên bàn có một chiếc cốc, đáy còn chút chất lỏng, trông như đồ uống chứ không phải nước lọc. <span class="clue" data-clue="cup">Chiếc cốc lẻ loi.</span> Bên ngoài thành cốc đọng một lớp hạt nước li ti. <span class="clue" data-clue="watermarks">Hơi nước đọng trên cốc.</span>',
         'Chiếc khăn choàng của nữ bá tước bị vứt hờ gần đó. Hẳn bà mới bỏ nó ra chưa lâu, nếu không người hầu đã nhặt đi rồi.'
       ]},
@@ -1510,7 +1510,8 @@ export const cases = [
       p: [
         'Celine, vợ Dersey, gom lông đào nhồi vào bình xịt của chồng để gây ra cơn hen. Trong nhà không còn bình xịt dự phòng nào dùng được, bệnh tình anh trở nên nguy kịch. Sau đó Celine lấy chiếc bình đã bị động tay ra khỏi người chồng và rửa sạch mọi vết lông đào.',
         'Cái nghèo đè nặng, đôi vợ chồng trẻ dần xa nhau. Để đổ tội cho lô bình xịt lỗi, Celine chọn đúng ngày thị trường chứng khoán sụp đổ, mong che giấu nguyên nhân thật khiến chồng gục ngã.',
-        'Một cuộc hôn nhân bên bờ vực, dưới sức nặng của cảnh nghèo sắp ập tới. Đến lúc trình bày kết luận với người nhờ điều tra, xem cô ấy đón nhận tin này ra sao.'
+        'Một cuộc hôn nhân bên bờ vực, dưới sức nặng của cảnh nghèo sắp ập tới. Đến lúc trình bày kết luận với người nhờ điều tra, xem cô ấy đón nhận tin này ra sao.',
+        'Cô hầu gái nghiêm nghị đã chờ sẵn. Nhìn vẻ mặt Thám tử, cô đoán: hỏi han xong cả rồi, mà chắc ngài về tay không?'
       ]},
     alt: { h: 'Sức mạnh của tin dữ', orig: 'The Power of Bad News', img: 'alt', p: [
       'Nếu chọn <span class="clue">Tin thị trường sụp đổ</span> và <span class="clue">Thư xin lỗi của công ty dược</span>, lời giải sẽ là: danh mục cổ phiếu rớt giá thảm hại, cú sốc tinh thần quá lớn dễ dàng gây ra cơn hen.',
@@ -1617,7 +1618,7 @@ export const cases = [
     brief: 'Thử thách tháng này của hội Red Herring: trong hai mươi phút cả tiệm Solferino chạy ra cứu người họa sĩ bị dị ứng, những viên đá quý trên bộ trang sức trong phòng vẽ biến mất.',
     story: [
       { h: 'Thử thách tháng này', p: [
-        'Hội Red Herring lại mở thử thách hằng tháng, và Thám tử quay lại khu Boutique trên phố Four Crowns. Vẫn là những diễn viên quen mặt. Không biết lần này họ diễn có khá hơn không.',
+        'Hội Red Herring lại mở thử thách hằng tháng, và Thám tử quay lại khu Boutique trên phố Four Crowns. Người dẫn trò đang rao: một họa sĩ rơi vào cảnh thập tử nhất sinh, là tai nạn tình cờ hay một mưu kế tinh quái? Vẫn là những diễn viên quen mặt. Không biết lần này họ diễn có khá hơn không.',
         'Lần này, các diễn viên vào vai ba nhân viên của tiệm Solferino. Sổ tay vụ án ghi: để quảng cáo dòng quần áo mới, Solferino thuê một họa sĩ và người mẫu vẽ tranh bộ sưu tập, đồng thời mượn trang sức quý để phối cùng váy áo.',
         'Người mẫu, người lo quảng bá và bảo vệ của tiệm đều đã gắn bó với Solferino từ lâu. Riêng họa sĩ là người được mời riêng từ nước ngoài sang. <span class="clue" data-clue="employees">Danh tính những người liên quan.</span>',
         'Hôm vẽ tranh, họa sĩ gặp nạn, công việc phải dừng chừng hai mươi phút. Chính trong lúc ấy, những viên đá quý gắn trên bộ trang sức biến mất. Nhiều năm sau, số đá quý ấy xuất hiện lại khi một người bán giấu tên đem ra đấu giá. Chắc chắn đây là một vụ trộm, do một người có mặt ở sự kiện của Solferino hôm ấy gây ra.',
@@ -2245,7 +2246,7 @@ export const cases = [
       { h: 'Hai ô cửa sổ', p: [
         'Đến lúc xem hiện trường. Làm theo lời khuyên của viên cảnh sát, Thám tử ra con hẻm bên ngoài xem mấy ô cửa sổ trước.',
         'Hửm? Giấy tờ vương vãi trên đá lát đường? Trông như sổ sách và giấy tờ của tiệm may. Sao chúng lại ra tận ngoài này? Thám tử mang trả cho người anh, và anh xác nhận chúng vốn được cất trong nhà kho. <span class="clue" data-clue="papers">Giấy tờ ngoài cửa sổ.</span>',
-        'Căn phòng ngoài cùng bên phải ở tầng một. Phải xem kỹ hơn. Khung cửa sổ khá hẹp, người lớn không lách qua được. Nhà kho có hai cửa sổ đối diện nhau, mở cả hai thì gió lùa qua rất mạnh. <span class="clue" data-clue="windows">Cửa sổ nhà kho.</span>',
+        'Căn phòng ngoài cùng bên phải trên lầu một. Phải xem kỹ hơn. Khung cửa sổ khá hẹp, người lớn không lách qua được. Nhà kho có hai cửa sổ đối diện nhau, mở cả hai thì gió lùa qua rất mạnh. <span class="clue" data-clue="windows">Cửa sổ nhà kho.</span>',
         'Manh mối đã đủ. Đến lúc ghép chúng lại.'
       ]}
     ],
@@ -2273,6 +2274,7 @@ export const cases = [
     ending: { h: 'Kẻ trộm trong nhà', orig: 'A Thief in the Family', img: 'true',
       line: 'Một người phụ nữ biến mất không dấu vết. Một tội ác chưa từng xảy ra. Sự thật ta đi tìm không ở tận chân trời, mà ở ngay trước mắt.',
       p: [
+        'Viên cảnh sát bối rối báo với Thám tử rằng bà cụ thấy choáng váng nên đã về nhà nghỉ, rồi hỏi vụ án tới đâu rồi.',
         'Người cần phơi chiếc váy chính là người em. Nhân lúc anh trai đi công việc, cậu lén “mượn” chiếc váy của một vị khách trong tiệm để mặc đi dự tiệc, rồi để nó ám đầy mùi rượu.',
         'Vị khách hẹn tới lấy váy ngay hôm nay. Cậu treo nó trong nhà kho, mở cả hai cửa sổ suốt đêm cho bay hết mùi, rồi lúc rạng sáng lén đưa về chỗ cũ trước khi anh trai mở tiệm.',
         'Còn vì sao cậu lại lấy một chiếc váy phụ nữ, người anh nên nghe chính miệng cậu kể. Lúc rạng sáng, chiếc váy đỏ đung đưa trong gió sớm đã bị bà cụ hàng xóm tưởng là một người treo cổ.'
@@ -2319,14 +2321,15 @@ export const cases = [
         'Bà kể chuyện, giọng chẳng mấy ngượng ngùng. Vài năm trước, để có bằng chứng chồng ngoại tình, bà thuê thợ chụp ảnh rình chụp. Một trong những tấm ảnh ấy tình cờ chụp được cái gọi là “thực thể”. Gần đây lục lại đồ của chồng, bà nhớ ra tấm ảnh. Chuyện xấu hổ thì đã qua lâu, nhưng nghĩ tới giá trị của nó, tim bà lại đập rộn.',
         'Vậy là “thực thể” đã xuất hiện ở Central Toroid từ hai năm trước. Bà còn nhớ hồi đó điện cũng bị cắt để sửa chữa. Gã chồng bội bạc biết rõ bà sợ bóng tối mà vẫn bỏ bà một mình giữa lúc mất điện, bảo là đi “xem người ta sửa”, rồi bị thợ chụp ảnh bắt quả tang.',
         'Thám tử chỉ ra rằng bà giữ phim gốc, muốn in bao nhiêu bản “bằng chứng” cũng được, kẻ cuồng tín thì dễ móc hầu bao. Bà chẳng chối: một tấm hay một trăm tấm thì đó vẫn là ảnh thật. Cuối cùng bà dúi tấm ảnh cho Thám tử rồi đuổi đi, dặn đừng bao giờ quay lại. <span class="clue" data-clue="photo">Một tấm ảnh cũ.</span>',
-        'Central Toroid, mất điện, người ngoài hành tinh… Không lâu sau, Thám tử tìm được một tờ thông báo. Vì van xả áp và đường ống đã cũ, Central Toroid sẽ được bảo trì và thử áp suất trong bảy ngày, bắt đầu từ ngày mùng ba. Trong thời gian đó, khu Toroid Spine bị cắt điện từ 23 giờ đến 3 giờ sáng. Tờ thông báo không quên khen UMI chăm chút cho công trình biểu tượng của Silvernia. <span class="clue" data-clue="outage">Thông báo cắt điện theo kế hoạch.</span>'
+        'Central Toroid, mất điện, người ngoài hành tinh… Không lâu sau, Thám tử tìm được một tờ thông báo. Vì van xả áp và đường ống đã cũ, Central Toroid sẽ được bảo trì và thử áp suất trong bảy ngày, bắt đầu từ ngày mùng ba. Trong thời gian đó, khu Toroid Spine bị cắt điện từ 23 giờ đến 3 giờ sáng. Central Toroid cấp phần lớn điện cho khu High Peers, nên chuyện nó phải ngừng để bảo trì là hiếm lắm. Tờ thông báo có từ đầu tháng, trước khi lời đồn về “thực thể” rộ lên, và không quên khen UMI chăm chút cho công trình biểu tượng của Silvernia. <span class="clue" data-clue="outage">Thông báo cắt điện theo kế hoạch.</span>'
       ]},
       { h: 'Đêm mất điện', p: [
         'Trên phố, một người đàn ông đang đi xin chữ ký. Ông bảo vụ mất điện ở Toroid Spine gây ra đủ thứ phiền toái, lẽ ra cư dân phải được bồi thường. Ông ghi tên Thám tử vào bản kiến nghị rồi kể tiếp: hàng hóa liên tục biến mất, khách khứa thì vãn hẳn. Đèn mà còn sáng thì ai dám lấy đồ? Có một chủ tiệm ngay cạnh tòa nhà UMI chán tới mức định bán tiệm bỏ đi.',
         'Ban ngày, cửa tiệm ấy trông chẳng có gì khác thường. Thám tử quyết định chờ tới đêm.',
         'Giữa đêm, trong bóng tối, một tiếng kêu thất thanh vang lên. Một người phụ nữ đang lóng ngóng bò dưới đất, vụng về, chẳng giống người quen làm việc chân tay. Quanh cô là bánh mì, rau xà lách, sữa sắp hết hạn, toàn là hàng của tiệm. Trên tay cô là một chiếc nhẫn cưới trông quen quen. Hoạt động lúc nửa đêm, ôm hàng của tiệm mà chẳng phải người làm: có lẽ cô chính là lý do hàng hóa biến mất.',
-        'Thám tử lại gần hỏi có cần giúp không. Người phụ nữ mừng rỡ cảm ơn trời, rồi nhờ nhặt hết chỗ đồ lên và xếp theo hạn dùng. Ngay sau đó cô hét lên, đập vỡ thứ gì đó xuống đất rồi quay đầu bỏ chạy. Khoảnh khắc sau, mấy “thực thể” hiện ra như từ hư không.',
-        'Đuổi theo người phụ nữ, Thám tử chạm mặt một người đàn ông lắp bắp bảo đừng lại gần. Đó là ông Bell, người đàn ông đi đòi bảo hiểm cho người vợ “bị bắt cóc”. Còn người phụ nữ, dĩ nhiên, là bà Bell. Hai vợ chồng dựng chuyện người ngoài hành tinh bắt cóc để lừa tiền công ty bảo hiểm. Bà Bell còn đề nghị chia tiền bảo hiểm sáu bốn, ông Bell thì van xin vì lộ chuyện là mất việc.',
+        'Thám tử lại gần hỏi có cần giúp không. Người phụ nữ mừng rỡ cảm ơn trời, rồi nhờ nhặt hết chỗ đồ lên và xếp theo hạn dùng. Cô than mình đã phải làm việc này suốt nửa tháng nay. Chưa nói hết câu, cô hét lên, đập vỡ thứ gì đó xuống đất rồi quay đầu bỏ chạy. Khoảnh khắc sau, mấy “thực thể” hiện ra như từ hư không.',
+        'Đuổi theo người phụ nữ, Thám tử chạm mặt một người đàn ông lắp bắp bảo đừng lại gần. Đó là ông Bell, người đàn ông đi đòi bảo hiểm cho người vợ “bị bắt cóc”.',
+        'Thám tử chưa vạch trần ngay mà làm như đã hiểu ra: người phụ nữ này hẳn là nhân tình ông Bell lén lút qua lại bấy lâu. Cô nổi đóa: hóa ra ông dám đi trăng hoa, còn cô thì ở đây nhịn đói! Ông Bell cuống lên thề thốt với vợ rằng không hề có chuyện đó. Vậy là khỏi phải hỏi thêm: người phụ nữ chính là bà Bell. Hai vợ chồng dựng chuyện người ngoài hành tinh bắt cóc để lừa tiền công ty bảo hiểm. Bà Bell còn đề nghị chia tiền bảo hiểm sáu bốn, ông Bell thì van xin vì lộ chuyện là mất việc.',
         'Thám tử chẳng màng tiền bất chính, chỉ muốn hỏi vài câu. Ông Bell không hiểu những “thực thể” dính dáng gì tới việc bảo trì Toroid Spine, chúng đến từ Argent Strand cơ mà. Nhưng ông có biết một chuyện: đúng khoảng thời gian chúng xuất hiện, UMI đã dỡ một số thiết bị cũ khỏi Toroid Spine và đem cất vào kho.',
         'Thám tử bắt hai vợ chồng sáng ra phải tới sở cảnh sát khai thật vụ bắt cóc, và trả lại từng đồng cho những cửa tiệm họ đã lấy đồ. Vợ chồng Bell tưởng mình đang giả làm “thực thể” bằng một mánh khóe với Reactor. Nhưng biết đâu những “thực thể” ấy từ đầu đã là Silverillia? Đã tới lúc ghé thăm nhà kho của UMI.'
       ]},
