@@ -265,11 +265,13 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 
 **Đã đối chiếu.** Đối chiếu với video Untold Cases Part 2 (28:59–32:58): quản gia bực bội thề gã kia bị nhốt từ hôm qua; nhà quý tộc lo âu đưa chìa khóa; kho trống mà bừa bộn; gã tay chân sợ đã chọc giận thần linh; thép gai trên cao; thanh sắt gỉ; vết rượu và mảnh thủy tinh; vết rạch trên chăn; cổ chai có gờ; dấu giày vải đế mỏng; mẩu giấy đòi để tiền ở ngã ba cống thứ hai; các câu suy luận trên bảng của cả hai kết.
 
+**Xem lại bằng video (22.12.2026).** Đối chiếu với bản chơi trọn vụ của kênh Ese_Uri ES: thêm lời kể của quản gia Dorian (gã bịp vào chi nhánh bên kênh cống, sờ các kệ, đòi tiền che chở), chuyện chìa khóa trong bữa tiệc, lời gã tay chân về ký hiệu bằng ruy băng, chi tiết thép gai không dính máu và cỡ giày của người ngoài; viết lại phần trình bày lời giải thành cuộc đối đáp ở cả hai kết.
+
 **Chưa có nguồn xác nhận.**
 
 - “Thần Đường Thủy” là tên dịch tạm của Waterway God; nguồn tiếng Anh không giải thích thêm về giáo phái này.
 - Thẻ “Vòng dây thừng” không có lời thoại trong video; mô tả lấy từ thẻ manh mối.
-- Video không có lời thoại sau khi trình bày kết luận.
+- Lúc Thám tử kể tới đoạn ném thanh sắt và kéo tấm chăn (10:11–10:39), phụ đề không đọc được; đoạn ấy theo phần tóm tắt trên SilverPalace.life. Câu Thám tử nói về vết máu trên thép gai ở kết khác cũng chỉ đọc được nửa đầu.
 
 **Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
 

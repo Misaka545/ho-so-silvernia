@@ -1538,18 +1538,19 @@ export const cases = [
     brief: 'Trong một nhà kho cũ bao quanh bởi tường cao, một “tín đồ của Thần Đường Thủy” lập dị bị nhốt lại rồi biến mất không dấu vết. Đây là phép màu của thần linh, hay một mánh khóe mờ ám?',
     story: [
       { h: 'Căn kho trống', p: [
-        'Ở Meadow trên phố Morgue, một quản gia đang bực bội thanh minh với chủ: thưa ngài, chúng tôi nào dám lừa ngài! Gã đó bị nhốt trong kho từ hôm qua, tôi xin thề!',
-        'Gã kia tự xưng là “tín đồ của Thần Đường Thủy”, xông vào cửa tiệm của nhà quý tộc đòi tiền. Bị từ chối, gã bị tống vào nhà kho cũ và bỏ mặc ở đó.',
-        'Nhà quý tộc lo âu đưa chìa khóa: đây, mời Thám tử tự mở cửa. Theo lời ông và quản gia, căn kho bỏ hoang này chỉ có đúng một cửa ra vào, chìa duy nhất luôn nằm trong tay chủ, ổ khóa không có dấu bị cạy. <span class="clue" data-clue="door">Cánh cửa chưa mở.</span>',
-        'Bên trong không một bóng người, chỉ có cảnh bừa bộn. Thám tử muốn nghe từng người liên quan kể lại trước rồi mới xem hiện trường. Quản gia sẵn lòng giúp. Còn một gã tay chân thì sợ chết khiếp: hết rồi, họ đã chọc giận một vị thần thật rồi...',
-        'Thám tử đã nắm khá rõ tình hình. Giờ đến lượt hiện trường.'
+        'Ở Meadow trên phố Morgue, một nhà quý tộc đang mắng người của mình: thật vô lý, cả bọn thông đồng với nhau để lừa ông chứ gì! Người quản gia bực bội thanh minh, họ nào dám lừa ông, gã đó đúng là đã bị nhốt trong kho từ hôm qua, anh ta xin thề. Vậy chẳng lẽ ông phải tin đây là việc của cái vị “Thần Đường Thủy” kia? Không, ý quản gia là gã lươn lẹo ấy hẳn đã giở trò gì.',
+        'Thám tử xin lỗi vì chen ngang, cô vừa nghe có người “biến mất”. Nhận ra vị thám tử lừng danh, nhà quý tộc mừng rỡ: đến đúng lúc lắm! Ông bảo Dorian, tên người quản gia, kể lại đầu đuôi.',
+        'Hôm qua, một gã bịp tự xưng là tín đồ của Thần Đường Thủy xông vào chi nhánh của họ bên kênh cống. Gã đi dọc các lối, sờ hết kệ này tới kệ khác, tay múa may như diễn kịch. Rồi gã trơ tráo phán rằng cửa tiệm này được thần ưu ái, và đòi một khoản lớn để được thần che chở. Dorian không tin lấy một chữ. Anh ta sai người bắt gã, nhốt vào căn kho bỏ hoang dưới cống chờ chủ tới xử. Vậy mà vừa rồi quay lại, gã đã biến mất không dấu vết.',
+        'Bên trong không một bóng người, chỉ có cảnh bừa bộn. Thám tử muốn nghe từng người liên quan kể lại trước rồi mới xem hiện trường.',
+        'Nhà quý tộc nói đêm qua ông dự tiệc, chìa khóa nằm trong chùm chìa của ông suốt đêm. Sáng nay người làm đi cùng ông xuống đây, và họ đã nhìn qua lỗ cửa. Căn kho chỉ có đúng một cửa ra vào, ổ khóa không có dấu bị cạy. <span class="clue" data-clue="door">Cánh cửa chưa mở.</span> Dorian cho biết kho bỏ hoang nên trước giờ chẳng ai khóa, mãi hôm qua tống gã kia vào mới cài chốt. Ngoài mấy dòng thách thức hỗn xược gã để lại trên bàn thì chẳng có gì mới. Còn cuốn sổ gã viết lên, mực và ngòi bút đều là đồ có sẵn trong kho.',
+        'Riêng một gã tay chân thì sợ chết khiếp: hết rồi, họ đã chọc giận một vị thần. Hôm qua chính mắt gã thấy, kẻ kia lấy mấy dải ruy băng trong tiệm, chớp mắt đã kết thành một ký hiệu huyền bí. Hỏi gì hắn cũng đáp không chút do dự, như biết trước họ định nói gì. Thám tử không ở đó thì làm sao hiểu được! Thám tử vẫn cảm ơn. Cô đã nắm khá rõ tình hình, giờ đến lượt hiện trường.'
       ]},
       { h: 'Dấu vết của một vị thần', p: [
-        'Hàng thép gai trên đỉnh tường cao gần như không với tới được, suýt nữa Thám tử bỏ qua. Nhìn gần, trên ngạnh thép vướng những sợi xơ màu nhạt. <span class="clue" data-clue="snagged">Sợi vướng trên thép gai.</span>',
+        'Hàng thép gai trên đỉnh tường cao gần như không với tới được, suýt nữa Thám tử bỏ qua. Nhìn gần, trên ngạnh thép vướng những sợi xơ màu nhạt. Thép rất sắc, chạm tay vào chắc chắn chảy máu, vậy mà trên đó không có lấy một giọt. <span class="clue" data-clue="snagged">Sợi vướng trên thép gai.</span>',
         'Một thanh sắt bỏ đi từ lâu, gỉ sét phủ dày vì ẩm. Nhưng một đầu đã bị mài mất lớp gỉ, như từng bị bàn tay nắm chặt. <span class="clue" data-clue="rust">Vệt gỉ bị mài.</span>',
         'Vết rượu cũ, mảnh thủy tinh vương vãi, đúng là một mớ hỗn độn. <span class="clue" data-clue="shattered">Chai rượu vỡ.</span> Cổ chai không thuôn trơn như chai rượu thường mà có một gờ nổi rõ. <span class="clue" data-clue="neck">Cổ chai có gờ.</span> Nhà ảo thuật đào tẩu của chúng ta đập vỡ nó sao? Để làm gì?',
         'Tấm chăn bông có những vết rạch và rách rõ ràng, không thủng hẳn, tập trung ở một bên, bông lòi ra từng nhúm. <span class="clue" data-clue="fabric">Vải chăn bị rạch.</span> Ở một góc chăn, một sợi dây gai được buộc qua lỗ khoen, đầu kia thắt thành vòng tròn, nhưng thứ từng buộc vào đó đã bị gỡ đi. <span class="clue" data-clue="rope">Vòng dây thừng.</span>',
-        'Mấy thùng hàng nằm ngổn ngang, thành thùng in rõ dấu giày. Nhìn đế thì là giày vải buộc dây đế mỏng, chẳng phải loại giày bán ở những cửa tiệm sang trọng. <span class="clue" data-clue="crates">Dấu giày trên thùng hàng.</span>',
+        'Mấy thùng hàng nằm ngổn ngang, thành thùng in rõ dấu giày. Nhìn đế thì là giày vải buộc dây đế mỏng, chẳng phải loại giày bán ở những cửa tiệm sang trọng. Cỡ giày cũng không khớp với ai ở đây, vậy là đã có người ngoài. <span class="clue" data-clue="crates">Dấu giày trên thùng hàng.</span>',
         'Còn một mẩu giấy chữ xiêu vẹo, giọng khoác lác: giờ đã nếm sức mạnh của ta, hãy để tiền ở ngã ba cống thứ hai trong vòng ba ngày. Kẻ nào trái ý sẽ chịu cơn thịnh nộ của Thần Đường Thủy! <span class="clue" data-clue="note">Cơn thịnh nộ của Thần Đường Thủy.</span>',
         'Đã có vài giả thuyết. Đến lúc ghép tất cả lại.'
       ]}
@@ -1578,13 +1579,17 @@ export const cases = [
     ending: { h: 'Mánh khóe của kẻ bịp', orig: 'A Charlatan\'s Trick', img: 'true',
       line: 'Cống ngầm tối om, một “tín đồ” biến mất, và một phép màu lớn lao mà đáng ngờ.',
       p: [
-        'Kẻ trốn buộc dây thừng vào một góc tấm chăn, đầu kia buộc chai rượu làm đối trọng. Hắn chồng thùng hàng thành bậc thang, để sẵn thanh sắt trong tầm tay, trèo lên rồi quăng tấm chăn qua tường cho phủ kín thép gai.',
-        'Nhờ tấm chăn và thanh sắt, hắn lên được đỉnh tường, dùng thanh sắt gạt đổ đống thùng, ném thanh sắt trở xuống rồi nhảy an toàn ra phố bên ngoài. Cuối cùng, hắn giật mạnh sợi dây có chai rượu đang lủng lẳng, kéo tấm chăn rơi ngược vào trong kho.',
+        'Gã tay chân vẫn chưa chịu tin: thế còn đống bừa bộn khắp sàn thì sao, không phải thần nổi giận thì là cái gì? Thám tử công nhận, tay không thì chẳng ai thoát nổi khỏi đây. Nhưng kẻ kia có đồ nghề.',
+        'Hắn buộc dây thừng vào một góc tấm chăn, đầu kia buộc chai rượu, chính cái chai giờ đã vỡ tan trên sàn. Dorian nhớ ra: rượu đó chua quá nên họ vứt ở đây. Nhưng buộc nó vào chăn thì được ích gì? Thám tử bảo cứ từ từ. Chuẩn bị xong, hắn chồng thùng hàng sát tường làm bậc thang, trèo lên rồi quăng tấm chăn cho phủ kín thép gai.',
+        'Nhà quý tộc thấy cũng có lý, chỉ là nếu vậy thì mấy cái thùng phải còn chồng ngay ngắn, sao lại đổ lăn lóc như ky bowling? Đúng thế, và đó là chỗ của thanh sắt. Hắn chống nó để trèo qua hàng thép gai đã lót chăn. Lúc ấy hắn đi luôn cũng được. Nhưng để dựng cho trọn “phép màu”, hắn đứng trên đỉnh tường dùng thanh sắt gạt đổ đống thùng bên dưới, ném nó trở lại rồi nhảy xuống phía ngoài. Cuối cùng, hắn giật mạnh sợi dây có chai rượu đang lủng lẳng, kéo tấm chăn rơi ngược vào trong kho.',
+        'Ra là thế! Nhà quý tộc tấm tắc, tài trí của Thám tử đúng như báo chí viết. Ông gọi Dorian. Quản gia cảm ơn Thám tử đã giải được bí ẩn, thù lao sẽ sớm được gửi tới.',
         'Bị đối xử nhục nhã, kẻ bịp quyết dựng một “phép màu” giả bằng chính đồ bỏ đi trong kho. Và thế là một phép màu lớn lao mà đáng ngờ giáng xuống Silvernia.'
       ]},
     alt: { h: 'Phép màu thần thánh', orig: 'A Divine Miracle', img: 'alt', p: [
       'Nếu chọn <span class="clue">Cơn thịnh nộ của Thần Đường Thủy</span> và <span class="clue">Vải chăn bị rạch</span>, lời giải sẽ là: có thể nào thật sự có Thần Đường Thủy nhúng tay? Hiện trường hỗn loạn thật, nhưng đó có phải là việc của thần linh?',
-      'Thần Đường Thủy là có thật. Sau khi tín đồ bị nhốt, vị thần toàn năng đã hiện thân, đập phá căn phòng, xé nát tấm chăn và cứu kẻ tín đồ trung thành của mình đi.'
+      'Thần Đường Thủy là có thật. Sau khi tín đồ bị nhốt, vị thần toàn năng đã hiện thân, đập phá căn phòng, xé nát tấm chăn và cứu kẻ tín đồ trung thành của mình đi.',
+      'Ý Thám tử là gã kia không phải kẻ bịp? Dorian sững người. Nói cách khác, Thám tử đáp, trước khi cô tra chìa vào ổ, căn phòng này kín như bưng. Bốn bức tường thẳng đứng thì trèo được, nhưng còn hàng thép gai phía trên: ai quệt phải nó cũng phải để lại vết máu.',
+      'Gã tay chân rên lên, gã biết ngay mà, gã còn tự tay đánh sứ giả của thần! Chỉ phẩy tay một cái mà đã tan hoang thế này, tới lúc thần trút giận thật thì họ chết chắc. Dorian nhận lỗi về mình và đòi đi bảo các cô hầu xếp hành lý cho một chuyến đi xa. Nhà quý tộc trấn an mọi người: mẩu giấy đã ghi rõ điều kiện, cứ làm theo là tránh được tai họa. Ông quay sang Dorian, chuẩn bị trả tiền.'
     ]},
     clues: [
       { k: 'door', vn: 'Cánh cửa chưa mở', en: 'Unopened Door', d: 'Theo lời nhà quý tộc và quản gia, căn kho bỏ hoang chỉ có một cửa. Chìa duy nhất luôn trong tay chủ, ổ khóa không có dấu bị cạy.' },
