@@ -354,10 +354,11 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 
 **Đã đối chiếu.** Đối chiếu với video Untold Cases Part 2 (36:58–40:50): viên cảnh sát thận trọng chỉ phòng ông chủ ở phía sau; căn phòng trống như tu viện; vệt máu ngang trên bệ lò sưởi, lò chưa đốt; người chết nằm ngửa, đầu nhiều vết rách, quần áo không dấu giằng co; cửa sổ cài trong; bàn ọp ẹp với chai rượu rỗng còn nguyên; phòng cô hầu gái có chậu gỗ, khăn ẩm và máy Glacies Reactor đã dùng; cô hầu gái mắt đỏ, bình tĩnh, lòng bàn tay phải sưng; viên cảnh sát tự tin báo bắt gặp một quý ông vừa ghé thăm nạn nhân; tên trên bảng là Where There's a Will; các câu suy luận trên bảng của cả hai kết.
 
+**Xem lại bằng video (22.12.2026).** Đối chiếu với bản chơi trọn vụ của kênh Ese_Uri ES: thêm cảnh hai viên cảnh sát cãi nhau, lời khai của cô hầu gái và vị khách, màn vạch trần và lời thú tội sau kết thật, đoạn nói chuyện sau kết khác. Vị khách là người muốn mua lại cô hầu gái; game chỉ gọi ông ta là “người đàn ông bối rối”.
+
 **Chưa có nguồn xác nhận.**
 
-- Video tua nhanh lời thoại với cô hầu gái và vị quý ông; không rõ ông ta là ai. Phần tóm tắt chỉ nói cô hầu gái sắp bị bán đi, không nói bán cho ai.
-- Câu “không phải vì chưa quen dùng máy” trên bảng cho thấy cô hầu gái từng giải thích vết sưng như vậy; lời giải thích ấy không có trong video.
+- Câu “tự do ông chủ để lại” ở kết khác: phụ đề Tây Ban Nha viết “la libertad que me dio”, không rõ chủ ngữ là ông chủ hay Thám tử.
 - Tên “Có chí thì nên” dịch theo thành ngữ của tên gốc, mang ý mỉa mai.
 
 **Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.

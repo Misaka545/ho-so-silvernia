@@ -166,6 +166,7 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 ## Kỳ án bên lề 16: Có chí thì nên (Where There's a Will)
 
 - [Untold Cases Part 2 (kênh Mobile Game)](https://www.youtube.com/watch?v=Zej19AcGJZo&t=2218s): playthrough từ 36:58
+- [Donde hay voluntad (kênh Ese_Uri ES)](https://www.youtube.com/watch?v=UejFW6zNM38): trọn vụ, cả hai kết, phụ đề tiếng Tây Ban Nha
 - [SilverPalace.life: Where There's a Will](https://silverpalace.life/database/cases/where-theres-a-will/): manh mối, bảng suy luận, tóm tắt sự thật
 - [Kaiden.gg: The Immaterial Bludgeon](https://www.kaiden.gg/silver-palace/cases/the-immaterial-bludgeon-2016/): ảnh Bảng bằng chứng và manh mối (Kaiden.gg dùng tên này cho vụ)
 

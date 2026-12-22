@@ -2067,8 +2067,13 @@ export const cases = [
     deck: 'Một căn phòng không có hung khí, một cái xác, và một máy làm lạnh đã qua sử dụng.',
     brief: 'Một thi thể nằm trong căn phòng chẳng có lấy một món hung khí. Những lối thoát của ông cứ thế mất dần từng cái một... Nhưng rốt cuộc, thứ gì đã giết ông?',
     story: [
+      { h: 'Hai viên cảnh sát', p: [
+        'Ở Dayfair Way, khu North Church Quarter, hai viên cảnh sát đang cãi nhau trước một ngôi nhà. Một người chắc như đinh đóng cột, không còn gì phải nghi ngờ. Người kia thận trọng hơn, lỡ chuyện không đơn giản thế thì sao? Vẫn còn những khả năng khác chưa loại trừ được. Thấy Thám tử, viên cảnh sát tự tin reo lên: Đại thám tử, chúng tôi có vụ án đây!',
+        'Để tôi giải thích thì hơn, người thận trọng nói. Họ đi tuần quanh khu này, gõ cửa nhà này thì cô hầu gái ra mở, trông như vừa ngủ dậy. Cô dẫn họ vào phòng ông chủ, và họ thấy ông đã chết trong một vũng máu. Trong nhà không còn ai khác ở, cũng không có dấu hiệu người ngoài đột nhập.',
+        'Nghe đơn giản mà, sao lại cần tới cô? Viên cảnh sát tự tin thở ra: họ cũng tưởng thế, cho tới lúc cãi nhau xem ai là hung thủ. Trong nhà chỉ cô hầu gái có điều kiện và cơ hội ra tay, người thận trọng nói, dĩ nhiên là cô ta. Thế hung khí đâu, người kia vặn lại, không có nó thì sao dám chắc? Đã còn nghi vấn, Thám tử quyết định vào xem hiện trường.'
+      ]},
       { h: 'Căn phòng gần như trống trơn', p: [
-        'Ở Dayfair Way, khu North Church Quarter, viên cảnh sát thận trọng chỉ đường cho Thám tử: phòng ông chủ ở phía sau.',
+        'Phòng ông chủ ở phía sau.',
         'Căn phòng gần như trống trơn. Người có tiền thuê hầu gái mà sống như trong tu viện. Ngoài lò sưởi chỉ có một cái bàn ọp ẹp, một chiếc giường và vài đồ lau dọn như giẻ và chậu gỗ. <span class="clue" data-clue="furnishings">Đồ đạc sơ sài.</span>',
         'Trên bệ lò sưởi có một vệt máu kéo ngang, nhưng không có dấu hiệu lò vừa được đốt. <span class="clue" data-clue="fireplace">Vệt máu trên lò sưởi.</span>',
         'Người chết nằm ngửa, đầu có nhiều vết rách, như bị đánh nhiều lần. <span class="clue" data-clue="corpse">Tình trạng thi thể.</span> Cổ áo ngay ngắn, cổ tay áo phẳng phiu, quần áo không có dấu giằng co.',
@@ -2077,9 +2082,15 @@ export const cases = [
       { h: 'Cô hầu gái', p: [
         'Thám tử quyết định xem phòng cô hầu gái trước. Đồ đạc đơn sơ: một chiếc giường và một chậu gỗ, trong đó có chiếc khăn lau còn ẩm. Còn có một máy Glacies Reactor đã dùng... nhưng dùng vào việc gì?',
         'Ông chủ đã dặn cô hầu gái mua đồ uống và một máy Glacies Reactor. <span class="clue" data-clue="list">Danh sách mua sắm.</span>',
-        'Cô hầu gái mắt đỏ ngầu, thở đều, không rơi nước mắt, trông khá bình tĩnh. Lòng bàn tay phải của cô hơi sưng đỏ, rõ nhất ở chỗ giữa ngón cái và ngón trỏ. <span class="clue" data-clue="palm">Lòng bàn tay sưng đỏ.</span>',
+        'Cô hầu gái mắt đỏ ngầu, thở đều, không có vệt nước mắt, trông khá bình tĩnh. Lòng bàn tay phải của cô hơi sưng đỏ, rõ nhất ở chỗ giữa ngón cái và ngón trỏ. <span class="clue" data-clue="palm">Lòng bàn tay sưng đỏ.</span>',
+        'Chiếc máy trong phòng cô dùng làm gì? Dạo này có một quý ông hay tới thăm ông chủ, cô đáp, ông sai cô mua đồ uống lạnh để tiếp khách. Cô dùng máy giữ lạnh cho chúng, nhưng dùng chưa quen, cứ bị cóng tay hoài. Vị khách ấy là ai thì cô không rõ, chỉ nghe ông chủ nói là một người làm ăn chung. Ông chủ đang làm ăn sa sút kia mà? Hầu gái không hỏi tới những chuyện ấy.',
+        'Cô cũng không biết ông chết lúc nào. Tối qua vị khách tới, lúc khách về thì ông chủ vẫn khỏe mạnh. Rồi ông ngồi uống một mình, còn cô về phòng. Ông không thích bị quấy rầy, cần gì thì ông sẽ gọi. Nhà cửa trống hoác thế này, sao còn thuê hầu gái? Trước kia ông chủ có nhiều đồ lắm, nhưng làm ăn không được nên bán gần hết. Dạo này tiền thuê nhà còn chật vật. Cô nghĩ ông giữ cô lại chủ yếu là để giữ thể diện.',
+        'Cả nhà chỉ có hai người, cô bị nghi là lẽ thường. Cô hứa với Thám tử, cô không giết ông! Cảnh sát lục tung cả nhà mà có thấy hung khí đâu. Cô chỉ là hầu gái, tay lại đang đau, sức đâu mà giết người? Thám tử bảo cô cứ bình tĩnh, nếu cô vô tội thì cô ấy sẽ chứng minh.'
+      ]},
+      { h: 'Vị khách tối qua', p: [
         'Viên cảnh sát tự tin hối hả chạy tới: Thám tử, có chuyện mới! Họ vừa bắt gặp một quý ông lảng vảng gần nhà, ông ta nói mình vừa ghé thăm nạn nhân.',
-        'Ông chủ đang đứng trước cảnh khánh kiệt, gần đây lại có những dấu hiệu tuyệt vọng tới mức muốn tìm đến cái chết. <span class="clue" data-clue="straits">Cảnh túng quẫn.</span>',
+        'Ông ta thở dài. Nói thật thì ông chủ nhà này gần như đã khánh kiệt, cô hầu gái là “tài sản” gần như duy nhất còn lại. Ông ta sẵn lòng trả giá cao để ông chủ nhượng cô lại, có tiền thì còn cầm cự được một thời gian. Ông chủ chịu một cuộc mua bán như thế sao? Trong túi chẳng còn mấy đồng mà chỉ lo giữ thể diện! Lần đầu gặp, trông ông ấy suy sụp hẳn, cứ lẩm bẩm “thà chết còn hơn”. <span class="clue" data-clue="straits">Cảnh túng quẫn.</span>',
+        'Hôm nay ông ta tới để nghe câu trả lời, xem ra ông chủ đã thấy không đáng sống nữa. Quý tộc cũ ai cũng vậy, thà chết trong nghèo khó chứ không chịu mất chút danh giá. Tối qua lúc về, ông ta không thấy có gì lạ. Cứ hỏi hàng xóm, họ thấy ông ta ra về trong khi ông chủ vẫn bình thường, còn đóng cửa và khóa trái từ bên trong. Viên cảnh sát thận trọng đã hỏi quanh đây, hàng xóm lẫn người vô gia cư đều xác nhận.',
         'Thám tử đã có đủ manh mối. Đến lúc bắt đầu suy luận.'
       ]}
     ],
@@ -2107,9 +2118,20 @@ export const cases = [
         'Biết mình sắp bị bán đi, cô hầu gái chỉ còn một lối thoát tuyệt vọng là giết người. Khi chủ say mềm, cô dùng máy Glacies Reactor đông cứng một chiếc giẻ ướt rồi đánh ông tới chết.',
         'Xong việc, cô để món hung khí bằng băng tan đi, rồi quệt máu ông lên bệ lò sưởi, dựng hiện trường như một vụ tự sát lúc say rượu.'
       ]},
+    after: [
+      { h: 'Lối thoát duy nhất', p: [
+        'Tối qua khách vừa về, ông chủ đã khóa trái cửa, Thám tử nói. Cửa đóng kín, không ai vào thêm, vậy người giết ông chỉ có thể ở trong nhà này. Nhưng ở đây làm gì có thứ gì giết được ông ấy, cô hầu gái cãi. Chỉ đúng một nửa thôi. Hung khí từng có mặt trong nhà, giờ thì nó biến mất rồi.',
+        'Chỉ cần một máy Glacies Reactor và một chiếc khăn. Nhúng ướt khăn, làm đông nó lại là dùng được như dùi cui. Xong việc thì lau sạch rồi để băng tan, chẳng còn dấu vết nào. Người làm được chuyện đó chỉ có cô hầu gái. Thấy chưa, viên cảnh sát thận trọng reo lên. Vẫn cần bằng chứng, người kia nói, giờ ta chỉ có một cái khăn bình thường.',
+        'Bằng chứng là bàn tay cô. Cóng tay vì dùng máy chưa quen thì thường bị cả một mảng rộng, không chỉ ở chỗ giữa ngón cái và ngón trỏ. Vết máu trên bệ lò sưởi cũng do cô bôi lên để giả một vụ tự sát. Nếu ông tự đập đầu vào đá, máu phải bắn khắp phòng, chứ không quệt thành một đường.',
+        'Một đứa hầu gái không xu dính túi thì trốn đi đâu, cô nói khẽ. Vừa thấy Thám tử tới, cô đã biết thế là hết. Đúng, cô đã giết ông chủ. Thám tử hỏi thêm một câu: chỉ dùng cái khăn đông cứng làm hung khí thì tay cô không thể nặng tới vậy, thật ra vì sao? Chắc Thám tử đã thấy nhiều kẻ gây án xong tìm cách chạy trốn, cô đáp, còn cô thì không biết phải làm gì. Nhìn máu chảy ra, cô không biết điều nào tệ hơn, bị bán đi hay thành kẻ giết người. Trong cơn tuyệt vọng, cô cứ thế siết chặt chiếc khăn...',
+        'Hôm qua lúc báo sẽ bán cô, ông chủ vui lắm. Với cô thì chỉ còn một lối thoát. Cô không hối hận, cô chỉ chọn con đường duy nhất còn lại để cứu mình. Phần còn lại hãy để dành nói với cảnh sát, Thám tử bảo. Viên cảnh sát thận trọng cảm ơn cô rối rít, không có cô thì cảnh sát ở đây biết làm sao! Thám tử e rằng anh nói đúng, tiếc là vậy.'
+      ]}
+    ],
     alt: { h: 'Nhặt nhạnh tài tình', orig: 'Ingenious Scavenging', img: 'alt', p: [
       'Nếu chọn <span class="clue">Vệt máu trên lò sưởi</span> và <span class="clue">Cảnh túng quẫn</span>, lời giải sẽ là: ngoài vũng máu quanh thi thể, máu chỉ còn dính trên bệ lò sưởi. Cả đời ông chủ giữ thể diện, giờ lại phải bán cả cô hầu gái để sống qua ngày. Với ông, như thế còn tệ hơn cái chết.',
-      'Không chấp nhận nổi số phận, ông dùng món đồ sang trọng nhất còn lại trong nhà để tự kết liễu mình. Một căn phòng không ai đột nhập, máu quệt dọc bệ lò sưởi: tự sát là kết luận hiển nhiên. Không muốn sống cảnh túng quẫn, lại có hơi men tiếp sức, ông đã tự kết thúc đời mình một cách tàn khốc.'
+      'Không chấp nhận nổi số phận, ông dùng món đồ sang trọng nhất còn lại trong nhà để tự kết liễu mình. Một căn phòng không ai đột nhập, máu quệt dọc bệ lò sưởi: tự sát là kết luận hiển nhiên. Không muốn sống cảnh túng quẫn, lại có hơi men tiếp sức, ông đã tự kết thúc đời mình một cách tàn khốc.',
+      'Thấy chưa, tôi nói rồi mà! Viên cảnh sát tự tin hớn hở, tôi cũng nên làm thám tử mới phải. Thật sự không còn khả năng nào khác sao, người thận trọng hỏi. Không ai đột nhập, không có thứ gì khác gây ra được những vết thương ấy, Thám tử đáp, chỉ còn bệ lò sưởi. Bỏ cả mạng sống chỉ để giữ thể diện, vị khách lắc đầu, ông ta chưa từng thấy chuyện như thế.',
+      'Cô hầu gái cảm ơn Thám tử đã chứng minh mình vô tội, cô sẽ không phí hoài sự tự do ông chủ để lại. Vụ án khép lại, nhưng viên cảnh sát thận trọng vẫn muốn xem xét hiện trường thêm một lúc.'
     ]},
     clues: [
       { k: 'corpse', vn: 'Tình trạng thi thể', en: 'State of the Corpse', d: 'Đầu nạn nhân có nhiều vết trầy xước và bầm tím.' },
