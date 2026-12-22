@@ -325,12 +325,11 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 
 **Đã đối chiếu.** Đối chiếu với playthrough kết “The Fruits of Wrath” (kênh Mobile Game) và video Untold Cases Part 1 (6:00–7:35): viên cảnh sát gấp gáp nhờ giúp; Albert giục làm nhanh vì xác cha còn nằm đó; hiện trường còn gần như nguyên; vệt máu bên cửa sổ, may mà Margo chưa lau; thuốc nitroglycerin; ống cắm bút ở đầu bàn bên kia; dao rọc giấy làm riêng dài chừng 8 inch; lá thư đã mở; xác đã cứng, không vết bầm, không giằng co; Albert cãi nhau với người chết và sau đó không ai vào phòng; các câu suy luận trên bảng của cả hai kết; tên người chết là Ernest.
 
+**Xem lại bằng video (22.12.2026).** Đối chiếu với bản chơi trọn vụ của kênh Ese_Uri ES: thêm lời viên cảnh sát về hai cha con (quý tộc làm nghề chế tác Silverium, Albert tự tới báo tin), lời khai của Margo và Albert, đoạn đối chất và lý do giết người sau kết thật (Ernest định bán xưởng cho UMI giá rẻ), đoạn Albert giục khép vụ sau kết khác.
+
 **Chưa có nguồn xác nhận.**
 
-- Video tua nhanh đoạn hỏi chuyện Albert và Margo; lời khai của họ lấy từ thẻ manh mối.
-- Không rõ UMI là công ty gì và gia đình làm nghề gì; tên vụ nhắc tới tay nghề nhưng truyện không giải thích thêm.
 - Mô tả trong game ghi phòng ngủ (bedroom) ở một chỗ và phòng làm việc (study) ở chỗ khác; truyện dùng phòng làm việc theo thẻ manh mối.
-- Video không có đoạn hỏi chuyện Albert sau khi trình bày kết thật.
 
 **Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
 

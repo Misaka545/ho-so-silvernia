@@ -151,6 +151,7 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 
 - [Kith, Kin, and Craftsmanship: The Fruits of Wrath Ending (kênh Mobile Game)](https://www.youtube.com/watch?v=0I6vPDh0_vQ): playthrough vụ án và kết khác
 - [Untold Cases Part 1 (kênh Mobile Game)](https://www.youtube.com/watch?v=Yb-KECGBxj4&t=360s): kết thật, từ 6:00
+- [Familia, parentesco y artesanía (kênh Ese_Uri ES)](https://www.youtube.com/watch?v=HNYE0VEJz4k): trọn vụ, cả hai kết, phụ đề tiếng Tây Ban Nha
 - [SilverPalace.life: Kith, Kin, and Craftsmanship](https://silverpalace.life/database/cases/kith-kin-and-craftsmanship/): manh mối, bảng suy luận, tóm tắt sự thật
 - [Kaiden.gg: House of the Artisan](https://www.kaiden.gg/silver-palace/cases/house-of-the-artisan-2014/): ảnh Bảng bằng chứng và manh mối (Kaiden.gg dùng tên này cho vụ)
 
