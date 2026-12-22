@@ -1799,16 +1799,21 @@ export const cases = [
     brief: 'Ba ly Cylinder Espresso, hai phần kem Sweet Repose. Kem và cà phê, một sự kết hợp đơn giản. Vậy vì sao một vị khách lại nổi trận lôi đình khi được cho nhiều hơn số tiền mình trả?',
     story: [
       { h: 'Vị khách khó hiểu', p: [
-        'Ở Felix trên phố Morgue, một viên cảnh sát vừa phải đứng ra hòa giải giữa một vị khách và tiệm kem Gelato & Chill. Chuyện nghe thì nhỏ, nhưng càng hỏi càng thấy lạ.',
-        'Quán cà phê gần đó quen mặt ông. Cứ vài hôm ông lại ghé, mua ba ly Cylinder Espresso mang đi. Chẳng bao giờ ngồi uống tại quán, và lần nào cũng gọi y như thế. <span class="clue" data-clue="purchases">Đơn hàng kỳ lạ.</span>',
-        'Mà ba ly Cylinder Espresso thì bằng đúng một bình Flask Drip Coffee, cả lượng lẫn vị. Bình kia rẻ hơn, mang đi cũng dễ hơn nhiều. <span class="clue" data-clue="espresso">Espresso ống đong.</span>',
-        'Mua cà phê xong, ông luôn ghé mua kem. Có lần người bán ở Gelato & Chill tặng thêm cho ông một phần thật đầy, ai ngờ ông lại nổi trận lôi đình. <span class="clue" data-clue="angry">Vị khách nổi giận.</span>'
+        'Ở Felix trên phố Morgue, một viên cảnh sát hiếu kỳ đang đứng gãi đầu trước tiệm kem Gelato & Chill. Gặp anh thì anh đã nhảy cẫng lên vì vui rồi, sao người ta lại làm ầm lên chứ? Có chuyện gì sao? Cũng không hẳn, chỉ là một vị khách khiến họ không tài nào hiểu nổi.',
+        'Cô bán kem kể cho Thám tử nghe. Giả sử mình mê kem, vài ngày lại ghé mua một lần, rồi được tiệm quen mặt tặng thêm một phần, thì phải vui chứ? Có một ông khách lạ lắm, thỉnh thoảng lại tới, tay cầm ba cốc cà phê, mua hai hộp kem Sweet Repose. Hiếm ai ăn một lúc nhiều đến thế. Cô nghĩ ông mê đồ ngọt nên lần vừa rồi tặng thêm một phần thật đầy, ai ngờ ông nổi trận lôi đình. <span class="clue" data-clue="angry">Vị khách nổi giận.</span>',
+        'Viên cảnh sát phải ra mặt mới dàn xếp được, mà càng nghĩ lại càng thấy vô lý. Lúc ấy ông khách đang bốc hỏa, chẳng hỏi han gì được. Anh biết lời nhờ này hơi kỳ, nhưng Thám tử giúp anh với, cứ coi như giải trí! Lát nữa anh đi tuần ở ngã tư phía đông, cần gì cứ ra đó tìm.'
+      ]},
+      { h: 'Hỏi quanh khu phố', p: [
+        'Ba cốc cà phê và hai hộp kem đúng là một sự kết hợp lạ đời. Thám tử hỏi cô bán kem trước: có khách nào khác cũng mua hai hộp Sweet Repose một lần không? Hiếm lắm, ăn chừng ấy một mình thì đau bụng mất, trừ khi chia với ai. Thời tiết này mà không có máy Glacies Reactor thì chừng mười lăm phút là kem chảy thành nước. Ngoài ba cốc Cylinder Espresso, cô không thấy ông mang gì khác, mà tay nào cầm thêm cho nổi. Lúc nổi giận, ông nói rất rõ: đừng bao giờ đổi lượng kem, cứ đúng phần như mọi khi, không hơn không kém một thìa. Cô chỉ có ý tốt thôi mà...',
+        'Ở ngã tư phía đông, viên cảnh sát nói chưa nghe ông khách gây chuyện bao giờ. Ông đứng tuổi, tính tình điềm đạm. Suốt thời gian đi tuần ở đây, đây mới là lần thứ hai anh thấy ông nổi nóng. Lần đầu cũng lâu rồi, khi mấy đứa trẻ trong xóm bắt nạt con trai ông. Thằng bé hơi chậm, lại có tật mút ngón tay. <span class="clue" data-clue="son">Con trai vị khách.</span> Nghe như chậm phát triển, Thám tử nghĩ. Nhà hai cha con ở dãy nhà liền kề phía đông, ngay trên con phố này.',
+        'Voicepipe Café chuyên đựng cà phê trong đồ thủy tinh phòng thí nghiệm. Cô pha chế Ginkgo hứa chắc chúng chưa từng đụng tới hóa chất, uống thoải mái! Hỏi tới vị khách hay mua ba cốc mang đi, cô nhận ra ngay: cô bạn bên Gelato & Chill nhắc ông suốt. Cứ vài hôm ông lại ghé, lần nào cũng ba cốc Cylinder Espresso, không bao giờ ngồi lại hay gọi món khác. <span class="clue" data-clue="purchases">Đơn hàng kỳ lạ.</span>',
+        'Vì sao cứ phải ba cốc ấy thì Ginkgo chịu. Flask Drip Coffee của quán cũng hạt ấy, rang y như thế, vị giống tới giọt cuối cùng, mà ba cốc Cylinder Espresso thì vừa bằng một bình. Cô còn khuyên ông đổi sang bình cho rẻ, mang đi cũng dễ hơn nhiều, nhưng ông nhất định không nghe. <span class="clue" data-clue="espresso">Espresso ống đong.</span>'
       ]},
       { h: 'Những thứ bị vứt đi', p: [
-        'Ông vừa vứt mấy chiếc cốc cà phê. Cốc khắc rõ vạch đo thể tích: hai cốc cạn sạch, cốc thứ ba còn đúng một phần ba. <span class="clue" data-clue="leftover">Cà phê còn thừa.</span>',
-        'Hai hộp kem cũng bị vét sạch, chỉ còn vệt kem tan và chút cà phê dưới đáy. <span class="clue" data-clue="stains">Vết bẩn trong hộp kem.</span>',
-        'Cạnh đống hộp còn mấy mảnh giẻ và vụn vải bố, dính những vệt xanh thẫm, thoảng mùi ngọt. Không phải mùi hắc của thuốc nhuộm vải. <span class="clue" data-clue="rubbish">Rác màu xanh thẫm.</span>',
-        'Viên cảnh sát hòa giải đã nói chuyện với gia đình vị khách. Ông có một cậu con trai chậm phát triển, có tật hay mút ngón tay. <span class="clue" data-clue="son">Con trai vị khách.</span>'
+        'Trong đống rác bên dãy nhà liền kề có cốc cà phê hình trụ và hộp kem, hẳn là của ông khách kỳ quặc. Cốc khắc rõ vạch đo thể tích: hai cốc cạn sạch, cốc thứ ba còn đúng một phần ba. <span class="clue" data-clue="leftover">Cà phê còn thừa.</span>',
+        'Hai hộp kem cũng hết nhẵn. Dưới đáy, lẫn trong phần kem chảy còn mấy vệt nước nâu, ngửi ra mùi cà phê. <span class="clue" data-clue="stains">Vết bẩn trong hộp kem.</span>',
+        'Ông còn vứt cả đống giẻ và vải bố vụn, mảnh nào cũng dính những vệt xanh thẫm. Thuốc nhuộm chăng? Không, mùi ngọt lắm, chẳng hắc như thuốc nhuộm vải. <span class="clue" data-clue="rubbish">Rác màu xanh thẫm.</span>',
+        'Chừng ấy manh mối là đủ. Đến lúc ghép chúng lại.'
       ]}
     ],
     deduction: {
@@ -1845,11 +1850,15 @@ export const cases = [
       p: [
         'Một người dân trong vùng chăm sóc cậu con trai chậm phát triển. Cậu bé mê vẽ nhưng lại hay mút ngón tay, nên màu vẽ bán ngoài tiệm có thể khiến cậu ngộ độc.',
         'Để con được vẽ an toàn, người cha thường xuyên mua kem Sweet Repose và Cylinder Espresso, pha theo một tỉ lệ nghiêm ngặt để ra thứ màu xanh rừng không độc hại.',
-        'Người bán ở Gelato & Chill không hề biết chuyện, chỉ vì tốt bụng mà cho ông thêm thật nhiều kem. Phần kem dư làm lệch màu, cậu bé buồn bực, và người cha nổi giận. Viên cảnh sát hiếu kỳ đã chờ sẵn: à, Thám tử quay lại rồi.'
+        'Người bán ở Gelato & Chill không hề biết chuyện, chỉ vì tốt bụng mà cho ông thêm thật nhiều kem. Phần kem dư làm lệch màu, cậu bé buồn bực, và người cha nổi giận.',
+        'Viên cảnh sát và cô bán kem đã chờ sẵn. Ông ấy giận, Thám tử nói, vì màu bị hỏng. Cô bán kem ngẩn ra: kem thì màu nào chẳng có, nhưng để ăn chứ ai để ý màu? Mà thêm một phần thì màu kem có đổi đâu! Không phải màu kem, Thám tử giải thích, mà là màu ông có được khi trộn kem với cà phê. Ông mua về không phải để ăn mà để pha màu xanh thẫm cho con trai vẽ.',
+        'Viên cảnh sát chợt nhớ thằng bé đúng là mê vẽ, anh từng thấy nó ôm giá vẽ đi ngang. Nhưng sao không dùng màu vẽ hẳn hoi? Vì cậu bé hay mút ngón tay, màu thường sẽ làm cậu ngộ độc. Hai hộp kem với đúng hai cốc và hai phần ba cốc cà phê mới ra sắc xanh rừng cậu thích. Họa sĩ nào cũng có bảng màu ưa thích của mình, cậu bé cũng thế. Trẻ như cậu lại rất nhạy cảm, màu chỉ lệch một chút cũng đủ làm cậu khó chịu.',
+        'Cô bán kem thở dài, nuôi một đứa trẻ như thế hẳn vất vả lắm. Từ nay cô sẽ bán cho ông đúng phần, không sai một giọt. Viên cảnh sát thì nhẹ cả người vì cuối cùng cũng biết được sự thật.'
       ]},
     alt: { h: 'Khẩu vị khắt khe', orig: 'A Precise Palate', img: 'alt', p: [
       'Nếu chọn <span class="clue">Vết bẩn trong hộp kem</span> và <span class="clue">Vị khách nổi giận</span>, lời giải sẽ là: vết cà phê trong hộp cho thấy ông đổ Cylinder Espresso vào kem.',
-      'Ông là người có sở thích riêng, coi hai phần kem với hai cốc và hai phần ba cốc espresso là sự kết hợp lý tưởng. Người bán ở Gelato & Chill cho thêm kem đã phá hỏng hương vị tinh tế ấy, khiến ông nổi giận.'
+      'Ông là người có sở thích riêng, coi hai phần kem với hai cốc và hai phần ba cốc espresso là sự kết hợp lý tưởng. Người bán ở Gelato & Chill cho thêm kem đã phá hỏng hương vị tinh tế ấy, khiến ông nổi giận.',
+      'Chỉ có thế thôi à? Cô bán kem lắc đầu, đổ cà phê vào kem mà ăn, người đâu lạ vậy. Viên cảnh sát thấy có chỗ nào đó chưa ổn mà không nói ra được. Thôi thì, cô bảo, Silvernia rộng thế này chắc còn khối người khẩu vị lạ hơn. Dù sao cô cũng sẽ không đổi phần kem của ông nữa.'
     ]},
     clues: [
       { k: 'purchases', vn: 'Đơn hàng kỳ lạ', en: 'Particular Purchases', d: 'Cứ vài hôm vị khách lại ghé mua ba ly Cylinder Espresso mang đi. Ông không bao giờ uống tại quán, và lần nào cũng gọi y như thế.' },

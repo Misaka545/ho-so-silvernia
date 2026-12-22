@@ -309,10 +309,11 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 
 **Đã đối chiếu.** Đối chiếu với video Untold Cases Part 1 (4:53–6:00): các câu suy luận trên bảng (giẻ và vải bố mùi ngọt chứ không hắc như thuốc nhuộm; cà phê đổ vào kem để vẽ; cậu con trai hay ngậm ngón tay; hai hộp kem với hai cốc và hai phần ba cốc cà phê ra đúng sắc xanh rừng); viên cảnh sát hiếu kỳ chào Thám tử quay lại.
 
+**Xem lại bằng video (22.12.2026).** Đối chiếu với bản chơi trọn vụ của kênh Ese_Uri ES: viết lại phần điều tra theo lời thoại (cô bán kem, viên cảnh sát hiếu kỳ, Ginkgo ở Voicepipe Café, đống rác bên dãy nhà liền kề) và thêm cuộc nói chuyện sau cả hai kết. Viên cảnh sát hiếu kỳ đúng là người đã dàn xếp vụ cãi nhau.
+
 **Chưa có nguồn xác nhận.**
 
-- Chưa tìm được playthrough phần điều tra của vụ này. Phần truyện dựng từ mô tả thẻ manh mối, không có lời thoại nhân vật.
-- Không rõ viên cảnh sát hiếu kỳ ở cuối vụ có phải người đã hòa giải với Gelato & Chill hay không; truyện coi là một người.
+- Viên cảnh sát có nhắc tuổi cậu bé nhưng phụ đề đọc không đủ, nên truyện không ghi tuổi.
 - Tên đồ uống giữ nguyên tiếng Anh (Cylinder Espresso, Flask Drip Coffee, Sweet Repose); “espresso ống đong” chỉ là cách gọi tạm tên thẻ.
 - Màu xanh của kem Sweet Repose suy ra từ phần tóm tắt (xanh pha nâu thành xanh thẫm).
 
