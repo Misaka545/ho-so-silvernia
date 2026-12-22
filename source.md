@@ -189,6 +189,7 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 - [Silver Palace Legend of the Werehound walkthrough and solution (kênh Gachahub)](https://www.youtube.com/watch?v=u9U72Q-NuTs): playthrough trọn nhiệm vụ, có đoạn quán cà phê và trận đánh cuối
 - [SilverPalace.life: Legend of the Werehound](https://silverpalace.life/database/cases/legend-of-the-werehound/): manh mối, bảng suy luận, cảnh kết
 - [Kaiden.gg: Legend of the Werehound](https://www.kaiden.gg/silver-palace/cases/legend-of-the-werehound-4001/): ảnh Bảng bằng chứng và manh mối
+- [Silver Palace - Exploration Part 7 | Legend of the Werehound Quest (kênh Senifler)](https://www.youtube.com/watch?v=K1z92RcDd-g): đoạn ở quán cà phê và cuộc gặp Rex sau hang ổ
 
 ## Chuyện xưa 02: Giai thoại người ngoài hành tinh (Extraterrestrial Tales)
 
