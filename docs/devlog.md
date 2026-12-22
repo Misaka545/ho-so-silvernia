@@ -293,13 +293,13 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 
 ## Kỳ án bên lề 12: Bóng ma dưới cống (The Gutter Wraith)
 
-**Đã đối chiếu.** Đối chiếu với playthrough riêng của vụ (kênh Mobile Game) và video Untold Cases Part 1 (2:12–4:53): băng đảng dùng cống ngầm làm kho giấu hàng lậu; Thám tử định xem thi thể trước rồi mới báo Sở Cảnh sát; dòng chảy và mực nước ổn định; người chết là Simon, kẹt đứng trong thùng hàng; hộp nến đã thắp; lỗ thủng gần đáy; thùng nằm sát mép nước; gã đàn em hỏi chuyện trừ tà; các câu suy luận trên bảng của cả hai kết; lời khen của tay trùm sau kết khác; câu cuối của kết thật (kẻ giết là tay trùm, chưa phải lúc vạch mặt, cần câu giờ).
+**Đã đối chiếu.** Đối chiếu với playthrough riêng của vụ (kênh Mobile Game) và video Untold Cases Part 1 (2:12–4:53): băng đảng dùng cống ngầm làm kho giấu hàng lậu; Thám tử định xem thi thể trước rồi mới báo Sở Cảnh sát; dòng chảy và mực nước ổn định; người chết là Simon, kẹt đứng trong thùng hàng; hộp nến đã thắp; lỗ thủng gần đáy; thùng nằm sát mép nước; gã đàn em hỏi chuyện trừ tà; các câu suy luận trên bảng của cả hai kết; câu cuối của kết thật (kẻ giết là tay trùm, chưa phải lúc vạch mặt, cần câu giờ).
+
+**Xem lại bằng video (22.12.2026).** Đối chiếu với bản chơi trọn vụ của kênh Ese_Uri ES: thêm lời người bán hàng về Bóng ma dưới cống, cuộc chạm mặt với tay trùm, lời kể của Harry, Luke và tay trùm; thêm hai đoạn sau kết thật (Thám tử lừa cả băng ra “chỗ làm phép” cho cảnh sát mai phục, tay trùm thú nhận giết Simon vì anh ta phát hiện hắn giấu ma túy trong hàng ăn cắp); thêm cuộc đối đầu sau kết khác. Lời khen “sắc sảo, nhanh tay” của tay trùm là lúc hỏi chuyện, không phải sau kết khác như bản trước, nên đã chuyển chỗ.
 
 **Chưa có nguồn xác nhận.**
 
-- Video không có lời thoại của người bán hàng lúc đầu; chỉ thấy ông là “Frightened Vendor” và nhắc tới bóng ma.
-- Vì sao tay trùm giết Simon: game chưa trả lời trong vụ này. Đoạn Thám tử “câu giờ” sau kết thật không có trong video.
-- Chi tiết tay trùm “nhân danh dẫn người đi tìm” và đánh thuốc mê nạn nhân lấy từ phần tóm tắt sự thật trên SilverPalace.life.
+- Đối chiếu tên hai gã đàn em (Harry là gã trung thành, Luke là gã nhát gan) là suy ra từ lời hai người nhắc tới nhau, vì trong game chỉ hiện biệt danh.
 
 **Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
 

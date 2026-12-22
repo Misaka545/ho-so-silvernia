@@ -136,6 +136,7 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 
 - [The Gutter Wraith Walkthrough (kênh Mobile Game)](https://www.youtube.com/watch?v=q3fIPvRWSGc): playthrough vụ án và kết khác
 - [Untold Cases Part 1 (kênh Mobile Game)](https://www.youtube.com/watch?v=Yb-KECGBxj4&t=132s): kết thật, từ 2:12
+- [El Espectro de las Cloacas (kênh Ese_Uri ES)](https://www.youtube.com/watch?v=ovLxW6LYQE8): trọn vụ, cả hai kết, phụ đề tiếng Tây Ban Nha
 - [SilverPalace.life: The Gutter Wraith](https://silverpalace.life/database/cases/the-gutter-wraith/): manh mối, bảng suy luận, tóm tắt sự thật
 - [Kaiden.gg: The Gutter Wraith](https://www.kaiden.gg/silver-palace/cases/the-gutter-wraith-2012/): ảnh Bảng bằng chứng và manh mối
 
