@@ -3,6 +3,7 @@
 // tem ở giữa là tem đang chọn; bấm tem đang chọn thì mở hồ sơ.
 
 import { boardShot, loadShot } from './img.js';
+import { setMotion } from './motion.js';
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -72,7 +73,10 @@ export function createDeck(track, cases, { onSelect, onPeek, onOpen }) {
     if (frame) { cancelAnimationFrame(frame); paint(); }
     if (sel === shown || drag) return;
     shown = sel;
-    cards.forEach((c, i) => c.classList.toggle('on', i === sel));
+    cards.forEach((c, i) => {
+      c.classList.toggle('on', i === sel);
+      setMotion(c.querySelector('.shot'), i === sel);
+    });
     onSelect(cases[sel], sel);
   }
   const schedule = () => {

@@ -6,6 +6,7 @@ const SOURCE_URL = 'https://github.com/Misaka545/ho-so-silvernia/blob/main/sourc
 import { renderReader } from './reader.js';
 import { splitWords, observeReveals } from './fx.js';
 import { createDeck } from './deck.js';
+import { dropMotion } from './motion.js';
 
 // settled: ảnh vụ án đầu tiên trên màn hình đã tải (hoặc đã chờ đủ lâu); đoạn mở đầu dựa vào đây để mờ đi.
 export let settled = null;
@@ -225,6 +226,7 @@ export let holdScroll = () => {};
       document.title = cs.title + ' · Hồ sơ Silvernia';
     } else {
       readerEl.hidden = true;
+      dropMotion(readerEl);
       readerEl.innerHTML = '';
       secIds = [];
       homeEl.hidden = false;

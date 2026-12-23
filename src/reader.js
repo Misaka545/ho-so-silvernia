@@ -1,7 +1,10 @@
 // Trang đọc kiểu neo-swiss cho một vụ án.
 // Mọi section dùng chung một kiểu đầu mục: số thứ tự, đường kẻ, tổng số section.
 import { cases } from './data/cases.js';
+import { boards } from './data/boards.js';
 import { boardShot, clueShot, lqip } from './img.js';
+import { boardHTML, wireBoard } from './board.js';
+import { watchMotion, dropMotion } from './motion.js';
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 // Đoạn mở bằng gạch ngang là một lời thoại.
@@ -80,6 +83,8 @@ export function renderReader(root, cs) {
   const mark = (id, note) => `<div class="mark" data-reveal><b>${n(id)}</b>${note ? `<span class="mark-note">${esc(note)}</span>` : ''}<i></i><span>${total}</span></div>`;
   const byKey = Object.fromEntries(cs.clues.map(c => [c.k, c]));
   const img = k => clueShot(cs, k);
+  const map = boards[cs.code];
+  dropMotion(root);
 
   root.style.setProperty('--accent', cs.accent);
   root.style.setProperty('--cloth', cs.cloth);
@@ -110,16 +115,17 @@ export function renderReader(root, cs) {
     </article>
   </div>
 
-  <section id="bang" class="r-board-sec">
+  <section id="bang" class="r-board-sec${map ? ' has-map' : ''}">
     <div class="grid">
       <div class="r-board-head">
         ${mark('bang')}
         <h2 data-split>Bảng bằng chứng</h2>
         <p data-reveal="rise">${esc(cs.deduction.intro)}</p>
       </div>
+    ${map ? `</div>${boardHTML(cs, map)}<div class="grid">` : ''}
       <ol class="r-steps">
-        ${cs.deduction.steps.map((st, i) => `<li class="r-step" data-reveal="rise">
-          <div class="r-pins">${st.uses.map((k, j) => `<figure style="--r:${j % 2 ? 2.5 : -2}deg">${img(k)}<figcaption>${esc(byKey[k].vn)}</figcaption></figure>`).join('')}</div>
+        ${cs.deduction.steps.map((st, i) => `<li id="b${i}" class="r-step${st.uses.length ? '' : ' no-pin'}" data-reveal="rise">
+          ${st.uses.length ? `<div class="r-pins">${st.uses.map((k, j) => `<figure style="--r:${j % 2 ? 2.5 : -2}deg">${img(k)}<figcaption>${esc(byKey[k].vn)}</figcaption></figure>`).join('')}</div>` : ''}
           <div class="r-step-text">
             <p class="r-step-n">${pad(i + 1)}</p>
             <h3>${esc(st.q)}</h3>
@@ -186,6 +192,9 @@ export function renderReader(root, cs) {
       ? `<span class="r-pg is-next is-locked"><b>${next.label}</b><span>${esc(next.title)}</span><i>Đang viết</i></span>`
       : `<a href="#${next.id}" class="r-pg is-next"><b>${next.label}</b><span>${esc(next.title)}</span><i aria-hidden="true">→</i></a>`) : '<span class="r-pg is-empty"></span>'}
   </nav>`;
+
+  if (map) wireBoard(root, cs, map);
+  watchMotion(root);
 
   // Tên manh mối trong truyện: bấm để xem ảnh và mô tả.
   root.querySelectorAll('.r-story .clue[data-clue]').forEach(el => {

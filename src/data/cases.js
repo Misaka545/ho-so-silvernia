@@ -29,7 +29,7 @@ export const cases = [
     story: [
       { scene: 'Cảnh I · The Return', h: 'Trở về Silvernia', p: [
         'Ba năm trước, khinh khí cầu Evermore gặp nạn. Hugin, em trai và cũng là cộng sự của nữ Thám tử Munin, đã chết trong vụ ấy. Khí cầu rơi, chứng cứ mất sạch, đến Hoàng gia cũng đành thôi điều tra. Thứ duy nhất còn lại là viên đạn đã giết Hugin. Trên đó khắc một dấu hiệu lạ, và suốt ba năm Munin vẫn chưa tìm ra ý nghĩa của nó.',
-        'Giờ cô trở về Silvernia, đúng lúc thành phố mở hội mừng nữ hoàng mới, Feliana, chính thức nắm quyền. Cờ hoa giăng khắp quảng trường, vậy mà đi giữa đám đông, Munin chỉ nghe toàn tiếng than thở. Sở Cảnh sát lập ra theo đạo luật an ninh của nữ hoàng quá cố chẳng ăn thua gì, người sói và băng đảng thì vẫn ở khắp nơi. Rồi có người nhận ra cô, và lời bàn tán đổi hướng. Đó chẳng phải là “kẻ mang xui” của vụ khinh khí cầu trên báo ba năm trước sao?',
+        'Giờ cô trở về Silvernia, đúng lúc thành phố mở hội mừng nữ hoàng mới, Feliana, chính thức nắm quyền. Cờ hoa giăng khắp quảng trường, vậy mà đi giữa đám đông, Munin chỉ nghe toàn tiếng than thở. Sở Cảnh sát lập ra theo đạo luật an ninh của nữ hoàng quá cố chẳng ăn thua gì, người sói và băng đảng thì vẫn ở khắp nơi. Rồi có người nhận ra cô, và lời bàn tán đổi hướng. Đó chẳng phải người trên báo ba năm trước, “sao chổi khinh khí cầu” đấy ư?',
         'Cô tránh đám đông, ghé Memoir Bar. Người pha chế Argos pha cho cô một ly “City Wanderer”, vừa mạnh vừa ngọt, hợp để xoa dịu một tâm trí rối bời, rồi nhất định không lấy tiền. Theo ông, cả thành phố vẫn chờ ngày Thám tử quay lại.',
         'Một lúc sau thì Lorin tới. Nghe cô gọi mình là Chánh thanh tra, ông xua tay. Bù nhìn thì có. Sở Cảnh sát do quân đội chắp vá lên để thay các hiệp sĩ giữ trật tự, lúc nào cũng kẹt giữa lời phàn nàn của dân và ý muốn của người có quyền, mà vụ nghiêm trọng nào cũng thiếu người.',
         'Đã thế, giờ lại thêm một vụ lớn. Mấy người chết chỉ còn là tro, không tên tuổi, tới nay vẫn chưa ai đến nhận xác. Lorin muốn cô nhận vụ này, vì theo ông, cả Silvernia không ai phá án giỏi hơn cô.',
@@ -55,7 +55,7 @@ export const cases = [
         'Cô cam đoan đã nhận vụ nào thì theo tới cùng. Ông vẫn đưa ra quy tắc của Sở. Nhiệm vụ phải do một nhóm hai người đảm nhận, vì đi một mình mà gặp chuyện thì chẳng có ai yểm trợ. Nói cách khác, Thám tử cần một trợ lý.',
         'Được thôi, cô bèn đặt yêu cầu. Người ấy phải tự dẫn dắt được một cuộc điều tra, tốt nhất là đã góp sức trong vài vụ lớn, có thêm chứng nhận của Học viện Hoàng gia thì càng hay. Lorin than rằng người cỡ ấy ông chỉ biết có hai, là chị em Munin và Hugin.',
         'Mặc cả một hồi, yêu cầu hạ xuống chỉ còn “biết đọc biết viết”. Lorin hứa sáng mai sẽ có người.',
-        'Trên đường về, Pixy chạy tới cảm ơn cô đã cứu mình ở lễ hội. Đứa trẻ bán báo từng đọc chuyện của cô, và cho rằng cô đâu phải “kẻ mang xui”, mà là người hùng của lũ trẻ đường phố. Pixy dúi cho cô một món quà nhỏ, dặn dạo này phố xá không yên.',
+        'Trên đường về, Pixy chạy tới cảm ơn cô đã cứu mình ở lễ hội. Đứa trẻ bán báo từng đọc chuyện của cô, và cho rằng cô chẳng phải “sao chổi khinh khí cầu” gì hết, mà là người hùng của lũ trẻ đường phố. Pixy dúi cho cô một món quà nhỏ, dặn dạo này phố xá không yên.',
         'Lời dặn ấy ứng nghiệm rất nhanh. Lát sau, trong hẻm có tiếng kêu cứu. Một băng côn đồ chặn đường, bảo Thám tử phải học xem ai mới là kẻ cầm trịch ở khu này. Kết cục, người dạy bài học ấy lại là cô.',
         'Về tới văn phòng thì đêm đã khuya, mọi thứ vẫn y như ngày cô đi. Chiếc bàn nơi hai chị em từng thi suy luận với nhau, ai thua thì phải tưới cây, vẫn còn đó. Ba năm không ai thua, cũng chẳng ai tưới. Cái cây đã héo khô từ lâu.'
       ] },
@@ -324,7 +324,7 @@ export const cases = [
         'Dự án nào cần liên tục chở hàng Silverium, Munin hỏi, mà doanh nhân nghiêm túc nào lại ngồi chơi trong phòng khách riêng cả ngày? Lợi nhuận Boulden trả cho nhà đầu tư chỉ là tiền của người góp sau. Chừng nào tiền mới còn đổ vào thì ảo ảnh còn đứng vững, nhưng bong bóng nào rồi cũng vỡ. Vì vậy ông bày ra chuyện Siêu trộm để ôm tiền chạy trước.',
         'Một nhà đầu tư nghe xong đòi rút vốn ngay. Còn Rex tuyên bố buôn lậu hàng Silverium là trọng tội, Boulden sẽ phải trả giá. Ông thay mặt Sở Cảnh sát River cảm ơn Munin, rồi quay sang hai con chó săn đã cùng ông vây Boulden.',
         '– Giỏi lắm, Radar, Chalky. Tối nay cả hai có xương.',
-        'Lorin trêu rằng khiến được gã mặt đá ấy gật đầu cảm ơn thì phải là thám tử cỡ nào, chắc từ giờ ông ta chẳng cản Munin điều tra vụ Cinderella nữa. Ông còn mang tin mới. Người đội mũ lưỡi trai là Evan King, một thám tử đang lên, nổi danh trong mấy năm Munin vắng mặt nhưng đã lâu không ai thấy, nên ông đã cho người đi tìm. Còn chiếc giày cao gót là kiểu từ mấy năm trước, làm tay hoàn toàn. Cảnh sát đã tìm ra tiệm giày và đang dò sổ bán hàng.'
+        'Lorin trêu rằng khiến được người mặt lạnh như tiền ấy gật đầu cảm ơn thì phải là thám tử cỡ nào, chắc từ giờ ông ta chẳng cản Munin điều tra vụ Cinderella nữa. Ông còn mang tin mới. Người đội mũ lưỡi trai là Evan King, một thám tử đang lên, nổi danh trong mấy năm Munin vắng mặt nhưng đã lâu không ai thấy, nên ông đã cho người đi tìm. Còn chiếc giày cao gót là kiểu từ mấy năm trước, làm tay hoàn toàn. Cảnh sát đã tìm ra tiệm giày và đang dò sổ bán hàng.'
       ] },
     after: [
       { scene: 'Cảnh II · Trust', h: 'Hai thế giới', p: [
@@ -334,7 +334,7 @@ export const cases = [
         'Munin đưa ra một giả thuyết mới, gợi từ chính vụ Boulden. Két có một ngăn bí mật, và người giàu chỉ giả vờ cất bạc vào két. Ashley khen hay, nhưng nếu bạc nằm trong ngăn bí mật suốt từ đầu thì vụn bạc trong két lại không có lý. Vẫn còn thiếu một bước.',
         'Im lặng một lúc, Ashley xin được nói thẳng.',
         '– Em giữ kín vài chuyện là để bảo vệ chính mình. Và cả Thám tử nữa.',
-        'Hai người là cộng sự, Munin đáp, phải tin nhau tuyệt đối. Ashley chỉ nói giá như gặp cô sớm hơn thì có lẽ mình đã không là con người hiện tại, vì họ đến từ hai thế giới khác nhau.',
+        'Hai người là cộng sự, Munin đáp, phải tin nhau tuyệt đối. Ashley chỉ nói giá như gặp cô sớm hơn thì có lẽ đời mình đã khác. Còn bây giờ, họ là người của hai thế giới.',
         'Munin hỏi tới những dải băng không bao giờ rời tay cô. Ashley kể mình bị bỏng từ nhỏ, sẹo xấu, sợ làm người ta sợ nên quấn lại. Nghe vậy, Munin nhớ ra từ khi điều tra vụ Cinderella, Ashley chủ động hơn hẳn. Bí mật Ashley giấu có liên quan đến vụ án này không?'
       ] },
       { h: 'Một ngày ở phố Four Crowns', p: [
@@ -390,7 +390,7 @@ export const cases = [
         'Lorin bối rối, không hiểu mình sai ở đâu. Nhưng thay vì nhẹ nhõm, Ashley lại xin thôi làm trợ lý. Chánh thanh tra không sai, cô bảo. Cô là người nguy hiểm, còn nhiều điều đã giấu mà chưa thể nói, nên Munin nên tránh xa cô. Thời gian thử việc đã hết, và cô không đạt.',
         '– Em sẽ đi đâu?',
         '– Tới những nơi em nên đến.',
-        'Từ giờ hai người nên tự bước đường riêng. Càng biết nhiều càng nguy hiểm, nên cô khuyên Munin dừng điều tra. Còn câu đố thì lúc nào rảnh hãy nghĩ thêm. Nói rồi cô đi, khuất hẳn.',
+        'Cô chỉ nghĩ từ giờ mình nên đi con đường của riêng mình. Càng biết nhiều càng nguy hiểm, nên cô khuyên Munin dừng điều tra. Còn câu đố thì lúc nào rảnh hãy nghĩ thêm. Nói rồi cô đi, khuất hẳn.',
         'Lorin xin lỗi, bảo có lẽ ông đã sai ngay từ khi giục Munin tìm trợ lý. Vụ này lớn hơn ông tưởng, nên ông rút lại yêu cầu điều tra. Ông cứ rút, Munin bảo, nhưng cô sẽ theo tới cùng, dù chỉ cho riêng mình. Lorin tính cho người bám theo Ashley, cô cũng gạt đi, vì Ashley nhạy bén, biết bị theo thì sẽ giấu kỹ hơn.',
         'Lối vào duy nhất còn lại là Red Rose, người phụ nữ kỳ lạ mà Ashley từng nhờ được ra tay giúp. Trong tay Munin đang có tấm thiệp mời tới vũ hội ở khu Boutique, lời gợi ý của một người cung cấp tin bí ẩn. Đã đến lúc làm rõ chuyện với cô ta.'
       ] }
@@ -433,7 +433,7 @@ export const cases = [
         'Làm được, nhưng không rẻ. Cô gái chẳng có tiền, chỉ hứa sẽ trả bằng bất cứ thứ gì, mà Red Rose thì không lấy tiền của người cùng đường, cũng không tin lời hứa của họ. Vì vậy cô ta dặn khi nào có tiền, hay muốn theo nghề này, thì hãy tới đây tìm.',
         'Ashley có quay lại, nhưng từ chối lời mời gia nhập. Cô dành dụm được một ít, không đủ cho một vụ lớn nhưng đủ cho vài việc lặt vặt, bắt một người thư ký vô danh, hay tới cứu một thám tử nào đó khi cần. Vì sao thì Red Rose không hỏi, bởi trong nghề của cô ta, tò mò là chết. Họ gặp nhau ba lần cả thảy, hai lần ở đây, còn lần đầu là ở Bridgehead. Và chính Ashley đã dặn, nếu có ngày Thám tử tới hỏi về cô thì hãy kể hết.',
         'Munin ngẫm lại câu chuyện. Giữa trận mưa lớn mà vết máu trên người cô gái còn rõ, nghĩa là chuyện đổ máu xảy ra rất gần. Ở Bridgehead. Cũng là nơi Romme, trong cơn hoảng loạn trước khi chết, nhất quyết đòi tới trú ẩn.',
-        'Red Rose trao cho cô một chiếc chìa khóa vạn năng chỉ dùng được một lần, coi như phần thưởng cho điệu nhảy, kèm lời cảnh báo rằng không phải ai cũng chỉ muốn lấy đầu Thám tử. Nước ở đây sâu, và dòng chảy chỉ càng sâu thêm. Dù Ashley có ý gì, cô bé cũng thật lòng quan tâm tới Munin, nên đừng làm cô bé thất vọng.',
+        'Red Rose trao cho cô một chiếc chìa khóa vạn năng chỉ dùng được một lần, coi như phần thưởng cho điệu nhảy, kèm lời cảnh báo rằng kẻ đang nhắm vào đầu Thám tử không phải hạng tầm thường. Hiếm ai dám dấn vào vũng nước sâu tới mức này, mà càng đi sẽ càng sâu, muốn giữ mạng thì phải chuẩn bị cho kỹ. Dù Ashley có ý gì, cô bé cũng thật lòng quan tâm tới Munin, nên đừng làm cô bé thất vọng.',
         'Munin cảm ơn. Đây là một khoản đầu tư, Red Rose bảo, vì biết đâu có ngày cô ta lại cần Munin giúp.'
       ] },
       { scene: 'Cảnh II · Lion’s Den', h: 'Khu Bridgehead', p: [
@@ -453,7 +453,7 @@ export const cases = [
         'Munin đọc lại một lượt. Cùng một vụ, nhưng việc mà King nhận thì khác hẳn việc của cô.',
         'Trên bàn có một lá thư bác sĩ Romme gửi King. Có người đang theo dõi ông, ông viết, chắc chắn là người đàn bà đi giày cao gót, và ông không hiểu sao cô ta không buông tha, dù ông đã cắt đứt với Vorch rồi. King cũng nên coi chừng, vì cô ta sẽ không để ai trong hai người sống. Thư trả lời của King thì chưa từng được gửi đi. Theo ông, Romme chỉ làm việc quá sức nên sinh hoang tưởng, bởi đám thợ đã được xử lý xong, mà nữ công nhân nào lại đi giày cao gót. Nhưng nếu vẫn không yên thì cứ tới văn phòng này lánh một thời gian.',
         'Nữ công nhân đi giày cao gót? Phải chăng người phụ nữ quý phái bí ẩn kia chỉ là cải trang? Dù sao, kẻ giết Romme chắc chắn không phải người ấy, nên vẫn còn phải tìm xem ai đã sai đám sát thủ mặc vest.',
-        'Bữa ăn bỏ dở vẫn nằm trên bàn. Chiếc bánh kẹp mốc nhiều hơn bánh mà mới cắn một miếng, cốc cà phê chỉ còn cặn, để đây ít nhất đã một tuần. Người tới lần ấy hẳn là một vị khách không ai ngờ.',
+        'Bữa ăn bỏ dở vẫn nằm trên bàn. Chiếc bánh kẹp mới cắn một miếng đã mốc tới mức chẳng còn ra cái bánh, cốc cà phê chỉ còn cặn, để đây ít nhất đã một tuần. Người tới lần ấy hẳn là một vị khách không ai ngờ.',
         'Chủ nhà còn có một chiếc két sắt. <span class="clue" data-clue="safe">Trong két</span> là những lá thư đóng dấu UVW, hai bên mặc cả qua lại về giá của những thông tin nhạy cảm, và lá thư cuối kẹp một tấm séc Ngân hàng Hoàng gia với số tiền lớn. Cả séc lẫn thư đều đứng tên United Momentum Works.',
         'Đến lúc này Munin mới nhìn kỹ căn phòng. <span class="clue" data-clue="fight">Đồ đạc xô lệch, tường và đồ gỗ đầy vết cào.</span> Ở đây đã có một trận vật lộn dữ dội. Một người bị xô vào tường, đầu đập mạnh, và xét theo chiều cao thì đó không phải Evan, mà là người Evan đã định bóp cổ.',
         'Nhưng rồi trên sàn loang <span class="clue" data-clue="blood">một vệt máu lớn hình rẻ quạt</span>. Hình dạng và độ lớn của nó cho biết động mạch cảnh của Evan đã bị đâm đứt. Hung khí nằm dưới gầm tủ, bị vứt lại mà không ai động tới. Đó là <span class="clue" data-clue="dagger">một con dao găm dính máu</span> đã khô từ lâu, trên chuôi khắc chữ EK, giống hệt con dao Evan King vẫn mang trong ảnh báo.'
@@ -465,7 +465,7 @@ export const cases = [
         { q: 'Đây là hiện trường một vụ giết người, nơi vị thám tử đang lên từng dùng làm văn phòng bí mật. Ông ta đã chết thế nào?', uses: ['blood', 'dagger', 'fight'],
           p: [
             'Trong một trận vật lộn dữ dội. Tay ông từng bị thương, nên bị một người nhỏ con hơn tước vũ khí là điều có thể. Kẻ kia giật được dao găm của ông, đâm đứt động mạch cảnh, và ông chết vì mất máu.',
-            'Nhưng chính Evan ra tay trước. Người kia chống trả rồi hoảng loạn bỏ chạy, chẳng kịp lau hung khí. Đây không phải một vụ mưu sát, mà là tự vệ dẫn tới chết người.'
+            'Nhưng chính Evan ra tay trước. Người kia chống trả rồi hoảng loạn bỏ chạy, chẳng kịp lau hung khí. Đây không phải một vụ mưu sát, mà là lỡ tay giết người trong lúc tự vệ.'
           ] },
         { q: 'Ở Silvernia, một thám tử chuyên nghiệp bị giết là chuyện hiếm. Điều gì khiến kẻ kia ra tay với chính vị thám tử đang lên này?', uses: ['board', 'safe'],
           p: [
@@ -484,7 +484,7 @@ export const cases = [
         'Một ngày nọ, vị thám tử đang lên có một vị khách không mời. Chính ông ra tay trước. Trong lúc giằng co, người kia đã lỡ tay giết ông rồi bỏ chạy.',
         'Tấm ảnh duy nhất có thể nói kẻ ấy là ai thì đã cháy sém, không nhìn ra mặt. Đó có phải là cố ý, và người trong ảnh gắn với vụ Cinderella tới mức nào? Thi thể của Evan cũng không thấy đâu. Nhưng Munin nhớ ra một điều. Bộ hài cốt trong màn chết giả của Grimm có đinh phẫu thuật ở khớp khuỷu tay, mà Evan King thì từng nổi tiếng vì chiến đấu với cánh tay bị thương.',
         'Vậy là cả ba người trong ảnh giờ đã có tên. Người giàu có là nhà đầu tư Daniel Boulden, thân thiết với Vorch của UVW, kẻ dùng công ty đường sắt buôn lậu đồng bạc cổ rồi đổ tội cho Siêu trộm. Người thứ hai là bác sĩ Romme của bệnh viện Skea, thường khám tại nhà cho UVW, bị sát thủ truy đuổi tới chết. Người thứ ba là Evan King, ăn lương UVW để săn những nữ công nhân bỏ trốn, và cuối cùng chết dưới tay một người trong số họ.',
-        'Ba người, một sợi chỉ. Nó dẫn về United Momentum Works.'
+        'Ba người, một đầu mối chung. Nó dẫn về United Momentum Works.'
       ] },
     after: [
       { h: 'Ông chủ xưởng', p: [
@@ -603,13 +603,14 @@ export const cases = [
             'Người giàu có là Daniel Boulden, nhà đầu tư của Ngân hàng Hoàng gia, kẻ định đổ cho Siêu trộm để lấy kho đồng bạc cổ. Vị bác sĩ là Romme của bệnh viện tư Skea, nhiều lần tới UVW khám sức khỏe trước khi bị sát thủ truy sát tới chết. Người đàn ông bí ẩn là Evan King, vị thám tử đang lên làm tay sai cho UVW, săn những nữ công nhân bỏ trốn cho tới khi một người trong số họ quay mũi dao về phía ông.',
             'Cả ba đều từng làm việc với UVW. Vụ Cinderella gắn chặt với xưởng ấy.'
           ] },
-        { q: 'Điều tra UVW gặp trở ngại chồng chất. Họ đang giấu điều gì?', uses: ['allegory'],
+        { q: 'Điều tra UVW gặp trở ngại chồng chất. Họ đang giấu điều gì?', uses: ['allegory', 'accounts'],
           p: [
-            'Câu trả lời nằm trong câu đố bạc bị trộm, một ngụ ngôn rợn người về chính những gì đang diễn ra ở UVW. Chiếc két là xưởng. Chỉ cần nối được câu chuyện với hiện thực, những toan tính đen tối của công ty sẽ lộ ra.'
+            'Câu trả lời nằm trong câu đố bạc bị trộm, một ngụ ngôn rợn người về chính những gì đang diễn ra ở UVW. Chiếc két là xưởng. Chỉ cần nối được câu chuyện với hiện thực, những toan tính đen tối của công ty sẽ lộ ra.',
+            'Dấu hiệu đầu tiên nằm trong sổ sách, vì lượng Silverium thô vào không khớp lượng ra.'
           ] },
-        { q: 'Trong câu đố, thứ bị trộm là bạc của người giàu. Ngoài đời, đó là thứ gì?', uses: ['accounts', 'high', 'raw'],
+        { q: 'Trong câu đố, thứ bị trộm là bạc của người giàu. Ngoài đời, đó là thứ gì?', uses: ['high', 'raw'],
           p: [
-            'Sổ sách lệch, lượng Silverium thô vào không khớp lượng ra. Trong khi đó, cỗ Reactor khổng lồ tinh luyện Silverium tới chín mươi mốt phần trăm, độ tinh khiết mà không món hàng dân dụng nào cần tới.',
+            'Cỗ Reactor khổng lồ của xưởng tinh luyện Silverium tới chín mươi mốt phần trăm, độ tinh khiết mà không món hàng dân dụng nào cần tới.',
             'Thứ bị trộm chính là Silverium độ tinh khiết cao, món hàng lậu đắt giá ở tâm vụ án.'
           ] },
         { q: 'Silverium độ tinh khiết cao cực khó tuồn ra ngoài. Xưởng dùng thứ gì để chứa nó?', uses: ['worker', 'injector', 'infirmary'],
@@ -622,7 +623,7 @@ export const cases = [
             'Silverium đã hòa vào máu thịt các cô gái, nằm sâu tới mức không máy soi nào phát hiện được. Những nữ công nhân kiệt sức vì nhiễm độc cứ thế đi qua cổng an ninh, như đàn kiến bò ngược qua khe cửa két.',
             'Xưởng vốn thay người liên tục, thợ cáo ốm rồi không bao giờ quay lại mà chẳng ai hỏi họ đi đâu. Họ chết ở nhà. Vorch tìm cách thu xác về, gom lại, rồi chất lên những chuyến tàu của Daniel Boulden.'
           ] },
-        { q: 'Chỉ còn một câu hỏi: Silverium được lấy ra khỏi xác bằng cách nào?', uses: ['train', 'injector'],
+        { q: 'Chỉ còn một câu hỏi: Silverium được lấy ra khỏi xác bằng cách nào?', uses: [],
           p: [
             'Bác sĩ nào khám một cái xác như thế cũng sẽ thấy Silverium nhiễm nặng, nên Vorch đưa xác ra ngoại ô thiêu đi, để mọi dấu vết thành tro và chỉ còn lại Silverium. Đó là phần tàn nhẫn nhất của câu đố. Kiến phải bị đốt thì mới lấy được bạc ra.',
             'Ngoài đời, kiến chính là Ashley và những người như cô. Còn chuyến tàu này thì đang chạy tới lò thiêu.'
@@ -675,7 +676,7 @@ export const cases = [
         'Lúc ấy Ashley nghĩ mình đã hiểu. Những mũi tiêm ấy từ đầu đã là Silverium. Họ không còn đường khỏi. Bên cạnh cô, ai đó khóc rằng mình không muốn chết, rồi khóc cho gương mặt, cho tay chân mình.',
         'Dù vậy, họ không muốn chết trong im lặng. Họ gom chứng cứ, tin rằng thắng kiện trước tòa thì sẽ lấy lại được tự do. Rồi Miya và Rachel chết. Chẳng ai quan tâm vài con kiến chết, nên họ phải tìm một người mà thiên hạ chịu nghe. Một cô gái thấy quảng cáo của một thám tử tự xưng thông minh nhất Silvernia, và họ giao hết chứng cứ cùng tiền dành dụm cho người lạ ấy, vị thám tử đang lên.',
         'Ông hứa sẽ đòi công lý cho họ. Còn chuyện có được bồi thường không thì người có danh tiếng như ông lại nói dối sao? Ashley muốn thấy Vorch lên giá treo cổ, nếu luật pháp không làm thì cô sẽ tự tay làm. Ông gạt đi. Vorch là chủ xưởng, họ chỉ là thợ, giết hắn thì vụ kiện đi đâu, quan tòa nào đứng về phía kẻ giết người?',
-        'Thân thể họ đã bên bờ sụp đổ, và chuông định mệnh lại điểm. Lựa chọn duy nhất là gieo xúc xắc, tin ông ta hoặc bị hủy diệt. Hóa ra tin cũng chính là bị hủy diệt, vì sau đó họ bị săn đuổi.',
+        'Thân thể họ đã bên bờ sụp đổ, và hồi chuông định mệnh lại vang lên. Họ chỉ còn cách đánh liều, một là tin ông ta, hai là chết. Hóa ra tin ông ta cũng là chết, vì sau đó họ bị săn đuổi.',
         'Một cô gái không chạy nổi nữa, thều thào hỏi có phải giám đốc Vorch đã biết chuyện vụ kiện nên muốn giết họ. Ráng thêm chút nữa, Ashley bảo, phía trước có một nhà kho, họ sẽ trốn vào đó.',
         'Trong nhà kho bỏ hoang, một người bị thương nặng giục Ashley chạy đi. Một người khác nhận lỗi, rằng đáng lẽ không nên tin gã thám tử ấy, chính cô đã hại cả bọn. Ashley không cho ai tự trách mình, vì chính lũ khốn ấy làm chuyện này. Gã thám tử lấy hết tiền rồi bán đứng họ cho Vorch. Ra khỏi đây, cô sẽ bắt hắn trả giá.'
       ] },
@@ -693,7 +694,7 @@ export const cases = [
       ] },
       { h: 'Cinderella', p: [
         'Munin đẩy cánh cửa có vết nứt đỏ rực. Ashley đợi cô ở đó, giờ là Cinderella, trên cỗ xe ngựa bánh lửa.',
-        'Thám tử là người duy nhất thật sự biết tội của cô, vậy sao lại phản bội cô? Cô đã trả một cái giá quá đắt, và giờ tới lượt Thám tử trả. Bị một con kiến giẫm lên thì thấy thế nào? Những con quái vật trong chiếc hộp đã bị kết án phải cháy, và Thám tử sẽ cháy cùng cô.',
+        'Thám tử là người duy nhất thật sự biết tội của cô, vậy sao lại phản bội cô? Cô đã trả một cái giá quá đắt, và giờ tới lượt Thám tử trả. Bị một con kiến giẫm lên thì thấy thế nào? Lũ quái vật trong chiếc hộp đã được định sẵn là phải cháy, và Thám tử sẽ cháy cùng cô.',
         'Trận đấu dời lên một bệ đúc giữa biển kim loại nóng chảy. Ngọn lửa đã lấy đi của cô rất nhiều, Ashley nói, nhưng thứ thật sự hủy hoại cô là lòng tham của con người, và cô hẹn gặp Thám tử dưới địa ngục. Đến khi đã kiệt sức, cô vẫn gượng. Cô chưa được ngã, vì còn phải giết từng kẻ một.',
         'Munin bước tới ôm lấy cô, mặc cho lửa vẫn cháy trên người Ashley.',
         '– Ashley, đủ rồi. Em không cần một mình gánh cả thế giới. Phần còn lại, để chị lo.',
@@ -708,7 +709,7 @@ export const cases = [
         '– Thằng ngu vô dụng – gã kia rít lên.',
         'Khinh khí cầu rơi, Munin nói tiếp, mọi chứng cứ bị hủy, đến các gia tộc hoàng gia cũng bó tay, vậy mà Vorch, người không hề có mặt, lại biết hết. Chỉ có thể là hắn quen kẻ đứng sau, và có lẽ chính kẻ chủ mưu ấy là chỗ dựa của hắn. Trước khi lên tàu, cô đã gom đủ chứng cứ ở ngân hàng và ở xưởng. Vorch sắp bị bắt, nên đừng mơ hại thêm người thợ nào vì Silverium nữa.',
         'Cô ghép được vài mảnh, hắn bảo, nhưng nhầm bề ngoài với bản chất. Vorch sống hay chết, xưởng đóng hay mở, đều chẳng quan trọng, chỉ kẻ ngu mới chăm chăm vào kết quả. Thứ hắn theo đuổi là sự chuyển hóa thật sự, nâng thứ bùn đất phàm trần thành vàng vĩnh cửu, mà thứ quý giá thì phải trả bằng sự hy sinh của nhiều người.',
-        'Tiêm Silverium vào, phần lớn chỉ một tuần là kiệt sức mà chết. Nhưng Ashley thì khác. Giữa sức nóng, tuyệt vọng và vật lộn ấy, cô đã làm được điều gần như không thể, làm chủ hoàn toàn món quà của Silverium. Hắn còn phải cảm ơn Munin, vì chính sự phản bội và nỗi đau cô gây ra đã giúp Ashley lột bỏ lớp vỏ phàm trần, chạm tới ngưỡng bất tử, như cô Lọ Lem lấm lem tro bụi hóa thành nàng công chúa lộng lẫy. Với hắn, đó là sự hiển lộ thiêng liêng của chân lý và thuần khiết, là tấm gương phản chiếu chính bản chất của hắn.',
+        'Tiêm Silverium vào, phần lớn chỉ một tuần là kiệt sức mà chết. Nhưng Ashley thì khác. Giữa sức nóng, tuyệt vọng và vật lộn ấy, cô đã làm được điều gần như không thể, làm chủ hoàn toàn món quà của Silverium. Hắn còn phải cảm ơn Munin, vì chính sự phản bội và nỗi đau cô gây ra đã giúp Ashley lột bỏ lớp vỏ phàm trần, chạm tới ngưỡng bất tử, như cô Lọ Lem lấm lem tro bụi hóa thành nàng công chúa lộng lẫy. Với hắn, đó là chân lý và sự thuần khiết hiện hình, thiêng liêng và cao cả, là tấm gương soi chính bản chất của hắn.',
         'Munin gạt phăng cả cổ tích lẫn bất tử. Với cô, hắn chỉ là một kẻ điên. Hắn cười, bảo hãy nhớ lấy giữa cơn kinh hoàng. Hắn là Paraffin, Kẻ Thuần khiết vĩ đại và bất tử.',
         '– Tới mà đón cái chết.'
       ] },
@@ -721,7 +722,7 @@ export const cases = [
         'Không gì thật sự bị hủy diệt, Paraffin gào lên, chỉ kẻ ngu mới nhầm sự biến đổi với cái chết và mục rữa, rồi gọi những đứa con bằng bạc lỏng của hắn trở về. Munin nhận ra sức hắn đang yếu đi.',
         '– Bọn Thuần khiết đều điên cả thế này à?',
         '– Chúng là những con quái vật bị sự bất tử làm cho phát điên – Hugin đáp.',
-        'Paraffin mất quá nhiều tinh chất, thét lên đau đớn, nhưng vẫn không chết. Không có cách nào giết được thứ này, trừ phi…',
+        'Paraffin mất quá nhiều chất cô đặc trong người, thét lên đau đớn, nhưng vẫn không chết. Không có cách nào giết được thứ này, trừ phi…',
         'Trừ phi lấy lửa trị lửa.',
         'Hai chị em lấy đà cho nhau, lao thẳng vào Paraffin giữa những xúc tu bạc đang quất tới. Một lõi Reactor đỏ rực kẹt lại giữa vòng bạc lỏng ấy, bùng cháy, và tất cả nổ tung.'
       ] }
@@ -729,7 +730,7 @@ export const cases = [
     clues: [
       { k: 'rich', vn: 'Kết quả điều tra người giàu có', en: 'Results of the Investigation Into the Rich Man', d: 'Người trong ảnh là Daniel Boulden, một nhà đầu tư chủ chốt của Ngân hàng Hoàng gia. Ông ta định đổ cho Siêu trộm để lấy kho đồng bạc cổ của ngân hàng, và bị Munin bắt quả tang. Boulden thân thiết với Vorch, một giám đốc của UVW; mối quan hệ ấy cần được xem xét.' },
       { k: 'doctor', vn: 'Kết quả điều tra vị bác sĩ', en: 'Results of the Investigation Into the Doctor', d: 'Người trong ảnh là bác sĩ Romme của bệnh viện tư Skea. Khi Munin tìm thấy, ông đang bị sát thủ truy đuổi. Cô không cứu được ông, nhưng biết trước khi chết, ông đã nhiều lần tới UVW khám sức khỏe. Khó mà là trùng hợp.' },
-      { k: 'man', vn: 'Kết quả điều tra người đàn ông bí ẩn', en: 'Results of the Investigation Into the Mysterious Man', d: 'Người trong ảnh là vị thám tử đang lên. Ông ta là con dao thuê của UVW, săn những nữ công nhân “đi lạc”, cho tới khi một người trong số họ trở lưỡi dao về phía ông rồi bỏ trốn. Muốn tìm sự thật, phải bắt đầu từ UVW.' },
+      { k: 'man', vn: 'Kết quả điều tra người đàn ông bí ẩn', en: 'Results of the Investigation Into the Mysterious Man', d: 'Người trong ảnh là vị thám tử đang lên. Ông ta là tay sát thủ UVW thuê để săn những nữ công nhân “đi lạc”, cho tới khi một người trong số họ quay lưỡi dao lại đâm ông rồi bỏ trốn. Muốn tìm sự thật, phải bắt đầu từ UVW.' },
       { k: 'allegory', vn: 'Ngụ ngôn bạc bị trộm', en: 'The Allegory of the Stolen Silver', d: 'Hôm phỏng vấn, Ashley đưa ra một câu đố lạ: bạc của một người giàu bị trộm khỏi chiếc két. Giờ mới thấy câu đố ấy là một ngụ ngôn rợn người về những gì đang diễn ra ở UVW. Nối được câu chuyện với hiện thực, những toan tính đen tối của công ty sẽ lộ ra.' },
       { k: 'accounts', vn: 'Sổ sách công ty không khớp', en: 'Discrepancies in the Company Accounts', d: 'Bentham, một cô thư ký của United Mining Industry, cũng đang điều tra UVW. Cô báo cho Munin vài chỗ không khớp trong sổ sách của công ty, và có vẻ ngờ có kẻ biển thủ.' },
       { k: 'high', vn: 'Silverium độ tinh khiết cao', en: 'High-Purity Silverium', d: 'Lẫn trong giấy tờ ở văn phòng Vorch là hồ sơ sản xuất của xưởng. Xưởng dùng Reactor cỡ công nghiệp tinh luyện Silverium tới chín mươi mốt phần trăm, cấp vũ khí mà Hoàng gia nghiêm cấm. Không món hàng dân dụng nào cần tới nồng độ ấy; hẳn có kẻ dùng nó vào việc khác.' },
@@ -747,7 +748,7 @@ export const cases = [
     act: 6, scenes: 'Cảnh I',
     title: 'Bí ẩn bạc bị trộm',
     orig: 'The Stolen Silver Mystery',
-    place: 'Phòng khám của Firtho · văn phòng thám tử · trạm xe ray',
+    place: 'Phòng khám của Firtho · văn phòng thám tử · trạm tàu treo',
     cloth: '#15132a', foil: '#e2ddf6', accent: '#d9a441',
     deck: 'Câu đố Ashley đặt ra hôm phỏng vấn đã có lời giải. Nhưng Munin không muốn câu chuyện kết thúc ở đó.',
     brief: 'Đám cháy dưới lò thiêu đã tắt, Vorch nằm trong phòng giam, bài báo của Grimm làm cả Silvernia sôi sục. Vụ Cinderella tưởng đã khép lại, nhưng Ashley thì vẫn kẹt trong câu đố của chính mình: một con kiến bò ra khỏi chiếc két chỉ để bị đốt thành tro. Trước khi Ashley rời thành phố, Munin muốn viết lại cái kết ấy.',
@@ -797,7 +798,7 @@ export const cases = [
         '– Vậy thì cảm ơn.',
         'Cậu chưa vứt cây bút đi đâu. Nhưng từ nay không phải vì danh tiếng hay để bán báo, mà để phanh phui sự thật, rọi sáng những góc tối nơi phép màu không bao giờ xảy ra. Munin bảo sẽ chờ đọc những dòng tít ấy.',
         'Còn chuyện gì đã xảy ra sau khi tàu đâm, vì sao lại nổ? Munin không thể để ai biết về em trai mình, mà mạng lưới của bọn Thuần khiết còn quá rối, chưa phải lúc công khai. Cô chỉ kể rằng tàu đâm, họ rơi xuống lò thiêu ngầm nơi Vorch xử lý xác công nhân, đúng lúc bọn chúng định hủy chứng cứ. Giữa làn đạn, có lẽ một viên trúng cỗ Reactor, gây nổ dây chuyền làm sập cả nơi ấy.',
-        '– Có thế thôi à? Sao Thám tử lúc nào cũng keo kiệt thông tin vậy?',
+        '– Có thế thôi à? Sao Thám tử lúc nào cũng kiệm lời thế?',
         'Bài báo dừng ở đó, nhưng cậu biết câu chuyện không chỉ có vậy. Cậu sẽ đào tiếp, rồi sẽ có ngày cậu biết những gì Munin biết, và vượt qua cô. Pixy chạy theo cậu về tòa báo, nhắc cậu còn hứa trả công, nhưng trước khi đi vẫn ngoái lại bảo Thám tử vẫn là người hùng như xưa, chưa bao giờ dừng lại.'
       ] },
       { h: 'Ở Sở Cảnh sát', p: [
@@ -806,7 +807,7 @@ export const cases = [
         'Nhưng UMI cũng không ngồi chờ công lý. Họ đã thuê luật sư, định đổ hết cho bác sĩ Romme. Ông tham tiền, tiêm cho công nhân, giết họ, rồi liên lạc với Daniel Boulden để chở xác tới lò thiêu, còn Vorch chỉ lơ là trách nhiệm giám đốc xưởng chứ không biết gì. Đổ được tội cho một người đã chết thì còn cứu vãn được danh tiếng. UMI và Vorch đang xin tại ngoại, và Lorin sợ nếu được, ông ta sẽ bị đưa ra khỏi Silvernia ngay khi có dịp.',
         '– Ta biết bọn chúng đã làm gì, làm thế nào – ông nói. – Chỉ thiếu chứng cứ.',
         'Romme và Evan King đã chết, Daniel Boulden không biết chi tiết, lò thiêu đã thành đống đổ nát, còn ở xưởng thì mọi dấu vết của Vorch đều đã bị xóa. Chỉ còn những công nhân biết Vorch đã làm gì, mà ai được hỏi cũng từ chối ra tòa. Điều tra ra mới biết họ đều đã bị “thăm hỏi”. Có người tới dọa nạt, đưa tiền bịt miệng, hỏi rằng đằng nào cũng sắp chết, không muốn để lại chút gì cho gia đình sao?',
-        'Vì thế Lorin mới mời Firtho. Chỉ cần chữa được cho họ, họ sẽ chịu nói. Firtho bảo trong người họ có Silverium, không chữa ngay thì nhiều khả năng sẽ chết. Nhưng thuốc ổn định có thể kìm sự ăn mòn của nó, đổi công thức một chút, có lẽ sẽ giảm được độc tính. Đó là hy vọng duy nhất lúc này, <span class="clue" data-clue="firtho">phương thuốc của Firtho</span>.',
+        'Vì thế Lorin mới mời Firtho. Chỉ cần chữa được cho họ, họ sẽ chịu nói. Firtho bảo trong người họ có Silverium, không chữa ngay thì nhiều khả năng sẽ chết. Nhưng thuốc ổn định có thể kìm không cho nó ăn mòn cơ thể, đổi công thức một chút, có lẽ sẽ giảm được độc tính. Đó là hy vọng duy nhất lúc này, <span class="clue" data-clue="firtho">phương thuốc của Firtho</span>.',
         'Bệnh nhân nào có cô làm bác sĩ cũng là may mắn, Munin nói. Firtho gạt đi. Không có gì chắc chắn trăm phần trăm, cô chỉ có thể thử, mà thời gian thì không còn, nên cô phải về chỉnh công thức ngay.',
         'Firtho đi rồi, Lorin bảo cô ấy không nói ra, nhưng lo cho những người thợ chẳng kém ai. Ông cảm ơn Munin đã giúp vụ Cinderella. Đó không phải công của mình cô, Munin đáp, vì chính Ashley đã dẫn cô tới sự thật, từng bước một. Nhắc tới Ashley, Lorin vẫn áy náy chuyện bắt cô thử giày, khi ông suýt còng tay cô đưa về đồn. Giá tìm được cô lúc này thì tốt, vì cô là nhân chứng quan trọng. Chỉ tiếc là Rex…',
         'Ông chưa nói hết thì Giám sát Rex bước vào. Rex vốn không ưa người ngoài nhúng tay vào việc của cảnh sát, nhưng ở vụ Cinderella, Thám tử có vẻ đã giúp được đôi chút, nên các lần can thiệp trước đây của cô sẽ được bỏ qua. Còn cô trợ lý Ashley, dù là nạn nhân trong vụ xưởng, vẫn là nghi phạm trong vụ giết Evan King. Biết cô ta ở đâu thì báo ngay.',
@@ -884,12 +885,12 @@ export const cases = [
         { q: 'Vậy bạc đã bị trộm bằng cách nào?', uses: ['ants'],
           p: [
             'Kiến ăn bạc. Chúng bò qua khe cửa, tiết axit hòa tan bạc rồi nuốt vào. Khi chúng rời khỏi két, người ta đốt chúng để lấy lại bạc từ đống xác cháy đen. Đó là lời giải của câu đố, cũng là một ngụ ngôn tàn nhẫn về vụ Cinderella, về những năm tháng cay đắng Ashley đã sống qua.',
-            'Ashley khóa chặt lòng mình để sự tàn nhẫn của người khác không chạm tới được nữa. Nhưng Munin không chịu cúi đầu trước một thế giới lạnh lùng, vô cảm. Vì họ, vì cô ấy, cô sẽ nắm lấy cái kết cổ tích đang trôi đi ngay ngoài tầm tay.'
+            'Ashley khóa chặt lòng mình để sự tàn nhẫn của người khác không chạm tới được nữa. Nhưng Munin không chịu cúi đầu trước một thế giới lạnh lùng, vô cảm. Vì họ, vì cô ấy, cô sẽ giành lấy cho bằng được cái kết cổ tích đang trôi xa khỏi tầm mắt.'
           ] },
         { q: 'Munin không để câu chuyện kết thúc ở đây. Những người bị vùi dưới các trang sách ấy thì sao?', uses: ['lorin', 'grimm', 'firtho'],
           p: [
             'Firtho đang nghiên cứu một phương thuốc giảm độc Silverium, và với tài y thuật của cô, sớm muộn gì những người thợ cũng sẽ được chữa. Grimm đã xé tấm màn che UVW, mà sự thật một khi đã được nhìn thấy thì không giấu đi được nữa. Còn cảnh sát tuy đã nhận diện Ashley trong vụ Evan King, nhưng Munin vẫn nhớ ánh mắt hiểu ý Lorin nhìn cô. Công lý vốn lạnh lùng, nhưng cũng có lúc biết động lòng.',
-            'Vậy thì cái kết của câu chuyện nên là thế này. Gã quản gia mới là thủ phạm thật sự của vụ bạc bị trộm. Có bạn bè giúp sức, đến một con kiến cũng có thể ngậm lấy tự do giữa hai hàm.'
+            'Vậy thì cái kết của câu chuyện nên là thế này. Gã quản gia mới là thủ phạm thật sự của vụ bạc bị trộm. Có bạn bè giúp sức, đến một con kiến nhỏ bé cũng giành được tự do.'
           ] }
       ]
     },
@@ -909,17 +910,17 @@ export const cases = [
         '– Chị đã viết lại nó. Giờ nó có một lời giải mới.',
         'Bí ẩn bạc bị trộm đã được giải. Nhà báo đã đưa sự thật lên mặt báo. Viên chánh thanh tra biết đó không phải lỗi của con kiến, nên để nó lọt qua khe cửa, còn bác sĩ thì đang cứu những con kiến đổ bệnh vì ăn bạc. Một con kiến rời khỏi dinh thự của người giàu. Nó không còn là công cụ của ai nữa. Hôm nay nó bắt đầu lại từ đầu, và từ nay, nó sống cho chính mình.',
         '– Bắt đầu lại sao được? – Ashley hỏi.',
-        'Rachel, Miya đáng được hạnh phúc, vậy mà đã chết để bảo vệ cô. Lẽ nào cô có thể gạt họ đi mà sống vô tư? Đời chẳng bao giờ vô tư, Munin bảo. Lời giải mới không làm vơi đi nỗi day dứt và đau đớn của cô, vì đó là thập giá cô phải mang, cái giá của người sống sót. Con đường cô chọn là con đường khó nhất, mang trên lưng hy vọng của những người đã khuất, lưu lạc, không tên, không nơi gọi là nhà. Nhưng đó là cuộc chiến cô đã chọn.',
+        'Rachel, Miya đáng được hạnh phúc, vậy mà đã chết để bảo vệ cô. Lẽ nào cô có thể gạt họ đi mà sống vô tư? Đời chẳng bao giờ vô tư, Munin bảo. Lời giải mới không làm vơi đi nỗi day dứt và đau đớn của cô, vì đó là gánh nặng cô phải mang, cái giá của người sống sót. Con đường cô chọn là con đường khó nhất, mang trên lưng hy vọng của những người đã khuất, lưu lạc, không tên, không nơi gọi là nhà. Nhưng đó là cuộc chiến cô đã chọn.',
         '– Em nên làm gì đây?',
         '– Em đã biết câu trả lời rồi.'
       ] },
       { h: 'Những người tới tiễn', p: [
         'Alf chạy vào báo có người tới gặp Ashley, chính Alf đã bảo họ tới. Alf còn làm bánh mì, lần này không bỏ muối, đã nếm thử rồi, ngọt lắm. Firtho đưa cô thuốc trung hòa độc Silverium, dặn băng không được quấn lâu kẻo nhiễm trùng, phải thay thường xuyên. Lorin chuyển lời rằng Giám sát Rex không tới được, nhưng mong cô bảo trọng.',
-        'Rồi có tiếng gọi mọi người đứng vào chụp chung một tấm, và Ashley cảm ơn họ, cảm ơn rất nhiều. Đã đến giờ đi, chậm nữa là lỡ chuyến xe ray.'
+        'Rồi có tiếng gọi mọi người đứng vào chụp chung một tấm, và Ashley cảm ơn họ, cảm ơn rất nhiều. Đã đến giờ đi, chậm nữa là lỡ chuyến tàu treo.'
       ] },
-      { h: 'Trạm xe ray', p: [
-        'Trên đường ra trạm, Munin dặn lại lộ trình một lần nữa. Ashley sẽ đi xe ray lên phía bắc, trước rạng sáng tới ga cuối của tàu hàng ở Thượng Flocculent, đổi sang tàu đi về phía đông, ban đêm họ không soát vé, rồi xuống ở bến cảng Hạ Flocculent, nơi Munin đã thu xếp sẵn một chuyến phà đưa cô ra khỏi Silvernia. Xe ray, tàu hỏa, phà, ba chặng đường khác nhau, ai muốn bám theo cũng chẳng dễ. Cô còn đánh dấu lộ trình trên bản đồ, kèm mấy phương án dự phòng. Ra khỏi thành phố là Ashley phải tự lo cho mình, mà đường thì còn dài và khó mà bằng phẳng.',
-        'Khi xe sắp tới, Ashley gọi cô lại.',
+      { h: 'Trạm tàu treo', p: [
+        'Trên đường ra trạm, Munin dặn lại lộ trình một lần nữa. Ashley sẽ đi tàu treo lên phía bắc, trước rạng sáng tới ga cuối của tàu hàng ở Thượng Flocculent, đổi sang tàu đi về phía đông, ban đêm họ không soát vé, rồi xuống ở bến cảng Hạ Flocculent, nơi Munin đã thu xếp sẵn một chuyến phà đưa cô ra khỏi Silvernia. Tàu treo, tàu hỏa, phà, ba chặng đường khác nhau, ai muốn bám theo cũng chẳng dễ. Cô còn đánh dấu lộ trình trên bản đồ, kèm mấy phương án dự phòng. Ra khỏi thành phố là Ashley phải tự lo cho mình, mà đường thì còn dài và khó mà bằng phẳng.',
+        'Khi tàu sắp tới, Ashley gọi cô lại.',
         '– Em thật sự, thật sự rất thích cùng chị phá án.',
         'Phá vụ này cùng Munin là lần đầu cô thấy muốn ở lại, không muốn rời bỏ thế giới này, không muốn chết, cũng không muốn mãi đuổi theo báo thù. Cô không biết đó là tình yêu, hay chỉ là người sắp chết đuối bám lấy thứ duy nhất giữ mình nổi. Hồi ở xưởng, Rachel và Miya vẫn bảo ai đưa được họ ra khỏi chốn ấy sẽ là hoàng tử của họ. Nhưng Ashley không chắc, vì biết ơn không phải là yêu.',
         'Cô muốn chứng minh cảm giác này hơn cả lòng biết ơn vì được cứu, rằng đó là một sợi dây giữa hai người ngang hàng, dù cô ở đâu, là ai. Vì thế cô phải đi. Đợi tới khi cô học được cách tự tin đứng bên cạnh Munin, khi cô có thể đứng thẳng mà nói chắc chắn rằng…',
@@ -927,11 +928,11 @@ export const cases = [
         'Khi xe qua, Ashley đã quay lưng đi. Munin đứng sững, mắt mở to.',
         '– Ashley, chị…',
         'Từ trên bậc thềm nhà ga, Ashley ngoái lại, hứa một ngày nào đó sẽ quay về.',
-        'Munin chần chừ một thoáng rồi chạy theo. Cô ra tới sân ga thì Ashley đã bước lên chiếc xe ray treo màu đỏ, mỉm cười nhìn cô qua khung cửa. Xe chuyển bánh. Munin đặt tay lên lan can nhìn theo, khẽ dặn cô bảo trọng, cho tới khi đường ray chỉ còn trống trơn giữa trời chiều.'
+        'Munin chần chừ một thoáng rồi chạy theo. Cô ra tới sân ga thì Ashley đã bước lên chiếc tàu treo màu đỏ, mỉm cười nhìn cô qua khung cửa. Tàu chuyển bánh. Munin đặt tay lên lan can nhìn theo, khẽ dặn cô bảo trọng, cho tới khi đường ray chỉ còn trống trơn giữa trời chiều.'
       ] },
       { h: 'Thư của Ashley', p: [
         'Vài ngày sau, có một lá thư gửi “Thám tử thân mến”. Ashley viết rằng vụ Cinderella đã khép lại, và cô không còn bị cảnh sát truy nã. Cô không ngờ ngài Giám sát lại khoan dung đến thế, nên đoán chính Munin và Chánh thanh tra Lorin đã thuyết phục được ông. Dù vậy, khi mọi chuyện đã yên, cô định ra đầu thú để nhận hình phạt mình đáng chịu.',
-        'Cô đoán Alf đã thành trợ lý mới của Munin. Chắc chữ Alf vẫn rối như canh hẹ, nhưng cô nghĩ Alf sẽ làm tốt, và nếu Alf có viết tên cô, xin Munin nhìn kỹ giùm cô một chút.',
+        'Cô đoán Alf đã thành trợ lý mới của Munin. Chắc chữ Alf vẫn như gà bới, nhưng cô nghĩ Alf sẽ làm tốt, và nếu Alf có viết tên cô, xin Munin nhìn kỹ giùm cô một chút.',
         'Cô cũng nghe tin bác sĩ Firtho đã tìm ra cách chữa nhiễm độc Silverium. Firtho hẳn sẽ lại bảo chẳng gì chắc chắn trăm phần trăm, chỉ có thể thử. Nhưng Ashley tin cô ấy sẽ thử mãi cho tới khi mọi người đều được về nhà bình an, nên nhờ Munin cảm ơn cô ấy giùm.',
         'Còn nhờ bài báo của Grimm, UMI chịu sức ép dư luận chưa từng có, và một nữ công nhân đã được đề bạt làm trưởng bộ phận sản xuất. Ashley mong xưởng đã hoạt động trở lại, và sau ngần ấy nỗ lực, những người thợ cuối cùng cũng có một tương lai tốt hơn.',
         'Nhưng điều cô thật sự muốn nói là cô vẫn ổn. Cô chưa quên những gì Munin đã dạy, và sẽ không bao giờ quên, nên cô sẽ cố hết sức cho tới ngày hai người gặp lại. Cuối thư, cô chỉ ký một chữ: Ashley.'
@@ -950,7 +951,7 @@ export const cases = [
       { k: 'coins', vn: 'Đồng bạc', en: 'Silver Coins', d: 'Những đồng bạc nhắc tới trong “Bí ẩn bạc bị trộm”. Có thể là một đầu mối để bắt đầu.' },
       { k: 'ants', vn: 'Những con kiến bị hiến tế', en: 'Sacrificial Ants', d: 'Kiến ăn bạc, bị đốt khi rời khỏi két để lấy lại bạc từ xác cháy của chúng. Đó cũng là một ngụ ngôn tàn nhẫn về vụ Cinderella, về những năm tháng cay đắng Ashley đã sống qua.' },
       { k: 'lorin', vn: 'Sự che chở của Lorin', en: 'Lorin\'s Protection', d: 'Là nghi phạm trong vụ cái chết của vị thám tử đang lên, Ashley giờ đã bị để mắt. Munin vẫn nhớ ánh mắt hiểu ý Lorin nhìn cô. Công lý vốn lạnh lùng, nhưng cũng có lúc biết động lòng; có lẽ Lorin sẽ có cách.' },
-      { k: 'grimm', vn: 'Bài báo của Grimm', en: 'Grimm\'s Report', d: 'Grimm đã xé tấm màn che UVW, phơi bày chuyện bóc lột công nhân có hệ thống và đường dây buôn lậu Silverium. Ngòi bút của cậu là chiếc chìa mở khóa sự thờ ơ của công chúng. Trước cơn phẫn nộ của dân chúng, Vorch buộc phải đối mặt công lý.' },
+      { k: 'grimm', vn: 'Bài báo của Grimm', en: 'Grimm\'s Report', d: 'Grimm đã xé tấm màn che UVW, phơi bày chuyện bóc lột công nhân có hệ thống và đường dây buôn lậu Silverium. Chính ngòi bút của cậu đã lay động một công chúng vốn thờ ơ. Trước cơn phẫn nộ của dân chúng, Vorch buộc phải đối mặt công lý.' },
       { k: 'firtho', vn: 'Phương thuốc của Firtho', en: 'Firtho\'s Remedy', d: 'Firtho đang tìm một phương thuốc làm giảm nồng độ Silverium trong cơ thể. Tài y thuật của cô là ngọn đèn soi vào những vùng khoa học còn mù mờ. Cô đã làm dịu nỗi đau của những người thợ, nhưng chặng đường tới phương thuốc thật sự thì cô vẫn phải đi một mình.' }
     ]
   },
@@ -1725,7 +1726,7 @@ export const cases = [
         'Cái tên ấy lại hiện ra ở con phố chính, trên <span class="clue" data-clue="ad">một tờ quảng cáo</span> in rẻ tiền dán vào cây cột đá dưới vòm cổng. Nó hứa hẹn những cái đuôi mềm như nhung và những đôi tai run run chờ được vuốt ve, một khoái cảm vượt xa mọi trải nghiệm của con người. Chỉ cần uống Botilin. Đuôi với tai…? Thôi thì mỗi người một sở thích.',
         'Phía bắc, cạnh hòm thư đỏ, một người đàn ông giật thót khi cô tới gần. Anh ta yếu lắm, dọa thêm lần nữa là anh ta đi đời. Vốn là thợ điện, anh ta nhìn cô rồi bảo người khỏe như cô thì cần gì tới thứ đó, trừ phi đang giấu bệnh.',
         '– Nếu nó đặc biệt đến thế thì anh kể thêm cho tôi nghe đi – Thám tử nói.',
-        'Anh ta thì thào. Gần Meadow có bán <span class="clue" data-clue="north">một thứ đồ uống đặc biệt</span>. Chỉ một ngụm là tay chân to như khúc gỗ, chạy nhanh hơn, mũi cũng thính hơn. Với người ốm yếu như anh ta, nghe chẳng khác gì giấc mơ thành sự thật.',
+        'Anh ta thì thào. Gần Meadow có bán <span class="clue" data-clue="north">một thứ đồ uống đặc biệt</span>. Chỉ một ngụm là bắp thịt cuồn cuộn, chạy nhanh hơn, mũi cũng thính hơn. Với người ốm yếu như anh ta, nghe chẳng khác gì giấc mơ thành sự thật.',
         'Còn với Thám tử, những điều ấy nghe giống một con thú hơn là một con người.'
       ] },
       { h: 'Lá thư của Faen', p: [
@@ -1789,7 +1790,7 @@ export const cases = [
       line: 'Vuốt sắc, đuôi xù, những hiểm họa kỳ quái thỉnh thoảng lại trồi lên trên phố và trong hẻm tối. Vết máu được lặng lẽ lau sạch, mọi thứ lại yên. Chỉ là tạm thời.',
       p: [
         'Botilin là máu người sói khoác lốt một thứ đồ uống, để dụ con người tự nguyện uống vào. Một cậu bé muốn mẹ vui, một người thợ điện muốn khỏe lên. Chẳng ai trong số họ biết mình đang nuốt thứ sẽ kích hoạt một cuộc biến đổi ghê rợn.',
-        'Với kẻ người sói cực đoan đứng sau tất cả, đây là một nước đi hiệu quả đến lạnh người. Biến con người thành ma chó săn không chỉ loại bỏ được kẻ yếu, mà còn là bước đầu để xóa sổ cả loài người.'
+        'Với gã người sói cực đoan đứng sau tất cả, đây là một nước đi hiệu quả đến lạnh người. Biến con người thành ma chó săn không chỉ loại bỏ được kẻ yếu, mà còn là bước đầu để xóa sổ cả loài người.'
       ] },
     clues: [
       { k: 'encounter', vn: 'Cuộc chạm trán của Thám tử', en: 'Detective\'s Encounter', d: 'Trong lúc lo vụ con chó bị đầu độc, Thám tử nghe lời đồn về ma chó săn. Cảnh sát cho biết gần đây khắp Riverside có nhiều vụ ma chó săn tấn công, và có vẻ tất cả chúng từng là người.' },
@@ -1857,7 +1858,7 @@ export const cases = [
       ]
     },
     ending: { h: 'Nụ hôn chí mạng', orig: 'A Fatal Kiss', img: 'paper',
-      line: 'Tờ giấy viết thư tẩm độc chết người, và một cơn khát kích thích không bao giờ thỏa.',
+      line: 'Tờ giấy viết thư tẩm độc chết người, và một niềm ham mê cảm giác mạnh chẳng biết thế nào là đủ.',
       p: [
         'Tờ giấy viết thư, Thám tử nói với viên cảnh sát. Dấu môi trên lá thư gửi người tình chính là đường đưa chất độc lên môi nữ bá tước.',
         'Câu chuyện khớp từng mảnh. Đã từ lâu, Eleanor bí mật thư từ với một người tình tự xưng “ngài Casanova”. Ông quản gia thì coi thể diện quý tộc và danh dự gia tộc hơn hết thảy, làm sao dung thứ nổi chuyện ấy? Ông tẩm độc vào giấy, rồi chờ bà chủ tự đặt môi lên cái chết của mình.',
@@ -1943,7 +1944,7 @@ export const cases = [
           ] }
       ]
     },
-    ending: { h: 'Lời chào màn cuối', orig: 'The Macabre\'s Final Bow', img: 'true',
+    ending: { h: 'Lời chào hạ màn', orig: 'The Macabre\'s Final Bow', img: 'true',
       line: 'Ngoài vai hung thủ và nạn nhân, các quý bà tìm ra một vai còn hấp dẫn hơn.',
       p: [
         'Viên cảnh sát hỏi cô đã tìm ra sự thật chưa. Đã, Thám tử đáp. Catherine chỉ dựng một vụ đầu độc bằng đá lạnh, và nó vô hại. Thứ thật sự hạ gục nữ bá tước là lọ thuốc mà Oliver đã động tay vào.',
@@ -2371,7 +2372,7 @@ export const cases = [
       { h: 'Những thứ bị vứt đi', p: [
         'Muốn hiểu một người, đôi khi xem rác của họ còn nhanh hơn hỏi chuyện. Trong đống rác bên dãy nhà liền kề có cốc cà phê hình trụ và hộp kem, hẳn là của ông khách. Cốc khắc rõ vạch đo thể tích. Hai cốc cạn sạch, cốc thứ ba <span class="clue" data-clue="leftover">còn đúng một phần ba</span>.',
         'Hai hộp kem cũng hết nhẵn. Nhưng dưới đáy, lẫn trong phần kem chảy, còn <span class="clue" data-clue="stains">mấy vệt nước nâu</span> ngửi ra mùi cà phê.',
-        'Và ông còn vứt cả đống giẻ với vải bố vụn, mảnh nào cũng dính <span class="clue" data-clue="rubbish">những vệt xanh thẫm</span>. Thoạt nhìn thì tưởng thuốc nhuộm. Thám tử đưa lên mũi, và mùi nó lại ngọt.'
+        'Và ông còn vứt cả đống giẻ với vải bố vụn, mảnh nào cũng dính <span class="clue" data-clue="rubbish">những vệt xanh lục thẫm</span>. Thoạt nhìn thì tưởng thuốc nhuộm. Thám tử đưa lên mũi, và mùi nó lại ngọt.'
       ] }
     ],
     deduction: {
@@ -2394,7 +2395,7 @@ export const cases = [
           ] },
         { q: 'Cà phê được dùng vào việc gì?', uses: ['stains', 'rubbish'],
           p: [
-            'Trong hộp kem còn vết cà phê, vậy ông đã đổ thẳng espresso vào kem. Màu xanh lục của kem pha với màu nâu của cà phê thành thứ nước xanh thẫm, đúng màu trên giẻ và vải bố.',
+            'Trong hộp kem còn vết cà phê, vậy ông đã đổ thẳng espresso vào kem. Màu xanh lục của kem pha với màu nâu của cà phê thành thứ nước xanh lục thẫm, đúng màu trên giẻ và vải bố.',
             'Ông pha không phải để ăn, mà để vẽ. Nhưng màu vẽ thì mua ở đâu cũng có, sao phải nhọc công đến thế?'
           ] },
         { q: 'Sao không dùng màu vẽ bình thường?', uses: ['son'],
@@ -2404,7 +2405,7 @@ export const cases = [
           ] },
         { q: 'Vì sao ông nổi giận?', uses: ['angry'],
           p: [
-            'Hai hộp kem với đúng hai cốc và hai phần ba cốc cà phê thì ra sắc xanh rừng mà cậu bé yêu thích. Thêm một muỗng kem, màu sẽ lệch đi.',
+            'Hai hộp kem với đúng hai cốc và hai phần ba cốc cà phê thì ra đúng màu xanh lá rừng mà cậu bé yêu thích. Thêm một muỗng kem, màu sẽ lệch đi.',
             'Với người bán, đó là món quà. Với hai cha con, đó là một bức tranh hỏng.'
           ] }
       ]
@@ -2415,8 +2416,8 @@ export const cases = [
         'Khi Thám tử quay lại, viên cảnh sát và cô bán kem đã chờ sẵn.',
         '– Ông ấy giận vì màu bị hỏng – cô nói.',
         'Cô bán kem ngẩn ra. Kem thì màu nào chẳng có, nhưng để ăn chứ ai để ý màu, mà thêm một phần thì màu kem có đổi đâu!',
-        '– Không phải màu kem. Là màu ông ấy có được khi trộn kem với cà phê. Ông mua về để pha màu xanh thẫm cho con trai vẽ.',
-        'Viên cảnh sát chợt nhớ thằng bé đúng là mê vẽ, anh từng thấy nó ôm giá vẽ đi ngang. Nhưng sao không dùng màu vẽ hẳn hoi? Thám tử nhắc tới tật mút ngón tay. Màu bán ngoài tiệm có thể khiến cậu ngộ độc, còn hai hộp kem với đúng hai cốc và hai phần ba cốc cà phê thì vừa an toàn, vừa ra sắc xanh rừng cậu thích. Họa sĩ nào cũng có bảng màu ưa thích của mình, cậu bé cũng thế. Mà trẻ như cậu lại rất nhạy cảm, màu chỉ lệch một chút cũng đủ làm cậu khó chịu.',
+        '– Không phải màu kem. Là màu ông ấy có được khi trộn kem với cà phê. Ông mua về để pha màu xanh lục thẫm cho con trai vẽ.',
+        'Viên cảnh sát chợt nhớ thằng bé đúng là mê vẽ, anh từng thấy nó ôm giá vẽ đi ngang. Nhưng sao không dùng màu vẽ hẳn hoi? Thám tử nhắc tới tật mút ngón tay. Màu bán ngoài tiệm có thể khiến cậu ngộ độc, còn hai hộp kem với đúng hai cốc và hai phần ba cốc cà phê thì vừa an toàn, vừa ra đúng màu xanh lá rừng cậu thích. Họa sĩ nào cũng có bảng màu ưa thích của mình, cậu bé cũng thế. Mà trẻ như cậu lại rất nhạy cảm, màu chỉ lệch một chút cũng đủ làm cậu khó chịu.',
         'Cô bán kem thở dài. Nuôi một đứa trẻ như thế hẳn vất vả lắm. Từ nay cô sẽ bán cho ông đúng phần, không sai một giọt.',
         'Viên cảnh sát thì nhẹ cả người, vì cuối cùng cũng biết được sự thật.'
       ] },
@@ -2430,7 +2431,7 @@ export const cases = [
       { k: 'espresso', vn: 'Espresso ống đong', en: 'Cylinder Espressos', d: 'Ba cốc Cylinder Espresso bằng một bình Flask Drip Coffee cả về lượng lẫn vị. Bình kia rẻ hơn, mang đi cũng dễ hơn nhiều.' },
       { k: 'leftover', vn: 'Cà phê còn thừa', en: 'Leftover Coffee', d: 'Mấy chiếc cốc cà phê vị khách vừa vứt, khắc rõ vạch đo thể tích. Hai cốc đã cạn sạch, cốc thứ ba còn đúng một phần ba.' },
       { k: 'stains', vn: 'Vết bẩn trong hộp kem', en: 'Stains on the Ice Cream Tub', d: 'Hai hộp kem vị khách vừa vứt, vét sạch, chỉ còn vệt kem tan và chút cà phê dưới đáy mỗi hộp.' },
-      { k: 'rubbish', vn: 'Rác màu xanh thẫm', en: 'Dark Green Rubbish', d: 'Cạnh đống hộp, ông còn vứt mấy mảnh giẻ và vụn vải bố, dính những vệt xanh thẫm và thoảng mùi ngọt rõ rệt.' },
+      { k: 'rubbish', vn: 'Rác dính màu xanh lục', en: 'Dark Green Rubbish', d: 'Cạnh đống hộp, ông còn vứt mấy mảnh giẻ và vụn vải bố, dính những vệt xanh lục thẫm và thoảng mùi ngọt rõ rệt.' },
       { k: 'angry', vn: 'Vị khách nổi giận', en: 'Angry Customer', d: 'Mua cà phê xong, ông luôn mua kem. Có lần người bán ở Gelato & Chill tặng thêm một phần thật đầy, kết quả là ông nổi trận lôi đình.' },
       { k: 'son', vn: 'Con trai vị khách', en: 'Customer\'s Son', d: 'Viên cảnh sát hòa giải giữa vị khách và Gelato & Chill đã nói chuyện với gia đình ông, xác nhận ông có một cậu con trai chậm phát triển, có tật hay mút ngón tay.' }
     ]
@@ -2580,7 +2581,7 @@ export const cases = [
         '– Nghi phạm không được lên tiếng!',
         'Đêm qua ông hẹn Barnet tới đánh cờ. Cô chắc chưa biết ông bất bại chứ? Vâng, nhà vô địch lừng danh thế giới, Barnet mỉa. Vậy mà đêm qua Barnet ăn may thắng liền ba ván. Ba ván! Hẳn hắn chơi gian.',
         '– Bất bại hay không thì tôi chịu. Chứ một nửa thời gian, ông ấy còn chẳng nhớ tới lượt ai.',
-        'Đúng lúc ông Eckhart nghiền ngẫm một nước đi tuyệt diệu, con chồn gian xảo ấy đứng dậy bỏ bàn cờ. Theo ông, chính lúc đó hắn trộm tài liệu! Barnet cãi rằng nước đi ấy hiển nhiên ra đấy mà bạn mình nghĩ lâu tới mức ông tê cả mông, phải đứng dậy đi lại cho đỡ. Vả lại tới hôm nay ông mới nghe nói có “tài liệu mật”, không biết nó tồn tại thì trộm kiểu gì?',
+        'Đúng lúc ông Eckhart nghiền ngẫm một nước đi tuyệt diệu, con cáo già ấy đứng dậy bỏ bàn cờ. Theo ông, chính lúc đó hắn trộm tài liệu! Barnet cãi rằng nước đi ấy hiển nhiên ra đấy mà bạn mình nghĩ lâu tới mức ông tê cả mông, phải đứng dậy đi lại cho đỡ. Vả lại tới hôm nay ông mới nghe nói có “tài liệu mật”, không biết nó tồn tại thì trộm kiểu gì?',
         '– Nói cho ông biết thì còn gì là mật nữa!',
         'Thám tử xin hai ông bình tĩnh. Ít ra cũng có một điều cả hai cùng công nhận: trong lúc ông Eckhart tập trung vào bàn cờ, <span class="clue" data-clue="left">ông Barnet đã đứng dậy</span> đi quanh phòng.',
         'Eckhart nhớ ra thêm rằng sau đó ông đã lục người Barnet từ đầu tới chân mà <span class="clue" data-clue="nodoc">không thấy gì</span>. Cửa sổ không bị cạy, chìa khóa vẫn trong túi áo khoác, nghĩa là không có ai khác vào. Vậy tên gian manh này đã giấu tài liệu ngay trong nhà ông!',
@@ -2642,7 +2643,7 @@ export const cases = [
         '– Cái đó… chắc là tôi cố ý. Để nó trông như giấy cũ bỏ đi, chẳng ai thèm để mắt.',
         'Tiếc rằng mấy trang ghi chép ấy chẳng có giá trị tham khảo, cô nói, ông Barnet có đọc cũng không lợi thêm gì. Nghe tới đó Eckhart nổi giận. Vậy là lỗi của ông hết chứ gì? Cô cũng nghĩ ông ngu ngốc, vô dụng, đồ của mình còn không giữ nổi!',
         '– Không ai có lỗi cả. Chỉ là một hiểu lầm đáng tiếc.',
-        'Câu ấy càng làm ông tủi. Y như con gái ông, đi đâu cũng có người nói với ông là “hiểu lầm đáng tiếc”! Đến cả việc thua con chồn này cũng là lỗi của ông! Người ta xúm lại cười lão già ngốc, huân chương của ông cũng chẳng ai nể. Đưa thuốc cho ông, đầu ông sắp nổ tung rồi!',
+        'Câu ấy càng làm ông tủi. Y như con gái ông, đi đâu cũng có người nói với ông là “hiểu lầm đáng tiếc”! Đến cả việc thua con cáo già này cũng là lỗi của ông! Người ta xúm lại cười lão già ngốc, huân chương của ông cũng chẳng ai nể. Đưa thuốc cho ông, đầu ông sắp nổ tung rồi!',
         '– Đủ rồi – Barnet can. – Thứ ấy đang đầu độc ông đấy. Để tôi pha trà cho.',
         'Ông xin lỗi Thám tử. Tính Eckhart là vậy, lát nữa sẽ nguôi. Rồi ông dúi lọ thuốc cho cô, vứt đi hay giữ làm kỷ niệm tùy ý. Phần thưởng này không giống lắm với những gì cô mong, nhưng cô nhận, vì ông Eckhart nên tránh xa nó thì hơn.',
         '– Đừng bỏ nhiều đường thế! – bên kia Eckhart vẫn la. – Ông định giết tôi à?',
@@ -2685,7 +2686,7 @@ export const cases = [
     place: 'Dayfair Way · North Church Quarter',
     cloth: '#2b3035', foil: '#d9e2ea', accent: '#8fb3cf',
     deck: 'Một căn phòng không có hung khí, một cái xác, và một máy làm lạnh đã qua sử dụng.',
-    brief: 'Một thi thể nằm trong căn phòng chẳng có lấy một món hung khí. Những lối thoát của ông cứ thế mất dần từng cái một… Nhưng rốt cuộc, thứ gì đã giết ông?',
+    brief: 'Một thi thể nằm trong căn phòng chẳng có lấy một món hung khí. Những con đường còn lại của ông cứ thế khép dần từng cái một… Nhưng rốt cuộc, thứ gì đã giết ông?',
     story: [
       { h: 'Hai viên cảnh sát', p: [
         'Trước một ngôi nhà ở Dayfair Way, khu North Church Quarter, hai viên cảnh sát đang cãi nhau. Một người chắc như đinh đóng cột rằng không còn gì phải nghi ngờ. Người kia thận trọng hơn, cho rằng vẫn còn những khả năng chưa loại trừ được. Thấy Thám tử, người tự tin reo lên:',
@@ -2788,7 +2789,7 @@ export const cases = [
   {
     id: 'the-potted-rose',
     code: 2017,
-    title: 'Chậu hồng trà',
+    title: 'Chậu hoa hồng',
     orig: 'The Potted Rose',
     chain: 'Vụ lẻ',
     place: 'Felix · Phố Morgue',
@@ -2810,7 +2811,7 @@ export const cases = [
       ] },
       { h: 'Đất, cát và sỏi', p: [
         'Quanh những mảnh chậu, trên nền sân là <span class="clue" data-clue="markings">đất, cát mịn và sỏi</span>. Và một bông hoa.',
-        'Cô con gái nhận ra nó. Cách đây ít lâu cha cô mua một cây hồng trà ở phiên đấu giá, chắc là cây này. Đó là <span class="clue" data-clue="rose">giống hiếm, đắt tiền và rất khó chiều</span>, ngày nào ông cũng phải chăm. Đất phải trộn đúng lượng xơ dừa, lá thông và than bùn, tuyệt đối không có cát, lại phải che gió, che mưa, tránh nắng gắt chiếu thẳng. Rơi thế này thì cây không sống nổi. Cha cô mà biết sẽ đau lòng lắm.',
+        'Cô con gái nhận ra nó. Cách đây ít lâu cha cô mua một cây hoa hồng trà ở phiên đấu giá, chắc là cây này. Đó là <span class="clue" data-clue="rose">giống hiếm, đắt tiền và rất khó chiều</span>, ngày nào ông cũng phải chăm. Đất phải trộn đúng lượng xơ dừa, lá thông và than bùn, tuyệt đối không có cát, lại phải che gió, che mưa, tránh nắng gắt chiếu thẳng. Rơi thế này thì cây không sống nổi. Cha cô mà biết sẽ đau lòng lắm.',
         'Tuyệt đối không có cát. Thám tử nhìn xuống nền sân, rồi hỏi tiếp về cái cửa sổ.',
         'Phòng ngủ của cô con gái cũng ở lầu một, nhưng ô cửa ngay phía trên kia là của phòng làm việc của cha. Chậu hoa vốn để ở đâu, ai dời nó và dời lúc nào thì cô không chắc. Cha cô mê hoa, trong nhà chỗ nào cũng có, ông lại hay đổi chỗ. Dạo này cô ốm, hiếm khi ra khỏi phòng. Sáng nay ăn xong cô về phòng ngay, tới khi viên cảnh sát báo tin mới biết chuyện.',
         'Người con trai thì chỉ muốn cho xong. Cha anh ta ra sân từ mấy tiếng trước. Ông thích hóng gió ngoài đó, <span class="clue" data-clue="routine">hôm nào đẹp trời</span> như hôm nay thì ngủ một giấc ngoài nắng.',
@@ -2831,12 +2832,12 @@ export const cases = [
       steps: [
         { q: 'Ông Harold bị thương ra sao?', uses: ['routine', 'trauma'],
           p: [
-            'Ngày nào ông Harold cũng tới cùng một chỗ để hóng gió. Đang thư thả ở đó, ông bị một vật cứng đánh vào sau đầu. Khi người ta tìm thấy ông, quanh ông là chậu hoa vỡ và cây hồng trà.',
+            'Ngày nào ông Harold cũng tới cùng một chỗ để hóng gió. Đang thư thả ở đó, ông bị một vật cứng đánh vào sau đầu. Khi người ta tìm thấy ông, quanh ông là chậu hoa vỡ và cây hoa hồng.',
             'Tai nạn chăng? Muốn biết thì phải hỏi chính cây hồng.'
           ] },
         { q: 'Manh mối nào không khớp?', uses: ['markings', 'rose'],
           p: [
-            'Hồng trà không chịu được cát, mà trên nền sân lại lẫn cả cát và sỏi. Một người ngày nào cũng chăm nó như ông Harold không đời nào bỏ hai thứ ấy vào chậu.',
+            'Giống hồng này không chịu được cát, mà trên nền sân lại lẫn cả cát và sỏi. Một người ngày nào cũng chăm nó như ông Harold không đời nào bỏ hai thứ ấy vào chậu.',
             'Vậy chúng tới đây bằng đường khác.'
           ] },
         { q: 'Cát và sỏi từ đâu ra?', uses: ['newspaper'],
@@ -2847,7 +2848,7 @@ export const cases = [
       ]
     },
     ending: { h: 'Một nắm cát', orig: 'A Handful of Sand', img: 'true',
-      line: 'Hạt mầm oán hận vùi sâu trong đất, âm thầm bén rễ trong bóng tối. Cuối cùng, đóa hồng trà cũng đã nở.',
+      line: 'Hạt mầm oán hận vùi sâu trong đất, âm thầm bén rễ trong bóng tối. Cuối cùng, đóa hồng cũng đã nở.',
       p: [
         'Ông Harold không chịu cho con trai vay vốn mở cửa hàng, mà lại bỏ cả một khoản lớn ở phiên đấu giá để mua một cây hồng. Người con nuốt không trôi chuyện ấy.',
         'Anh ta biết những hôm đẹp trời cha mình ngủ ở đâu. Đợi ông ngủ say, anh ta đánh vào sau đầu ông bằng gói giấy báo nhồi sỏi và cát, rồi bê một chậu cây trong nhà ra, đập vỡ ngay dưới cửa sổ. Trông như một chậu hoa rơi từ trên cao trúng người.',
@@ -2871,7 +2872,7 @@ export const cases = [
       ] }
     ],
     alt: { h: 'Tai họa từ chậu hoa', orig: 'Flowerpot Misfortune', img: 'alt', p: [
-      'Nếu chọn <span class="clue">Chậu hoa ngay dưới bệ cửa sổ</span> và <span class="clue">Hồng trà khó chiều</span>, nghi ngờ sẽ đi lên lầu. Bệ cửa sổ phơi ra nắng gió, mà ông Harold thì cưng bông hoa ấy, không đời nào ông đặt nó ở đó. Vậy có người cố tình đặt nó lên để dựng một vụ tai nạn, và lúc ấy người duy nhất có thể tới bên cửa sổ là con gái ông.',
+      'Nếu chọn <span class="clue">Chậu hoa ngay dưới bệ cửa sổ</span> và <span class="clue">Cây hồng khó chiều</span>, nghi ngờ sẽ đi lên lầu. Bệ cửa sổ phơi ra nắng gió, mà ông Harold thì cưng bông hoa ấy, không đời nào ông đặt nó ở đó. Vậy có người cố tình đặt nó lên để dựng một vụ tai nạn, và lúc ấy người duy nhất có thể tới bên cửa sổ là con gái ông.',
       '– Tôi có làm gì đâu! – cô con gái kêu lên.',
       'Đừng chối nữa, Thám tử nói, rồi bảo viên cảnh sát đưa cô ấy đi. Nhưng anh thắc mắc. Cô con gái đang ốm, phải nằm nghỉ, trông yếu lắm.',
       '– Cô thật sự tin cô ấy đủ sức bê một chậu hoa nặng như thế rồi thả cho trúng đến vậy sao?',
@@ -2882,7 +2883,7 @@ export const cases = [
       { k: 'routine', vn: 'Thói quen mỗi ngày', en: 'Established Routine', d: 'Ngày nào ông Harold cũng tự lăn xe lăn xuống tầng dưới hóng gió, thỉnh thoảng lại ngủ gật một lúc.' },
       { k: 'trauma', vn: 'Chấn thương sau đầu', en: 'Blunt Force Trauma to the Back of the Head', d: 'Ông Harold bị một cú đánh mạnh vào sau gáy, bị thương nặng, đang nguy kịch và hôn mê.' },
       { k: 'windowsill', vn: 'Chậu hoa ngay dưới bệ cửa sổ', en: 'Flowerpot Aligned With the Window Sill', d: 'Chỗ chậu hoa vỡ nằm ngay dưới cửa sổ lầu một. Lúc sự việc xảy ra, trên lầu chỉ có con gái ông Harold.' },
-      { k: 'rose', vn: 'Hồng trà khó chiều', en: 'High-Maintenance Tea Rose', d: 'Hồng trà nổi tiếng khó chiều: cần đất trộn xơ dừa, lá thông và than bùn, tuyệt đối không có cát, cần ánh sáng vừa phải và phải tránh nắng gắt.' },
+      { k: 'rose', vn: 'Cây hồng khó chiều', en: 'High-Maintenance Tea Rose', d: 'Hoa hồng trà nổi tiếng khó chiều: cần đất trộn xơ dừa, lá thông và than bùn, tuyệt đối không có cát, cần ánh sáng vừa phải và phải tránh nắng gắt.' },
       { k: 'markings', vn: 'Dấu vết trên mặt đất', en: 'Markings on the Ground', d: 'Hiện trường bừa bộn: đất, cát mịn và sỏi vương vãi cạnh những mảnh chậu vỡ.' },
       { k: 'newspaper', vn: 'Tờ báo dính cát', en: 'Sand-Covered Newspaper', d: 'Một cục giấy báo ẩm vo tròn thu được từ con trai ông Harold, bám đầy hạt cát mịn.' }
     ]
@@ -2969,8 +2970,8 @@ export const cases = [
     chain: 'Vụ lẻ',
     place: 'Central Toroid · Phố Four Crowns',
     cloth: '#1b1e2a', foil: '#dde2f0', accent: '#7b5fc6',
-    deck: 'Ai cũng thề đã thấy chúng: những sinh vật đến từ ngoài kia, xuyên qua tường, biết hát. Chẳng ai hỏi chúng chui ra từ đâu.',
-    brief: 'Trên phố Four Crowns, chuyện sự sống ngoài hành tinh lại được bàn tán sôi nổi. Nhiều người quả quyết đã tận mắt thấy những sinh vật từ ngoài kia, và lời đồn mỗi ngày một lan rộng. Người ngoài hành tinh có thật, hay chỉ là chuyện bịa? Chỉ có lần theo manh mối mới tìm ra câu trả lời.',
+    deck: 'Ai cũng thề đã thấy chúng: những sinh vật đến từ ngoài vũ trụ, xuyên qua tường, biết hát. Chẳng ai hỏi chúng chui ra từ đâu.',
+    brief: 'Trên phố Four Crowns, chuyện sự sống ngoài hành tinh lại được bàn tán sôi nổi. Nhiều người quả quyết đã tận mắt thấy những sinh vật từ ngoài vũ trụ, và lời đồn mỗi ngày một lan rộng. Người ngoài hành tinh có thật, hay chỉ là chuyện bịa? Chỉ có lần theo manh mối mới tìm ra câu trả lời.',
     story: [
       { h: 'Người bạn biết hát', p: [
         'Ở Quảng trường Đài phun nước, một người đàn ông đang cuống quýt can một cô bé. Cô bé định nửa đêm lẻn tới Central Toroid một mình.',
@@ -3040,7 +3041,7 @@ export const cases = [
       line: 'Những sinh vật bí ẩn được đồn là đến từ hành tinh khác, hóa ra lại sinh ra từ lòng tham và bản tính con người.',
       p: [
         'Dưới lòng Toroid Spine, đường ống xả áp vỡ toác, chất thải công nghiệp lẫn Silverium bất ổn tuôn ra. Người ta nhìn thấy nó trong bóng tối, và ngỡ là sinh vật có tri giác từ một thế giới xa xôi.',
-        'Có người coi chúng là niềm tin, có người lại thấy ở chúng một con đường làm giàu, nên lời đồn cứ thế lan nhanh như lửa bén, cho tới khi màn hạ và sự thật lộ diện. Nhưng ở Silvernia, sự thật chỉ như một làn sương thoảng qua, để lại sau lưng cả nghìn câu chuyện của cả nghìn tâm hồn khao khát.'
+        'Có người coi chúng là niềm tin, có người lại thấy ở chúng một con đường làm giàu, nên lời đồn cứ thế lan nhanh như lửa bén, cho tới khi màn hạ và sự thật lộ diện. Nhưng ở Silvernia, sự thật chỉ như một làn sương thoảng qua, để lại muôn vàn câu chuyện do muôn vàn con người mơ mộng thêu dệt nên.'
       ] },
     clues: [
       { k: 'kiosk', vn: 'Kiệt tác của Wonder Squad', en: 'Wonder Squad\'s Magnum Opus', d: 'Một nhóm thiếu niên mê chuyện huyền bí chụp tấm ảnh này gần Central Toroid. Tấm ảnh bắt được đúng khoảnh khắc “thực thể” đi xuyên qua một bức tường đặc.' },
@@ -3108,10 +3109,10 @@ export const cases = [
       ]
     },
     ending: { h: 'Móng ngựa úp ngược', img: 'curse',
-      line: 'Khi móng ngựa lật ngược, đến ác ý cũng khoác lên nụ cười của phúc lành.',
+      line: 'Khi móng ngựa lật ngược, đến ác ý cũng hóa ra phúc lành.',
       p: [
         'Vị anh hùng hào hiệp được người người ca ngợi, hóa ra chỉ là một đám du côn nhỏ nhen làm hỏng chính trò phá hoại của mình. Còn người ta, khi đã có được thứ lòng mình thật sự mong, thì cũng chẳng mấy ai tiếc những món đồ vặt vãnh bị mất.',
-        'Bề ngoài của thế gian hiếm khi là sự thật nằm bên dưới, mà lòng người thì chỉ cân đo chuyện được mất. Cơn sốt “Người hùng Móng ngựa” từng lan khắp khu phố, rồi cuối cùng cũng lắng xuống.'
+        'Sự đời hiếm khi đúng như vẻ ngoài, mà lòng người thì chỉ biết cân đo chuyện được mất. Cơn sốt “Người hùng Móng ngựa” từng lan khắp khu phố, rồi cuối cùng cũng lắng xuống.'
       ] },
     clues: [
       { k: 'table', vn: 'Chiếc bàn bất ngờ', en: 'Surprise Table', d: 'Bà Mita bán hàng ở chợ khoe chiếc bàn mới, mặt bàn in một biểu tượng may mắn to tướng. Hình móng ngựa sắc nét, nổi bật đến mức bà chẳng bận tâm tới chỗ gia vị vừa mất.' },
@@ -3121,7 +3122,7 @@ export const cases = [
       { k: 'lad', vn: 'Chàng trai tốt bụng', en: 'Kindly Young Man', d: 'Tới lúc được hỏi, ông Nelson mới để ý mình mất chiếc mũ. Nghĩ lại, ông đoán nó mất vào hôm có một cậu trai nhiệt tình chạy việc vặt giúp ông. Lần cuối có người thấy, cậu ta đang đi về phía Quảng trường Belfry.' },
       { k: 'warning', vn: 'Tờ cảnh báo', en: 'Warning Letter', d: 'Tờ cảnh báo dán trên tường bên ngoài Quảng trường Belfry, tố cáo đám côn đồ trong vùng gây gổ ngoài đường. Theo những gì nó kể, mục tiêu của chúng có cả những người đã nhận quà móng ngựa.' },
       { k: 'trail', vn: 'Dấu vết đi lại', en: 'Trail of Movements', d: 'Một cậu bán hàng sợ bị làm tiền kể rằng dạo này đám côn đồ hay lảng vảng ngoài phố từ tờ mờ sáng. Trước kia, chưa tới trưa thì chúng hiếm khi ló mặt.' },
-      { k: 'curse', vn: 'Lời nguyền móng ngựa', en: 'The Horseshoe Curse', d: 'Móng ngựa ngửa lên mang lại may mắn, úp xuống thì thành lời nguyền, và đám côn đồ đã hiểu ngược hoàn toàn. Chúng định đổ tội cho người vô can để gây hiềm khích, nhưng nhờ may mắn ngớ ngẩn, trò phá phách vụng về lại mang tới cho mọi người đúng thứ họ mong.' }
+      { k: 'curse', vn: 'Lời nguyền móng ngựa', en: 'The Horseshoe Curse', d: 'Móng ngựa ngửa lên mang lại may mắn, úp xuống thì thành lời nguyền, và đám côn đồ đã hiểu ngược hoàn toàn. Chúng định đổ tội cho người vô can để gây hiềm khích, nhưng ăn may thế nào, trò phá phách vụng về lại mang tới cho mọi người đúng thứ họ mong.' }
     ]
   }
 ];

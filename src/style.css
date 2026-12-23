@@ -79,6 +79,9 @@ html:not(.boot) .skel .sk { animation: none; }
 .shot.ok { background: none; }
 .shot.ok::before { content: none; }
 .shot.ok img { opacity: 1; }
+/* Ảnh động phủ lên ảnh tĩnh khi đã chạy được (motion.js). */
+.shot video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .35s; }
+.shot video.on { opacity: 1; }
 
 /* Đầu mục chung cho mọi section: số thứ tự, đường kẻ, tổng số. */
 .mark {
@@ -357,6 +360,79 @@ p.say:has(+ .say) { margin-bottom: .45em; }
 .r-step h3 { font-size: clamp(22px, 2.2vw, 29px); font-weight: 760; line-height: 1.22; margin-bottom: 16px; }
 .r-step p { margin: 0 0 .9em; color: #ddd6ce; }
 
+/* Bảng bằng chứng của Vụ án chính: sơ đồ kéo ngang như trong game (board.js), các bước suy luận nằm bên dưới. */
+.has-map .r-board-head { grid-column: 1 / -1; position: static; margin-bottom: clamp(32px, 4vw, 56px); }
+.has-map .r-board-head p { max-width: 62ch; }
+.has-map .r-steps { grid-column: 4 / span 8; }
+.r-step.no-pin { grid-template-columns: minmax(0, 1fr); }
+.ev {
+  --w: 196px; --wire: #8f8d99; --pin: 9px;
+  position: relative; margin-bottom: clamp(64px, 7vw, 100px); background: #131216;
+  border-block: 1px solid rgba(255, 255, 255, .14);
+}
+.ev-bg { position: absolute; inset: 0; background: center / cover; filter: grayscale(1); opacity: .22; }
+.ev-scroll {
+  position: relative; overflow: auto hidden; overscroll-behavior-x: contain; cursor: grab;
+  user-select: none; -webkit-user-select: none; scrollbar-width: thin; scrollbar-color: #6d6b77 transparent;
+}
+.ev-scroll.dragging { cursor: grabbing; }
+.ev-scroll.dragging * { pointer-events: none; }
+.ev-scroll:focus-visible { outline-offset: -3px; }
+.ev-flow {
+  display: flex; align-items: center; width: max-content; min-height: 520px;
+  padding: 48px max(var(--gut), (100vw - 1360px) / 2 + var(--gut));
+}
+.ev-wire {
+  flex: none; width: 64px; height: var(--pin);
+  background:
+    radial-gradient(circle, var(--wire) 2.6px, #0000 3px) 0 50% / var(--pin) var(--pin) no-repeat,
+    radial-gradient(circle, var(--wire) 2.6px, #0000 3px) 100% 50% / var(--pin) var(--pin) no-repeat,
+    linear-gradient(var(--wire) 0 0) 50% 50% / calc(100% - var(--pin)) 1px no-repeat;
+}
+/* Cột nhiều ô: đường dọc nối từ giữa ô đầu tới giữa ô cuối, ở cả hai mép. */
+.ev-col { display: flex; flex-direction: column; justify-content: center; }
+.ev-branch { position: relative; display: flex; align-items: center; padding: 11px 24px; }
+.is-par > .ev-branch { padding-block: 16px; }
+.ev-branch::before, .ev-branch::after {
+  content: ""; position: absolute; top: 0; bottom: 0; width: var(--pin);
+  --y: 0; --h: 100%;
+  background:
+    radial-gradient(circle, var(--wire) 2.6px, #0000 3px) 50% 50% / var(--pin) var(--pin) no-repeat,
+    linear-gradient(var(--wire) 0 0) 50% var(--y) / 1px var(--h) no-repeat;
+}
+.ev-branch::before { left: calc(-1 * var(--pin)); }
+.ev-branch::after { right: calc(-1 * var(--pin)); }
+.ev-branch:first-child::before, .ev-branch:first-child::after { --y: 100%; --h: 50%; }
+.ev-branch:last-child::before, .ev-branch:last-child::after { --y: 0; --h: 50%; }
+/* Bảng kết thúc bằng một cột thì mép phải không nối đi đâu. */
+.ev-col:last-child > .ev-branch::after { content: none; }
+.ev-note, .ev-clue {
+  position: relative; flex: none; width: var(--w); border: 0; border-radius: 0; text-align: left; cursor: pointer;
+  background: #cfcdd8; color: #2f2c38; box-shadow: 5px 6px 0 -1px #6a6880, 0 14px 24px rgba(0, 0, 0, .45);
+  transition: transform .3s var(--out);
+}
+.ev-note { min-height: 142px; padding: 18px 20px 18px 18px; font: 500 14px/1.42 var(--display); }
+.ev-note span { display: block; }
+.ev-star { position: absolute; top: -10px; right: -10px; width: 28px; height: 28px; fill: #4b4d86; stroke: #dcdae4; stroke-width: 1.6; }
+.ev-clue { padding: 8px 8px 0; }
+.ev-clue .shot { background: #24212a; }
+.ev-clue > span:last-child { display: grid; align-content: center; min-height: 40px; padding: 5px 2px; font: 650 12.5px/1.22 var(--display); text-align: center; }
+@media (hover: hover) { .ev-note:hover, .ev-clue:hover { transform: translateY(-4px); } }
+.ev-pic { position: relative; flex: none; width: 480px; margin: 0; }
+.ev-frame { padding: 11px; background: #cfcdd8; box-shadow: 7px 8px 0 -1px #6a6880, 0 24px 44px rgba(0, 0, 0, .5); }
+.ev-pic .shot { width: 100%; aspect-ratio: 888 / 476; }
+.ev-play {
+  position: absolute; left: 0; bottom: calc(100% + 12px); display: inline-flex; align-items: center; gap: 9px;
+  min-height: 40px; padding: 0 14px 0 11px; background: #131216; border: 1px solid #8f8d99; color: #ece7e0; cursor: pointer;
+  font: 650 14px/1 var(--display);
+}
+.ev-play svg { width: 20px; height: 20px; fill: currentColor; }
+.ev-play:hover { background: #ece7e0; color: #131216; }
+.ev-pic figcaption { position: absolute; top: calc(100% + 18px); left: 0; right: 0; font: 400 14.5px/1.45 var(--read); color: #ddd6ce; }
+/* Bảng có 5 ảnh xếp dọc: thu nhỏ ảnh để cả bảng nằm gọn trong màn hình máy tính xách tay. */
+.ev:has(.is-par .ev-col, .ev-col > :nth-child(5)) .ev-clue { width: 148px; }
+.ev:has(.is-par .ev-col, .ev-col > :nth-child(5)) .ev-col:not(.is-par) > .ev-branch { padding-block: 7px; }
+
 /* Kết thúc */
 .r-end, .r-alt { padding-block: clamp(80px, 9vw, 150px); }
 .r-alt { background: var(--card); }
@@ -486,7 +562,7 @@ body.fading main, body.fading .foot { opacity: 0; }
   .r-toc button { white-space: nowrap; width: auto; }
   .r-story { grid-column: 1 / -1; margin-top: 40px; }
   .r-board-head, .r-file-head, .r-end-side { grid-column: 1 / -1; position: static; margin-bottom: 36px; }
-  .r-steps, .r-clues, .r-end-text { grid-column: 1 / -1; }
+  .r-steps, .has-map .r-steps, .r-clues, .r-end-text { grid-column: 1 / -1; }
   .r-count { display: none; }
   .foot-about { grid-column: 1 / -1; }
   .foot-col, .foot-col:first-of-type { grid-column: span 4; }
@@ -522,6 +598,12 @@ body.fading main, body.fading .foot { opacity: 0; }
   .clue-card b { font-size: 16px; line-height: 1.3; }
   .stamp { width: 118px; height: 118px; right: -26px; bottom: -34px; }
   .r-pins { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ev { --w: 164px; }
+  .ev-flow { min-height: 460px; padding-block: 32px; }
+  .ev-wire { width: 44px; }
+  .ev-branch { padding: 8px 18px; }
+  .ev-note { min-height: 122px; padding: 14px 14px 14px 13px; font-size: 13px; }
+  .ev-pic { width: min(300px, 78vw); }
   .clue-tip { grid-template-columns: minmax(0, 1fr); }
   .clue-tip .shot { grid-row: auto; }
   .r-pager { grid-template-columns: 1fr; }
