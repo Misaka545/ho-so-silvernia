@@ -271,6 +271,7 @@ a.cat-row:focus-visible .cat-names { color: rgba(255, 255, 255, .8); }
 .r-sec + .r-sec { margin-top: clamp(72px, 8vw, 120px); }
 .r-sec h2 { font-size: clamp(32px, 3.8vw, 52px); font-weight: 820; margin-bottom: 30px; }
 .r-story p { margin: 0 0 1.1em; max-width: 66ch; }
+p.say:has(+ .say) { margin-bottom: .45em; }
 .r-story:not(.is-after) .r-sec:first-child [data-reveal] > p:first-of-type::first-letter {
   float: left; font: 900 5.4em/.8 var(--display); font-stretch: 62%; padding: 8px 12px 0 0; color: var(--accent);
 }
@@ -287,7 +288,7 @@ a.cat-row:focus-visible .cat-names { color: rgba(255, 255, 255, .8); }
 .clue-tip img { grid-row: span 3; width: 100%; max-width: 220px; aspect-ratio: 374 / 211; }
 .clue-tip b { font-weight: 700; }
 .clue-tip i { color: var(--mute); font-size: 14px; }
-.clue[aria-expanded="true"] + .clue-tip { display: grid; animation: swap-in .5s var(--out); }
+.clue-tip.on { display: grid; animation: swap-in .5s var(--out); }
 
 /* Ảnh manh mối: giữ tỉ lệ 374×211, không phóng quá kích thước gốc. */
 .clue-img { width: 100%; max-width: 374px; aspect-ratio: 374 / 211; object-fit: contain; }

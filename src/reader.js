@@ -3,7 +3,8 @@
 import { cases, clueImg } from './data/cases.js';
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const paras = a => a.map(p => `<p>${p}</p>`).join('');
+// Đoạn mở bằng gạch ngang là một lời thoại.
+const paras = a => a.map(p => `<p${p.startsWith('– ') ? ' class="say"' : ''}>${p}</p>`).join('');
 const pad = n => String(n).padStart(2, '0');
 const names = o => o.orig ? `<p class="names"><span lang="en">${esc(o.orig)}</span></p>` : '';
 // Kết khác: một object, hoặc một mảng khi vụ có nhiều hơn hai kết.
@@ -195,11 +196,14 @@ export function renderReader(root, cs) {
     const tip = document.createElement('span');
     tip.className = 'clue-tip';
     tip.innerHTML = `${img(c.k)}<b>${esc(c.vn)}</b><i lang="en">${esc(c.en)}</i><span>${esc(c.d)}</span>`;
-    el.after(tip);
+    // Thẻ mở ở cuối đoạn để không cắt ngang câu văn.
+    (el.closest('p') || el.parentElement).append(tip);
     const toggle = () => {
       const on = el.getAttribute('aria-expanded') !== 'true';
       root.querySelectorAll('.clue[aria-expanded="true"]').forEach(o => o.setAttribute('aria-expanded', 'false'));
+      root.querySelectorAll('.clue-tip.on').forEach(o => o.classList.remove('on'));
       el.setAttribute('aria-expanded', String(on));
+      tip.classList.toggle('on', on);
     };
     el.addEventListener('click', toggle);
     el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
