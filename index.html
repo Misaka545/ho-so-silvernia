@@ -1,9 +1,19 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="vi" class="boot">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hồ sơ Silvernia</title>
+<script>
+  // Chạy trước khi vẽ khung hình đầu tiên. op-on: lượt vào này có đoạn mở đầu (một lần mỗi phiên), màn che phủ ngay từ đầu.
+  // to-case: mở thẳng một hồ sơ, dùng khung chờ của trang đọc.
+  (function (c) {
+    var seen = null;
+    try { seen = sessionStorage.getItem('hs-intro'); } catch (e) {}
+    if (seen !== '1') c.add('op-on');
+    if (location.hash.length > 1) c.add('to-case');
+  })(document.documentElement.classList);
+</script>
 <meta name="theme-color" content="#120d0a">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
@@ -11,8 +21,46 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/src/style.css">
 </head>
 <body>
+  <div class="op" id="op" aria-hidden="true"></div>
+
+  <!-- Khung chờ: cùng lưới với trang thật, hiện tới khi main.js dựng xong. -->
+  <div class="skel" aria-hidden="true">
+    <div class="deck skel-home">
+      <div class="deck-ui">
+        <i class="sk skel-no" style="width:34%;height:clamp(52px,7vw,104px)"></i>
+        <i class="sk" style="width:46%;height:13px;margin-top:14px"></i>
+        <i class="sk" style="width:88%;height:clamp(34px,4.2vw,62px);margin-top:14px"></i>
+        <i class="sk" style="width:56%;height:clamp(34px,4.2vw,62px);margin-top:10px"></i>
+        <i class="sk" style="width:80%;height:14px;margin-top:26px"></i>
+        <i class="sk" style="width:72%;height:14px;margin-top:12px"></i>
+        <i class="sk" style="width:210px;height:52px;margin-top:28px;border-radius:999px"></i>
+      </div>
+      <div class="stamps">
+        <span class="stp"><span class="stp-paper"><span class="stp-face"><i class="sk" style="width:38%;height:11px"></i><i class="sk skel-img"></i><i class="sk" style="width:62%;height:clamp(27px,2.9vw,42px)"></i></span></span></span>
+        <span class="stp"><span class="stp-paper"><span class="stp-face"><i class="sk" style="width:38%;height:11px"></i><i class="sk skel-img"></i><i class="sk" style="width:62%;height:clamp(27px,2.9vw,42px)"></i></span></span></span>
+      </div>
+    </div>
+    <div class="r-hero skel-case">
+      <div class="grid r-hero-in">
+        <div class="r-hero-text">
+          <i class="sk" style="width:44%;height:clamp(75px,10vw,164px)"></i>
+          <i class="sk" style="width:52%;height:13px;margin-top:14px"></i>
+          <i class="sk" style="width:94%;height:clamp(40px,5.2vw,82px);margin-top:16px"></i>
+          <i class="sk" style="width:60%;height:clamp(40px,5.2vw,82px);margin-top:12px"></i>
+          <i class="sk" style="width:44%;height:14px;margin-top:20px"></i>
+          <i class="sk" style="width:86%;height:18px;margin-top:32px"></i>
+          <i class="sk" style="width:80%;height:18px;margin-top:16px"></i>
+          <i class="sk" style="width:62%;height:18px;margin-top:16px"></i>
+          <i class="sk" style="width:36%;height:12px;margin-top:26px"></i>
+        </div>
+        <div class="r-print-wrap"><div class="r-print"><i class="sk skel-img"></i></div></div>
+      </div>
+    </div>
+  </div>
+
   <header class="bar">
     <a class="brand" href="#" aria-label="Hồ sơ Silvernia, về kệ sách">Hồ sơ <span>Silvernia</span></a>
     <button class="index-btn" id="index-btn" aria-expanded="false" aria-controls="index">
@@ -51,6 +99,6 @@
 
   <div class="grain" aria-hidden="true"></div>
 
-  <script type="module" src="/src/main.js"></script>
+  <script type="module" src="/src/boot.js"></script>
 </body>
 </html>

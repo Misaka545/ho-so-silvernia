@@ -1,6 +1,7 @@
 // Trang đọc kiểu neo-swiss cho một vụ án.
 // Mọi section dùng chung một kiểu đầu mục: số thứ tự, đường kẻ, tổng số section.
-import { cases, clueImg } from './data/cases.js';
+import { cases } from './data/cases.js';
+import { boardShot, clueShot, lqip } from './img.js';
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 // Đoạn mở bằng gạch ngang là một lời thoại.
@@ -78,13 +79,13 @@ export function renderReader(root, cs) {
       </section>`).join('');
   const mark = (id, note) => `<div class="mark" data-reveal><b>${n(id)}</b>${note ? `<span class="mark-note">${esc(note)}</span>` : ''}<i></i><span>${total}</span></div>`;
   const byKey = Object.fromEntries(cs.clues.map(c => [c.k, c]));
-  const img = k => `<img class="clue-img" src="${clueImg(cs, k)}" alt="" width="374" height="211" loading="lazy" decoding="async">`;
+  const img = k => clueShot(cs, k);
 
   root.style.setProperty('--accent', cs.accent);
   root.style.setProperty('--cloth', cs.cloth);
   root.innerHTML = `
   <header class="r-hero">
-    <div class="r-hero-bg" style="background-image:url('${cs.lqip}')" aria-hidden="true"></div>
+    <div class="r-hero-bg" style="background-image:url('${lqip(cs.code)}')" aria-hidden="true"></div>
     <div class="grid r-hero-in">
       <div class="r-hero-text">
         <p class="r-no" aria-hidden="true">${cs.label}</p>
@@ -95,7 +96,7 @@ export function renderReader(root, cs) {
         <p class="r-place">${esc(cs.place)}</p>
       </div>
       <div class="r-print-wrap" data-reveal="wipe"><figure class="r-print">
-        <img src="${cs.board}" alt="Hình vụ án trên Bảng bằng chứng" width="888" height="476" decoding="async" fetchpriority="high">
+        ${boardShot(cs, { alt: 'Hình vụ án trên Bảng bằng chứng', attrs: 'fetchpriority="high"' })}
       </figure></div>
     </div>
   </header>

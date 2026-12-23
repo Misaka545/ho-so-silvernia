@@ -2,7 +2,8 @@
 // Cuộn ngang bằng scroll-snap của trình duyệt (vuốt, cuộn, kéo chuột, phím mũi tên đều dùng được),
 // tem ở giữa là tem đang chọn; bấm tem đang chọn thì mở hồ sơ.
 
-const pad = n => String(n).padStart(2, '0');
+import { boardShot, loadShot } from './img.js';
+
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 function stampHTML(cs, i) {
@@ -11,7 +12,7 @@ function stampHTML(cs, i) {
     <span class="stp-paper">
       <span class="stp-face">
         <span class="stp-top"><b>${esc(cs.col.en)}</b><span>${esc(cs.chain)}</span></span>
-        <span class="stp-img"><img src="${cs.board}" alt="" width="888" height="476" draggable="false" decoding="async"></span>
+        <span class="stp-img">${boardShot(cs, { defer: true })}</span>
         <span class="stp-bot"><span class="stp-title">${esc(cs.title)}</span><b class="stp-val">${cs.label}</b></span>
       </span>
       ${cs.locked ? '<span class="stp-band">Đang viết</span>' : ''}
@@ -43,6 +44,11 @@ export function createDeck(track, cases, { onSelect, onPeek, onOpen }) {
     cw = cards[0]?.offsetWidth || 1;
     centers = cards.map(c => c.offsetLeft + c.offsetWidth / 2);
   }
+  // Chỉ tải ảnh của tem đang xem và vài tem kế bên; đi tới đâu tải tới đó. Tem ở giữa được ưu tiên.
+  function near(i) {
+    if (!track.clientWidth) return;
+    for (const d of [0, 1, -1, 2, -2, 3]) loadShot(cards[i + d], d ? 'low' : 'high');
+  }
   function paint() {
     frame = 0;
     const mid = track.scrollLeft + half;
@@ -57,6 +63,7 @@ export function createDeck(track, cases, { onSelect, onPeek, onOpen }) {
     });
     if (best !== sel) {
       sel = best;
+      near(sel);
       onPeek?.(cases[sel], sel);
     }
   }
@@ -84,6 +91,7 @@ export function createDeck(track, cases, { onSelect, onPeek, onOpen }) {
   function center(i, smooth = true) {
     i = clamp(i);
     target = i;
+    near(i);
     const c = cards[i];
     const left = centers[i] - half;
     track.scrollTo({ left, behavior: smooth && !reduce ? 'smooth' : 'auto' });
@@ -167,7 +175,7 @@ export function createDeck(track, cases, { onSelect, onPeek, onOpen }) {
   function open() {
     const cs = cases[sel];
     if (!cs || cs.locked) return;
-    onOpen(cs, cards[sel].querySelector('.stp-img img'));
+    onOpen(cs, cards[sel].querySelector('.shot'));
   }
 
   measure();
@@ -179,7 +187,7 @@ export function createDeck(track, cases, { onSelect, onPeek, onOpen }) {
     step: d => center((target ?? sel) + d),
     open,
     get sel() { return sel; },
-    img: i => cards[i]?.querySelector('.stp-img img'),
-    jump(i) { center(i, false); paint(); settle(); }
+    img: i => cards[i]?.querySelector('.shot'),
+    jump(i) { measure(); center(i, false); paint(); settle(); }
   };
 }

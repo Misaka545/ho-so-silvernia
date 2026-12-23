@@ -1,3 +1,5 @@
+@import 'lenis/dist/lenis.css';
+
 :root {
   color-scheme: light dark;
   --paper: light-dark(#f2efe9, #110e0d);
@@ -34,6 +36,49 @@ button { font: inherit; color: inherit; }
   column-gap: clamp(14px, 2vw, 28px);
   max-width: 1360px; margin: 0 auto; padding-inline: var(--gut);
 }
+
+/* Màn che của đoạn mở đầu: có sẵn trong index.html nên phủ kín ngay từ khung hình đầu tiên.
+   Nếu script không tải được, màn che tự gỡ sau 12 giây. */
+.op { display: none; }
+.op-on .op {
+  position: fixed; inset: 0; z-index: 100; display: grid; place-content: center; text-align: center;
+  background: #0b0a08; user-select: none; -webkit-user-select: none; animation: op-give-up 0s 12s forwards;
+}
+.op-on, .op-on body { overflow: hidden; }
+@keyframes op-give-up { to { visibility: hidden; } }
+
+/* Khung chờ. .sk: một thanh chờ; .shot: khung của ảnh, có vệt sáng chạy tới khi ảnh tải xong (img.js gắn lớp ok). */
+.sk, .shot:not(.ok)::before {
+  background: linear-gradient(100deg, transparent 35%, rgba(236, 231, 224, .16) 50%, transparent 65%) 100% 0 / 300% 100%;
+  animation: sk 1.5s linear infinite;
+}
+.sk { display: block; max-width: 100%; border-radius: 3px; background-color: rgba(236, 231, 224, .09); }
+@keyframes sk { to { background-position: 0 0; } }
+.skel {
+  position: fixed; inset: 0; z-index: 20; overflow: hidden; background: var(--dark); pointer-events: none;
+  opacity: 0; visibility: hidden; transition: opacity .35s, visibility 0s .35s;
+}
+.boot .skel { opacity: 1; visibility: visible; transition: none; }
+html:not(.boot) .skel .sk { animation: none; }
+.boot:not(.to-case) .skel-case, .to-case .skel-home, .skel .deck::after { display: none; }
+.skel .deck, .skel .r-hero { height: 100%; min-height: 0; }
+.skel .deck-ui { justify-items: stretch; width: 100%; }
+.skel .stamps { overflow: hidden; }
+.skel .stp { transform: none; opacity: 1; --cloth: #2a211c; }
+.skel .stp + .stp { transform: translate3d(0, 18px, 0) scale(.84); opacity: .55; }
+.skel .stp-paper { background: #3a302a; }
+.skel .r-print { background: #3a302a; }
+.skel.is-fail { display: grid; place-content: center; justify-items: center; gap: 18px; color: #ece7e0; pointer-events: auto; }
+.skel.is-fail p { margin: 0; }
+.skel-img { width: 100%; aspect-ratio: 888 / 476; }
+
+.shot { position: relative; display: block; overflow: hidden; background: rgba(140, 125, 112, .14); }
+.shot img { position: absolute; max-width: none; height: auto; opacity: 0; transition: opacity .35s; }
+.shot::before { content: ""; position: absolute; inset: 0; }
+.shot:not(.ok) { background: var(--lq, none) center / 100% 100% rgba(140, 125, 112, .14); }
+.shot.ok { background: none; }
+.shot.ok::before { content: none; }
+.shot.ok img { opacity: 1; }
 
 /* Đầu mục chung cho mọi section: số thứ tự, đường kẻ, tổng số. */
 .mark {
@@ -151,11 +196,11 @@ button { font: inherit; color: inherit; }
 .stp-top b { font-weight: 800; }
 .stp-top span { opacity: .7; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .stp-img { display: block; padding: 5px; background: #efe7d8; }
-.stp-img img { width: 100%; aspect-ratio: 888 / 476; object-fit: contain; background: #111; }
+.stp-img .shot { width: 100%; aspect-ratio: 888 / 476; }
 .stp-bot { display: flex; justify-content: space-between; align-items: flex-end; gap: 14px; }
 .stp-title { font: 800 clamp(17px, 1.7vw, 24px)/1.05 var(--display); font-stretch: 96%; color: #f6efe2; text-wrap: balance; }
 .stp-val { font: 900 clamp(34px, 3.6vw, 52px)/.8 var(--display); font-stretch: 62%; }
-.stp.is-locked .stp-img img { filter: grayscale(1) brightness(.55); }
+.stp.is-locked .stp-img .shot { filter: grayscale(1) brightness(.55); }
 .stp-band {
   position: absolute; left: 50%; top: 46%; transform: translate(-50%, -50%) rotate(-8deg);
   padding: 8px 18px; border: 2px solid #efe7d8; color: #efe7d8; background: rgba(18, 13, 10, .55);
@@ -245,13 +290,13 @@ a.cat-row:focus-visible .cat-names { color: rgba(255, 255, 255, .8); }
 .r-col { margin: 0 0 14px; font: 700 13px/1.3 var(--display); letter-spacing: .06em; color: var(--mute); }
 .r-col span { font: italic 400 14px/1 var(--read); letter-spacing: 0; }
 .r-place { margin: 18px 0 0; font: 500 14px/1.4 var(--display); color: #8f857d; }
-/* Ảnh vụ án: không cắt, không phóng quá kích thước gốc 888×476. */
+/* Ảnh vụ án: không phóng quá khung 888×476. */
 .r-print-wrap { grid-column: 6 / span 7; justify-self: end; width: 100%; max-width: 912px; }
 .r-print {
   margin: 0; width: 100%;
   padding: 12px; background: #e8e1d6; box-shadow: 0 40px 80px rgba(0, 0, 0, .55), 0 2px 0 rgba(255, 255, 255, .2) inset;
 }
-.r-print img { width: 100%; aspect-ratio: 888 / 476; object-fit: contain; }
+.r-print .shot { width: 100%; aspect-ratio: 888 / 476; }
 
 .r-body { margin-top: clamp(64px, 8vw, 120px); }
 .r-after { margin-top: 0; padding-top: clamp(80px, 9vw, 150px); border-top: 1px solid var(--line); }
@@ -285,13 +330,13 @@ p.say:has(+ .say) { margin-bottom: .45em; }
   display: none; margin: 14px 0 6px; padding: 14px; background: var(--card); border-left: 3px solid var(--accent);
   font: 400 15px/1.5 var(--display); gap: 4px 16px; grid-template-columns: minmax(0, 220px) minmax(0, 1fr); align-items: start;
 }
-.clue-tip img { grid-row: span 3; width: 100%; max-width: 220px; aspect-ratio: 374 / 211; }
+.clue-tip .shot { grid-row: span 3; max-width: 220px; }
 .clue-tip b { font-weight: 700; }
 .clue-tip i { color: var(--mute); font-size: 14px; }
 .clue-tip.on { display: grid; animation: swap-in .5s var(--out); }
 
 /* Ảnh manh mối: giữ tỉ lệ 374×211, không phóng quá kích thước gốc. */
-.clue-img { width: 100%; max-width: 374px; aspect-ratio: 374 / 211; object-fit: contain; }
+.clue-img { width: 100%; max-width: 374px; aspect-ratio: 374 / 211; }
 
 /* Bảng bằng chứng */
 .r-board-sec {
@@ -306,7 +351,7 @@ p.say:has(+ .say) { margin-bottom: .45em; }
 .r-step { display: grid; grid-template-columns: minmax(0, 220px) minmax(0, 1fr); gap: 28px; padding-top: 26px; border-top: 1px solid rgba(255, 255, 255, .14); }
 .r-pins { display: grid; gap: 18px; align-content: start; }
 .r-pins figure { margin: 0; }
-.r-pins img { transform: rotate(var(--r)); box-shadow: 0 14px 28px rgba(0, 0, 0, .5); }
+.r-pins .shot { transform: rotate(var(--r)); box-shadow: 0 14px 28px rgba(0, 0, 0, .5); }
 .r-pins figcaption { margin-top: 8px; font: 600 13px/1.3 var(--display); color: #e3a3a0; }
 .r-step-n { margin: 0 0 10px; font: 900 44px/.9 var(--display); font-stretch: 62%; color: rgba(255, 255, 255, .22); }
 .r-step h3 { font-size: clamp(22px, 2.2vw, 29px); font-weight: 760; line-height: 1.22; margin-bottom: 16px; }
@@ -318,8 +363,8 @@ p.say:has(+ .say) { margin-bottom: .45em; }
 .r-alt + .r-alt { border-top: 1px solid var(--line); }
 .r-end-side { grid-column: 1 / span 4; align-self: start; position: sticky; top: 96px; }
 .r-proof { position: relative; margin: 0; max-width: min(374px, calc(100% - 28px)); }
-.r-proof img { box-shadow: 0 26px 50px rgba(0, 0, 0, .25); transform: rotate(-1.5deg); }
-.r-proof.is-alt img { transform: rotate(1.5deg); filter: saturate(.75) contrast(.95); }
+.r-proof .shot { box-shadow: 0 26px 50px rgba(0, 0, 0, .25); transform: rotate(-1.5deg); }
+.r-proof.is-alt .shot { transform: rotate(1.5deg); filter: saturate(.75) contrast(.95); }
 .stamp {
   position: absolute; right: -46px; bottom: -46px; width: 164px; height: 164px; overflow: visible;
   color: #a8142a; transform: rotate(-13deg) scale(1.7); opacity: 0; mix-blend-mode: multiply;
@@ -345,7 +390,7 @@ p.say:has(+ .say) { margin-bottom: .45em; }
 .r-clues { grid-column: 5 / span 8; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 44px 28px; }
 .clue-card { margin: 0; }
 .clue-frame { max-width: 374px; transform: rotate(var(--r)); transition: transform .4s var(--out); }
-.clue-frame img { box-shadow: 0 14px 30px rgba(0, 0, 0, .2); }
+.clue-frame .shot { box-shadow: 0 14px 30px rgba(0, 0, 0, .2); }
 @media (hover: hover) { .clue-card:hover .clue-frame { transform: rotate(0) translateY(-6px); } }
 .clue-card figcaption { margin-top: 18px; font: 400 15px/1.55 var(--display); max-width: 374px; }
 .clue-card b { display: block; font-size: 18px; font-weight: 760; }
@@ -452,7 +497,7 @@ body.fading main, body.fading .foot { opacity: 0; }
   .deck { grid-template-columns: minmax(0, 1fr); align-content: center; padding: 84px 0 64px; }
   .deck-ui { order: 2; padding: 0 var(--gut); }
   .stamps { --w: min(78vw, 460px); padding-block: 28px 34px; }
-  .shelf-no { display: none; }
+  .shelf-no, .skel-no { display: none; }
   .shelf-deck { margin: 12px 0 20px; font-size: 16px; }
   /* Nhiều vụ thì vạch cố định 22px tràn khỏi màn hình hẹp: cho vạch co giãn trong bề ngang có sẵn. */
   .deck-dots { left: var(--gut); right: var(--gut); bottom: 22px; gap: 4px; }
@@ -478,14 +523,15 @@ body.fading main, body.fading .foot { opacity: 0; }
   .stamp { width: 118px; height: 118px; right: -26px; bottom: -34px; }
   .r-pins { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .clue-tip { grid-template-columns: minmax(0, 1fr); }
-  .clue-tip img { grid-row: auto; }
+  .clue-tip .shot { grid-row: auto; }
   .r-pager { grid-template-columns: 1fr; }
   .r-pg + .r-pg { border-left: 0; border-top: 1px solid var(--line); }
   .foot-col, .foot-col:first-of-type { grid-column: 1 / -1; }
   .foot-legal p, .foot-top { grid-column: 1 / -1; justify-self: start; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .grain { animation: none; }
+  .grain, .sk, .shot::before { animation: none !important; }
+  .shot img, .skel { transition: none; }
   [data-reveal], [data-reveal="wipe"] > * { opacity: 1 !important; transform: none !important; clip-path: none !important; transition: none !important; }
   [data-split] .wi { transform: none; transition: none; }
   .stamp { transform: rotate(-13deg); opacity: .88; transition: none; }

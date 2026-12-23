@@ -26,7 +26,7 @@ Trang chạy trên Cloudflare Pages, nối với repo này: mỗi lần push lê
 - `src/main.js`: định tuyến theo hash, chuyển trang, mục lục, footer.
 - `src/reader.js`, `src/style.css`: trang đọc.
 - `assets-src/evidence/`: ảnh gốc từ Evidence Board (tải từ kaiden.gg).
-- `scripts/prep-assets.mjs`: cắt khung, nén ảnh vào `public/assets/` (`node scripts/prep-assets.mjs`).
+- `scripts/prep-assets.mjs`: chép ảnh gốc vào `public/assets/` và ghi ô cắt, ảnh chờ vào `src/data/images.js` (`node scripts/prep-assets.mjs`).
 - `legacy/`: bản trang một file trước đây.
 
 Ảnh, tên nhân vật và vụ án thuộc về Elementa; dùng theo hướng dẫn nội dung fan của Silver Palace.

@@ -1,6 +1,4 @@
 import Lenis from 'lenis';
-import 'lenis/dist/lenis.css';
-import './style.css';
 import { cases, collections, legacyIds } from './data/cases.js';
 
 // Trang source.md trên GitHub: toàn bộ nguồn của dự án nằm ở đó, footer chỉ để một link.
@@ -8,6 +6,10 @@ const SOURCE_URL = 'https://github.com/Misaka545/ho-so-silvernia/blob/main/sourc
 import { renderReader } from './reader.js';
 import { splitWords, observeReveals } from './fx.js';
 import { createDeck } from './deck.js';
+
+// settled: ảnh vụ án đầu tiên trên màn hình đã tải (hoặc đã chờ đủ lâu); đoạn mở đầu dựa vào đây để mờ đi.
+export let settled = null;
+export let holdScroll = () => {};
 
 {
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
@@ -91,6 +93,7 @@ import { createDeck } from './deck.js';
   const lenis = new Lenis({ lerp: reduce ? 1 : 0.1, smoothWheel: !reduce });
   const raf = t => { lenis.raf(t); requestAnimationFrame(raf); };
   requestAnimationFrame(raf);
+  holdScroll = on => on ? lenis.stop() : lenis.start();
   $('to-top').addEventListener('click', () => lenis.scrollTo(0, { duration: reduce ? 0 : 1.4 }));
 
   // Mục lục. Ở trang chủ, danh mục đầy đủ đã nằm ngay dưới carousel, nên nút chỉ cuộn xuống đó
@@ -140,7 +143,7 @@ import { createDeck } from './deck.js';
     open.href = cs.locked ? '#' : '#' + cs.id;
     open.classList.toggle('is-locked', !!cs.locked);
     open.setAttribute('aria-disabled', cs.locked ? 'true' : 'false');
-    const ui = document.querySelector('.deck-ui');
+    const ui = document.querySelector('#deck .deck-ui');
     ui.classList.remove('swap'); void ui.offsetWidth; ui.classList.add('swap');
     markDot(cs);
   }
@@ -239,7 +242,7 @@ import { createDeck } from './deck.js';
   // Chuyển trang bằng View Transitions: trang cũ lùi xuống mờ đi, trang mới trồi lên.
   // Khi mở hoặc đóng một hồ sơ, ảnh vụ án bay giữa con tem và ảnh lớn ở đầu trang đọc.
   const NAME = 'case-print';
-  const printImg = () => readerEl.querySelector('.r-print img');
+  const printImg = () => readerEl.querySelector('.r-print .shot');
   let first = true;
   function route() {
     if (first) { first = false; apply(); return; }
@@ -264,17 +267,23 @@ import { createDeck } from './deck.js';
       }
     });
     vt.ready.catch(() => {});
-    vt.finished.catch(() => {}).finally(() => document.querySelectorAll('img').forEach(i => { if (i.style.viewTransitionName) i.style.viewTransitionName = ''; }));
+    vt.finished.catch(() => {}).finally(() => document.querySelectorAll('.shot').forEach(i => { if (i.style.viewTransitionName) i.style.viewTransitionName = ''; }));
   }
   addEventListener('hashchange', route);
 
-  // Đoạn mở đầu: chạy một lần mỗi phiên khi vào trang chủ (mở thẳng một hồ sơ thì vào đọc luôn),
-  // không chạy khi người dùng chọn giảm chuyển động. Module và GSAP chỉ tải khi cần.
-  const intro = () => import('./intro.js').then(m => m.playIntro({ onStart: () => lenis.stop(), onEnd: () => lenis.start() }));
-  let seen = true;
-  try { seen = sessionStorage.getItem('hs-intro') === '1'; sessionStorage.setItem('hs-intro', '1'); } catch {}
-  if (!seen && !reduce && location.hash.length < 2) intro();
   showShelfInfo(cases[0]);
   splitWords(document.getElementById('foot'));
   route();
+
+  // Trang đã dựng: gỡ khung chờ. Từ đây từng ảnh có khung chờ riêng (xem img.js).
+  document.documentElement.classList.remove('boot');
+  setTimeout(() => document.querySelector('.skel').remove(), 500);
+  settled = new Promise(done => {
+    setTimeout(done, 2500);
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      const box = current ? printImg() : deck.img(deck.sel);
+      if (!box || box.classList.contains('ok')) return done();
+      box.querySelector('img').addEventListener('load', done, { once: true });
+    }));
+  });
 }

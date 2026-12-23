@@ -1,5 +1,5 @@
 // Đoạn mở đầu: tiêu đề "Hồ sơ Silvernia" nhấp nháy, mỗi chữ cái đổi kiểu chữ liên tục rồi khóa lại, sau đó mờ đi.
-// Dựng bằng GSAP (timeline, SplitText); module chỉ được tải khi đoạn mở đầu chạy.
+// Dựng bằng GSAP (timeline, SplitText); module chỉ được tải khi đoạn mở đầu chạy. Màn che nằm sẵn trong index.html.
 import { gsap } from 'gsap';
 import { SplitText } from 'gsap/SplitText';
 import './intro.css';
@@ -21,28 +21,31 @@ function loadTitleFonts() {
   document.head.append(l);
 }
 
-export function playIntro({ onStart, onEnd } = {}) {
+const wait = ms => new Promise(r => setTimeout(r, ms));
+
+// root: màn che có sẵn; ready: xong khi trang phía sau đã dựng. Trả về promise xong khi màn che đã mờ hẳn.
+export async function playIntro(root, ready) {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  root.style.animation = 'none'; // tắt hẹn giờ tự gỡ màn che (dành cho lúc script không chạy được)
   loadTitleFonts();
-  const root = document.createElement('div');
-  root.className = 'op';
-  root.setAttribute('aria-hidden', 'true');
+  // Đo bề rộng chữ sau khi có font của tiêu đề, nhưng không chờ quá lâu.
+  await Promise.race([document.fonts.load('800 1em Archivo', 'HỒSƠILVERNA'), wait(1200)]).catch(() => {});
   root.innerHTML = `<h2 class="op-name"><span class="op-line">HỒ SƠ</span><span class="op-line">SILVERNIA</span></h2><div class="op-fx"></div>`;
-  document.body.append(root);
-  document.documentElement.classList.add('op-lock');
-  onStart?.();
+  // Trang phía sau tải chậm thì giữ tiêu đề thêm, tối đa 4 giây, rồi để khung chờ lo tiếp.
+  const leave = async () => {
+    await Promise.race([Promise.resolve(ready).catch(() => {}), wait(4000)]);
+    root.style.pointerEvents = 'none';
+    await gsap.to(root, { autoAlpha: 0, duration: reduce ? 0.3 : 1, ease: 'power2.inOut' });
+  };
+  // Giảm chuyển động: tiêu đề đứng yên, không nhấp nháy.
+  if (reduce) { await wait(1400); return leave(); }
 
   const split = new SplitText(root.querySelectorAll('.op-line'), { type: 'words,chars', wordsClass: 'op-word', charsClass: 'op-ch' });
   const chars = split.chars;
   // Mỗi ô chữ giữ độ rộng của kiểu chữ cuối cùng, để lúc nhấp nháy đổi kiểu chữ dòng tiêu đề không bị xô.
   chars.forEach(ch => { ch.style.width = ch.getBoundingClientRect().width + 'px'; });
 
-  const done = () => {
-    split.revert();
-    root.remove();
-    document.documentElement.classList.remove('op-lock');
-    onEnd?.();
-  };
-  const tl = gsap.timeline({ onComplete: done });
+  const tl = gsap.timeline();
   // Nhịp đổi kiểu chữ: mỗi chữ đổi khoảng 7–9 lần mỗi giây, các chữ khóa lần lượt từ trái sang phải.
   const STEP = 0.12;
   let last = 0;
@@ -61,5 +64,7 @@ export function playIntro({ onStart, onEnd } = {}) {
       }, 0.3)
       .set(ch, { className: 'op-ch lock', opacity: 1 }, lockAt);
   });
-  tl.to(root, { autoAlpha: 0, duration: 1, ease: 'power2.inOut' }, last + 1.4);
+  tl.set({}, {}, last + 1.4);
+  await tl;
+  return leave();
 }

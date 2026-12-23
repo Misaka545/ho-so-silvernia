@@ -1,10 +1,5 @@
-/* Đoạn mở đầu: chỉ tiêu đề, không quầng sáng. Chuyển động do GSAP timeline trong intro.js điều khiển. */
-.op-lock, .op-lock body { overflow: hidden; }
-.op {
-  position: fixed; inset: 0; z-index: 100; display: grid; place-content: center; text-align: center;
-  background: #0b0a08;
-  user-select: none; -webkit-user-select: none; pointer-events: none;
-}
+/* Đoạn mở đầu: chỉ tiêu đề, không quầng sáng. Chuyển động do GSAP timeline trong intro.js điều khiển.
+   Màn che (.op) nằm trong style.css vì phải có trước khi module này tải xong. */
 .op-name {
   margin: 0; max-width: 92vw; font: 800 clamp(40px, 9.4vw, 160px)/1.05 Archivo, sans-serif; font-stretch: 125%;
   letter-spacing: .06em; color: #eef0e6;
