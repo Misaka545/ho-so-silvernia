@@ -603,14 +603,13 @@ export const cases = [
             'Người giàu có là Daniel Boulden, nhà đầu tư của Ngân hàng Hoàng gia, kẻ định đổ cho Siêu trộm để lấy kho đồng bạc cổ. Vị bác sĩ là Romme của bệnh viện tư Skea, nhiều lần tới UVW khám sức khỏe trước khi bị sát thủ truy sát tới chết. Người đàn ông bí ẩn là Evan King, vị thám tử đang lên làm tay sai cho UVW, săn những nữ công nhân bỏ trốn cho tới khi một người trong số họ quay mũi dao về phía ông.',
             'Cả ba đều từng làm việc với UVW. Vụ Cinderella gắn chặt với xưởng ấy.'
           ] },
-        { q: 'Điều tra UVW gặp trở ngại chồng chất. Họ đang giấu điều gì?', uses: ['allegory', 'accounts'],
+        { q: 'Điều tra UVW gặp trở ngại chồng chất. Họ đang giấu điều gì?', uses: ['allegory'],
           p: [
-            'Câu trả lời nằm trong câu đố bạc bị trộm, một ngụ ngôn rợn người về chính những gì đang diễn ra ở UVW. Chiếc két là xưởng. Chỉ cần nối được câu chuyện với hiện thực, những toan tính đen tối của công ty sẽ lộ ra.',
-            'Dấu hiệu đầu tiên nằm trong sổ sách, vì lượng Silverium thô vào không khớp lượng ra.'
+            'Câu trả lời nằm trong câu đố bạc bị trộm, một ngụ ngôn rợn người về chính những gì đang diễn ra ở UVW. Chiếc két là xưởng. Chỉ cần nối được câu chuyện với hiện thực, những toan tính đen tối của công ty sẽ lộ ra.'
           ] },
-        { q: 'Trong câu đố, thứ bị trộm là bạc của người giàu. Ngoài đời, đó là thứ gì?', uses: ['high', 'raw'],
+        { q: 'Trong câu đố, thứ bị trộm là bạc của người giàu. Ngoài đời, đó là thứ gì?', uses: ['accounts', 'high', 'raw'],
           p: [
-            'Cỗ Reactor khổng lồ của xưởng tinh luyện Silverium tới chín mươi mốt phần trăm, độ tinh khiết mà không món hàng dân dụng nào cần tới.',
+            'Sổ sách lệch, lượng Silverium thô vào không khớp lượng ra. Trong khi đó, cỗ Reactor khổng lồ tinh luyện Silverium tới chín mươi mốt phần trăm, độ tinh khiết mà không món hàng dân dụng nào cần tới.',
             'Thứ bị trộm chính là Silverium độ tinh khiết cao, món hàng lậu đắt giá ở tâm vụ án.'
           ] },
         { q: 'Silverium độ tinh khiết cao cực khó tuồn ra ngoài. Xưởng dùng thứ gì để chứa nó?', uses: ['worker', 'injector', 'infirmary'],
@@ -623,7 +622,7 @@ export const cases = [
             'Silverium đã hòa vào máu thịt các cô gái, nằm sâu tới mức không máy soi nào phát hiện được. Những nữ công nhân kiệt sức vì nhiễm độc cứ thế đi qua cổng an ninh, như đàn kiến bò ngược qua khe cửa két.',
             'Xưởng vốn thay người liên tục, thợ cáo ốm rồi không bao giờ quay lại mà chẳng ai hỏi họ đi đâu. Họ chết ở nhà. Vorch tìm cách thu xác về, gom lại, rồi chất lên những chuyến tàu của Daniel Boulden.'
           ] },
-        { q: 'Chỉ còn một câu hỏi: Silverium được lấy ra khỏi xác bằng cách nào?', uses: [],
+        { q: 'Chỉ còn một câu hỏi: Silverium được lấy ra khỏi xác bằng cách nào?', uses: ['train', 'injector'],
           p: [
             'Bác sĩ nào khám một cái xác như thế cũng sẽ thấy Silverium nhiễm nặng, nên Vorch đưa xác ra ngoại ô thiêu đi, để mọi dấu vết thành tro và chỉ còn lại Silverium. Đó là phần tàn nhẫn nhất của câu đố. Kiến phải bị đốt thì mới lấy được bạc ra.',
             'Ngoài đời, kiến chính là Ashley và những người như cô. Còn chuyến tàu này thì đang chạy tới lò thiêu.'

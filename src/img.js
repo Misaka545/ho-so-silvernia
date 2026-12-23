@@ -16,8 +16,6 @@ function shot(src, crop, box, { cls = '', alt = '', attrs = '', bg = '', defer =
   return `<span class="shot ${cls}${ok ? ' ok' : ''}"${bg ? ` style="--lq:url(${bg})"` : ''}${motion ? ` data-motion="${motion}"` : ''}><img ${defer && !ok ? 'data-src' : 'src'}="${src}" alt="${alt}" width="${crop[0]}" height="${crop[1]}" style="${fit(crop, box)}" decoding="async" draggable="false" ${attrs}></span>`;
 }
 export const boardShot = (cs, o) => shot(`./assets/boards/board-${cs.code}.webp?v=${VERSION}`, BOARD_CROP[cs.code], BOARD, { bg: lqip(cs.code), motion: MOTION.includes(cs.code) ? media(`motion/cover-${cs.code}.mp4`) : '', ...o });
-export const boardBg = cs => media(`boards/bg-${cs.code}.webp`);
-export const filmSrc = (cs, i) => media(`motion/film-${cs.code}-${i}.mp4`);
 export const clueShot = (cs, k) => shot(`./assets/clues/clue-${cs.code}-${k}.webp?v=${VERSION}`, CLUE_CROP_ODD[`${cs.code}-${k}`] || CLUE_CROP, CLUE, { cls: 'clue-img', attrs: 'loading="lazy"' });
 
 // Ảnh hoãn tải (data-src) chỉ bắt đầu tải khi được gọi tới.

@@ -4,9 +4,8 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 
 ## Nguồn chung
 
-- [SilverPalace.life](https://silverpalace.life/database/cases/): manh mối, bảng suy luận, tóm tắt sự thật, danh sách nhiệm vụ
+- [SilverPalace.life](https://silverpalace.life/database/cases/): manh mối, bảng suy luận, tóm tắt sự thật, danh sách nhiệm vụ, clip gốc trong game dùng làm ảnh động của Vụ án chính
 - [Kaiden.gg](https://www.kaiden.gg/silver-palace/cases/): ảnh Bảng bằng chứng và biểu tượng manh mối
-- Bản ghi màn hình Bảng bằng chứng trong game (tự ghi ngày 23.12.2026, bản tiếng Anh): ảnh động, phim phát lại, lời dẫn và cách nối các ô trên bảng của mục Vụ án chính
 - [Silver Palace Meta](https://www.silverpalacemeta.com/): các bước điều tra
 - [Allthings.how: Newspaper Guide](https://allthings.how/silver-palace-newspaper-guide-rewards-and-all-53-stories/): mẩu tin sau vụ án
 - [Kênh Mobile Game trên YouTube](https://www.youtube.com/watch?v=Zej19AcGJZo): video playthrough, nguồn đọc lời thoại trong game

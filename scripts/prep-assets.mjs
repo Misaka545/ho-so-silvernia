@@ -11,24 +11,22 @@ const out = 'public/assets';
 
 // Ô tranh của bảng theo cỡ file gốc, lấn vào 1px để mép khung không lem vào tranh.
 const boardCrop = (w, h) => ({
-  640: [w, h, 0, 0, w, 343],                           // Main Cases: khung hình đầu của ảnh động ghi từ game
   1000: [w, h, 57, 47, 886, 474],                      // khung thường
   1008: [w, h, 0, 0, w, h],                            // Curious Deduction: không khung
   1148: [w, h, 27, 11, 1094, 585],                     // Old Tales: viền tối mờ quanh mép
-  1204: [w, h, 71, 53, 1062, 568]                      // vụ phụ kiểu "Side"
+  1204: [w, h, 71, 53, 1062, 568],                     // vụ phụ kiểu "Side"
+  1280: [w, h, 0, 0, 1280, 686]                        // Main Cases: khung đầu của ảnh động, đã cắt bỏ viền
 })[w];
 
 for (const d of ['boards', 'clues']) {
   await rm(join(out, d), { recursive: true, force: true });
   await mkdir(join(out, d), { recursive: true });
 }
-const files = (await readdir(src)).filter(f => /^(board|bg|clue)-.+\.webp$/.test(f)).sort();
+const files = (await readdir(src)).filter(f => /^(board|clue)-.+\.webp$/.test(f)).sort();
 const boards = {}, clues = {}, lqip = {}, hash = createHash('sha256');
 for (const f of files) {
   const buf = await readFile(join(src, f));
   hash.update(f).update(buf);
-  // bg-: hoạ tiết nền của Bảng bằng chứng (Vụ án chính), dùng nguyên ảnh.
-  if (f.startsWith('bg-')) { await writeFile(join(out, 'boards', f), buf); continue; }
   const { width: w, height: h } = await sharp(buf).metadata();
   const key = f.replace(/^(board|clue)-|\.webp$/g, '');
   if (f.startsWith('board-')) {
@@ -44,11 +42,11 @@ for (const f of files) {
     await writeFile(join(out, 'clues', f), buf);
   }
 }
-// Ảnh động và phim phát lại (cover-<mã vụ>.mp4, film-<mã vụ>-<số>.mp4) để thẳng trong public/assets/motion, không có bản gốc riêng.
+// Ảnh động để thẳng trong public/assets/motion, mỗi vụ hai bản: cover-<mã vụ>.av1.mp4 (nhẹ hơn) và cover-<mã vụ>.mp4 (H.264, cho máy không đọc được AV1).
 const motion = [];
 for (const f of (await readdir(join(out, 'motion'))).sort()) {
   hash.update(f).update(await readFile(join(out, 'motion', f)));
-  if (f.startsWith('cover-')) motion.push(+f.slice(6, 10));
+  if (/^cover-\d+\.mp4$/.test(f)) motion.push(+f.slice(6, 10));
 }
 // Phần lớn manh mối chung một ô cắt: chỉ ghi những ảnh khác ô đó.
 const count = {};
