@@ -16,8 +16,8 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 
 ## Vụ án chính 01: Vụ tro tàn vô danh (The Nameless Ashes Case)
 
-- [Silver Palace 1.0 - Act 1: The Return | Main Story Walkthrough (kênh Arie seventline)](https://www.youtube.com/watch?v=lJ8fWHDbTOs): playthrough trọn Act I, nguồn lời thoại và ảnh manh mối
-- [Silver Palace 1.0 - Full Game Playthrough (Female MC) (kênh Segiri)](https://www.youtube.com/watch?v=w66TBiNwSu0): bản chơi nhân vật chính nữ, nguồn ảnh manh mối có nhân vật chính và ranh giới các Cảnh
+- [Silver Palace 1.0 - Act 1: The Return | Main Story Walkthrough (kênh Arie seventline)](https://www.youtube.com/watch?v=lJ8fWHDbTOs): playthrough trọn Act I, nguồn lời thoại
+- [Silver Palace 1.0 - Full Game Playthrough (Female MC) (kênh Segiri)](https://www.youtube.com/watch?v=w66TBiNwSu0): bản chơi nhân vật chính nữ, nguồn ảnh manh mối và ranh giới các Cảnh
 - [SilverPalace.life: danh sách vụ án](https://silverpalace.life/database/cases/): giới thiệu vụ và ảnh vụ (mục Main Cases)
 - [SilverPalace.life: danh sách nhiệm vụ](https://silverpalace.life/database/quests/): các nhiệm vụ chính The Return, Case File, Assistant và thứ tự chương I
 - [Kaiden.gg: The Nameless Ashes Case](https://www.kaiden.gg/silver-palace/cases/the-nameless-ashes-case-1001/): giới thiệu vụ
