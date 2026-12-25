@@ -128,6 +128,8 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 
 - [Untold Cases Part 2 (kênh Mobile Game)](https://www.youtube.com/watch?v=Zej19AcGJZo&t=1739s): playthrough từ 28:59
 - [Milagro de los canales (kênh Ese_Uri ES)](https://www.youtube.com/watch?v=kYgqOOUJFcY): trọn vụ, cả hai kết, phụ đề tiếng Tây Ban Nha
+- [Miracle of the Waterways (kênh SolareVR)](https://www.youtube.com/watch?v=sEn5pwB_Fus): lời thoại tiếng Anh ở phần kết
+- [Miracle of the Waterways (kênh Gachahub)](https://www.youtube.com/watch?v=dD_I19BvkHQ): playthrough, lời thoại tiếng Anh
 - [SilverPalace.life: Miracle of the Waterways](https://silverpalace.life/database/cases/miracle-of-the-waterways/): manh mối, bảng suy luận, tóm tắt sự thật
 - [Kaiden.gg: Miracle of the Waterways](https://www.kaiden.gg/silver-palace/cases/miracle-in-the-waterway-2010/): ảnh Bảng bằng chứng và manh mối
 
@@ -157,6 +159,7 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 - [Kith, Kin, and Craftsmanship: The Fruits of Wrath Ending (kênh Mobile Game)](https://www.youtube.com/watch?v=0I6vPDh0_vQ): playthrough vụ án và kết khác
 - [Untold Cases Part 1 (kênh Mobile Game)](https://www.youtube.com/watch?v=Yb-KECGBxj4&t=360s): kết thật, từ 6:00
 - [Familia, parentesco y artesanía (kênh Ese_Uri ES)](https://www.youtube.com/watch?v=HNYE0VEJz4k): trọn vụ, cả hai kết, phụ đề tiếng Tây Ban Nha
+- [Bản phát trực tiếp tiếng Anh (kênh CGInferno)](https://www.youtube.com/watch?v=l-8Co_4a_No&t=8790s): phần đầu vụ, từ 2:26:30
 - [SilverPalace.life: Kith, Kin, and Craftsmanship](https://silverpalace.life/database/cases/kith-kin-and-craftsmanship/): manh mối, bảng suy luận, tóm tắt sự thật
 - [Kaiden.gg: House of the Artisan](https://www.kaiden.gg/silver-palace/cases/house-of-the-artisan-2014/): ảnh Bảng bằng chứng và manh mối (Kaiden.gg dùng tên này cho vụ)
 
@@ -165,6 +168,8 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 - [Descriptive Notation: All 6 Clues & Evidence Board Solution (kênh Mobile Game)](https://www.youtube.com/watch?v=kP3iing9HMQ): playthrough vụ án và kết thật
 - [Untold Cases Part 1 (kênh Mobile Game)](https://www.youtube.com/watch?v=Yb-KECGBxj4&t=455s): kết khác, từ 7:35
 - [Notación descriptiva (kênh Ese_Uri ES)](https://www.youtube.com/watch?v=wqiXFklMpIY): trọn vụ, cả hai kết, phụ đề tiếng Tây Ban Nha
+- [Bản phát trực tiếp tiếng Anh (kênh CGInferno)](https://www.youtube.com/watch?v=l-8Co_4a_No&t=6090s): phần manh mối, từ 1:41:30
+- [Legend of the Werehound Quest Guide (kênh Ren & Ryl)](https://www.youtube.com/watch?v=2T_d_8l85aw&t=940s): lời thoại mở đầu vụ, tiếng Anh, từ 15:40
 - [SilverPalace.life: Descriptive Notation](https://silverpalace.life/database/cases/descriptive-notation/): manh mối, bảng suy luận, tóm tắt sự thật
 - [Kaiden.gg: Descriptive Notation](https://www.kaiden.gg/silver-palace/cases/descriptive-notation-2015/): ảnh Bảng bằng chứng và manh mối
 
