@@ -2759,7 +2759,7 @@ export const cases = [
         '– … Nhưng thưa Thám tử, ở đây làm gì có thứ gì giết được ông ấy! – cô hầu gái cãi.',
         '– Điều đó chỉ đúng một phần. Giờ nó đã biến mất, nhưng hung khí đúng là từng ở trong nhà này.',
         'Một máy Glacies Reactor và một chiếc khăn. Nhúng ướt khăn, làm đông nó lại là dùng được như dùi cui, xong việc thì lau sạch rồi để băng tan. Mà người làm được chuyện đó chỉ có cô.',
-        '– Thấy chưa! – viên cảnh sát thận trọng reo lên. Người kia thì nhắc vẫn cần bằng chứng, vì giờ họ chỉ có một cái khăn bình thường.',
+        '– Tôi nói đúng mà! – viên cảnh sát thận trọng reo lên. Người kia thì nhắc vẫn cần bằng chứng, vì giờ họ chỉ có một cái khăn bình thường.',
         'Bằng chứng là bàn tay cô. Cóng tay vì dùng máy chưa quen thì thường bị cả một mảng rộng, không chỉ ở chỗ giữa ngón cái và ngón trỏ. Còn vết máu trên bệ lò sưởi là do cô bôi lên. Nếu ông tự đập đầu vào đá, máu phải bắn khắp phòng, chứ không quệt thành một đường.',
         'Cô hầu gái không cãi nữa.',
         '– … Một đứa hầu gái không xu dính túi thì trốn đi đâu? – cô nói khẽ. – Vừa thấy Thám tử tới, tôi đã biết thế là hết. Cô nói đúng. Tôi đã giết ông chủ.',
@@ -2860,11 +2860,11 @@ export const cases = [
         '– Cô có nghe mình đang nói gì không? – anh ta kêu lên. – Có mỗi mẩu giấy báo! Rồi cô còn bịa ra chuyện gì nữa đây?',
         '– Anh nói đúng. Không có bằng chứng thì chỉ là đoán mò… Vậy sao không nhờ anh cảnh sát đây mang mẩu báo về Sở xét nghiệm? Như thế ta sẽ biết mấy vết ố đó có dính máu của cha anh không.',
         'Đánh cha xong, anh đổ cát ra đất rồi đập vỡ chậu hoa để che dấu vết. Nó chưa từng nằm trên bệ cửa sổ mà do anh lấy từ dưới nhà, cô nói tiếp, còn cát và sỏi trên mặt đất là phần còn lại của món hung khí.',
-        '– Cô thì biết gì! Nhà này mở tiệm hoa, đất trồng nào chẳng có cát với sỏi! – Rồi anh ta quay sang em gái. – Em nói là anh đúng đi.',
-        '– Anh sai rồi – cô đáp.',
+        '– Cô thì biết gì! Nhà này mở tiệm hoa, đất trồng nào chẳng có cát với sỏi! – Rồi anh ta quay sang em gái. – Nói với họ đi! Nói là anh đúng đi!',
+        '– Không, anh à. Anh sai rồi – cô đáp.',
         'Đất trồng tulip thì cần cát thô để thoát nước cho rễ khỏi úng, còn giống hồng này phải có đất ẩm, nhiều cát như thế nó sẽ héo rồi chết.',
-        '– Anh giận cha không cho vay tiền mở cửa hàng, nhưng anh làm gì có kinh nghiệm… Anh giận cha không giao tiệm cho mình, vậy mà cả những điều cơ bản nhất về trồng hoa trong chậu, anh cũng chưa bao giờ chịu học…',
-        '– Đủ rồi, im đi!',
+        '– Anh giận cha không cho vay tiền mở cửa hàng, nhưng anh có đủ kinh nghiệm để làm nên chuyện đâu. Anh giận cha không giao tiệm cho mình, vậy mà cả những điều cơ bản nhất về trồng hoa trong chậu, anh cũng chưa bao giờ chịu học…',
+        '– Đủ rồi! Im đi!',
         'Anh ta gào lên rằng nếu tay cảnh sát kia không xía vào thì mình đã kịp bảo đảm lão già ngừng thở rồi. Rằng ai cũng như lão, phán xét anh ta, coi thường anh ta!',
         '– Thế đủ rồi – viên cảnh sát ngắt lời. – Về Sở mà than tiếp.',
         'Khi chỉ còn hai người, cô con gái vẫn không tin nổi anh mình oán cha tới vậy. Nếu Thám tử không tìm ra sự thật, dù cha cô có hồi phục thì sớm muộn gì anh cô cũng ra tay lần nữa. Thám tử cầu mong ông Harold sẽ tỉnh lại. Cô cảm ơn, bảo mình cũng mong thế, rồi vội chào để kịp chuyến xe vào bệnh viện.'
@@ -3066,8 +3066,8 @@ export const cases = [
     story: [
       { h: 'Tờ báo bị giật', p: [
         'Một tên côn đồ giật tờ báo trên tay một đứa trẻ, ngay giữa South Church Quarter. Thám tử hỏi sao lại đi cướp báo của con nít.',
-        '– Kệ tôi – hắn gắt. – Tôi thích giật thì giật.',
-        'May mà tờ báo không suy suyển gì. Trước khi trả lại cho đứa trẻ, cô kịp đọc <span class="clue" data-clue="column">một chuyên mục</span> kể về những việc làm của “Người hùng Móng ngựa”. Quà của vị ân nhân bí ẩn này chẳng đáng bao nhiêu tiền, nhưng món nào cũng đúng thứ người nhận đang cần, nên ai nấy đều hết lời khen ngợi.',
+        '– … Kệ tôi – hắn giật mình đáp. – Tôi chỉ thích giật thôi!',
+        'Hai tên đi cùng cũng vung ống sắt xông vào, nhưng chẳng tên nào trụ được lâu. May mà tờ báo không suy suyển gì. Trước khi trả lại cho đứa trẻ, cô kịp đọc <span class="clue" data-clue="column">một chuyên mục</span> kể về những việc làm của “Người hùng Móng ngựa”. Quà của vị ân nhân bí ẩn này chẳng đáng bao nhiêu tiền, nhưng món nào cũng đúng thứ người nhận đang cần, nên ai nấy đều hết lời khen ngợi.',
         'Một người biết rõ từng nhà đang thiếu gì, mà không nhà nào biết mặt. Thám tử tò mò. Cô quyết định đi dọc Dayfair Way, gõ cửa từng nhà, lục từng con hẻm ở phía nam để tìm hiểu thêm.'
       ] },
       { h: 'Những món quà mang dấu móng ngựa', p: [
