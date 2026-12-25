@@ -79,7 +79,7 @@ Hồi II của chương I “Burned to Cinders”, mã 1003 trên Kaiden.gg. Ba 
 
 ## Vụ án chính 03: Vụ trộm Ngân hàng Hoàng gia (Theft at the Royal Bank)
 
-Hồi III của chương I, mã 1004 trên Kaiden.gg. Ba Cảnh: Going Deeper (đọc sổ của Grimm, tiệm bánh phố Felix, Ngân hàng Hoàng gia, bắt Boulden), Trust (một ngày ở phố Four Crowns, Munin ngất, phòng khám Firtho), Gambit (bệnh viện Skea, cái chết của Romme, phép thử chiếc giày). Vụ ngân hàng khép lại ở giữa Hồi, nên hai Cảnh sau nằm trong trường `after` (phần truyện sau phần kết); trang đọc hiển thị chúng sau phần kết, trước Manh mối.
+Hồi III của chương I, mã 1004 trên Kaiden.gg. Ba Cảnh: Going Deeper (đọc sổ của Grimm, tiệm bánh khu Felix, Ngân hàng Hoàng gia, bắt Boulden), Trust (một ngày ở phố Four Crowns, Munin ngất, phòng khám Firtho), Gambit (bệnh viện Skea, cái chết của Romme, phép thử chiếc giày). Vụ ngân hàng khép lại ở giữa Hồi, nên hai Cảnh sau nằm trong trường `after` (phần truyện sau phần kết); trang đọc hiển thị chúng sau phần kết, trước Manh mối.
 
 **Đã đối chiếu.** Lời thoại theo video “Silver Palace 1.0 - Act 3: Going Deeper” của kênh Arie seventline (trọn Act III, 1:46:20, mở bằng thẻ tiêu đề “Act III”), đối chiếu với đoạn tương ứng trong bản nhân vật nữ của kênh Segiri (khoảng 2:36:00–4:09:00) ở những chỗ có thể khác theo giới tính hoặc lựa chọn. Ranh giới Cảnh theo tên nhiệm vụ ở góc màn hình bản Arie: “Going Deeper · Try to meet with Boulden” lúc 25:00, “Trust · Ride the carriage to its destination” lúc 45:00, “Gambit · Go to Skea Private Hospital” lúc 1:18:40. Năm manh mối, hai bước suy luận và cảnh kết lấy theo trang vụ trên SilverPalace.life (tên Daniel Boulden, con trai Jerry, Siêu trộm Picatrix theo trang ấy).
 
@@ -126,7 +126,7 @@ Hồi IV của chương I, mã 1005 trên Kaiden.gg. Bốn Cảnh: Informant (v�
 
 **Nguồn.** Xem [source.md](../source.md).
 
-## Vụ án chính 05: Vụ án Cinderella (Cinderellas Case)
+## Vụ án chính 05: Vụ án những Cinderella (Cinderellas Case)
 
 Hồi V của chương I, mã 1006 trên Kaiden.gg (tên vụ trong game viết “Cinderellas Case”, không có dấu nháy). Hai Cảnh: Off the Rails (tỉnh dậy trên chuyến tàu đêm của công ty đường sắt Boulden cùng Grimm, giải câu đố bạc bị trộm, chặn Vorsch, Munin bắn Ashley) và Her Heart (ký ức của Ashley, trận đấu với Cinderella, Paraffin lộ mặt, Hugin xuất hiện, trận nổ). Nhiệm vụ Off the Rails bắt đầu từ cuối Hồi IV (bến cảng Bridgehead) và kéo sang Hồi V; Her Heart kết thúc ở thẻ tiêu đề Hồi VI. Vụ khép lại ở giữa Cảnh Off the Rails; phần sau nằm trong trường `after`.
 
@@ -190,7 +190,7 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 
 **Nguồn.** Xem [source.md](../source.md).
 
-## Kỳ án bên lề 03: Cùng bình, khác phận (One Pot, Parted Fates)
+## Kỳ án bên lề 03: Hai số phận (One Pot, Parted Fates)
 
 **Đã đối chiếu.** Đối chiếu với playthrough: Thám tử nhận ra ngay từ đầu “nạn nhân” còn thở và vẫn tỉnh; người bạn đi cùng là người kể chuyện nạn nhân nôn; sau lời giải, Eleanor ngồi dậy chỉnh lại váy áo; sau đó Thám tử nói chuyện với hai quý bà trước cửa quán. Người chơi cũng đã xác nhận phần kết là màn kịch dàn dựng.
 
@@ -311,7 +311,7 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 
 **Chưa có nguồn xác nhận.**
 
-- “Thần Đường Thủy” là tên dịch của Waterway God; game không giải thích thêm về giáo phái này. Mô tả “Vòng dây thừng” lấy từ thẻ manh mối.
+- “Thủy Thần” là tên dịch của Waterway God; game không giải thích thêm về giáo phái này. Mô tả “Vòng dây thừng” lấy từ thẻ manh mối.
 
 **Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
 
@@ -519,7 +519,7 @@ Vụ thứ hai của mục Old Tales (Chuyện xưa) trên SilverPalace.life, m�
 - Truyện coi cô bé ở cảnh mở đầu là người kể trong thẻ “Lời kể của cô bé”. Cảnh mở đầu diễn ra ở một đài phun nước và Thám tử nhắc lại lời cô, nhưng video không cho thấy cảnh lấy lời khai.
 - Bảng trong game ghi Quảng trường Đài phun nước nằm cạnh “Central Toroid số 5”, còn SilverPalace.life ghi là trước Phòng triển lãm Ribot Motors. Truyện không ghi địa điểm cụ thể.
 - Thẻ “Người chồng đòi bảo hiểm” ghi gặp ông ở ngã tư, nhưng trong video Thám tử nhắc lại là gặp ông Bell “bên ngoài công ty bảo hiểm”.
-- Khi hỏi vợ chồng Bell, người chơi bỏ qua hai câu “Strange phenomena” và “Means of escape”, nên chưa rõ “mánh khóe với Reactor” của họ là gì. Truyện chỉ nhắc tên.
+- Người chơi bỏ qua hai câu “Strange phenomena” và “Means of escape” khi hỏi vợ chồng Bell. Lời giải thích về Reactor (gặp chuyện thì đập vỡ một cỗ, Silverium chảy ra, mấy cỗ thử nghiệm cũ) lấy từ mục thoại của SilverPalace.life, chưa thấy trên video.
 - Trong nhà kho, Thám tử hỏi ai đó “Rốt cuộc anh là ai? Đâu phải ai cũng biết soạn một bản kiến nghị như thế”. Chưa rõ câu này nói với ai (có thể liên quan tới người xin chữ ký và “các tổ chức cơ sở” trong văn bản của UMI), nên truyện không viết.
 - Thông báo cắt điện ghi “từ ngày mùng ba tháng này”, còn thẻ manh mối nói nó có từ trước khi “thực thể” xuất hiện. Truyện giữ cả hai chi tiết, không suy ra mốc thời gian.
 
@@ -542,8 +542,8 @@ Vụ thứ ba và cuối cùng của mục Old Tales (Chuyện xưa) trên Silve
 
 **Chưa có nguồn xác nhận.**
 
-- Không có video nào cho thấy cảnh Thám tử gặp bà Mita, ông Nelson, Torin, cậu bán hàng, hay cảnh ở Quảng trường Belfry. Truyện chỉ kể lại nội dung thẻ manh mối, không thêm lời thoại.
-- Không rõ Thám tử biết chuyện “lời nguyền móng ngựa” bằng cách nào (hỏi đám côn đồ, đọc được giấy tờ hay đối đầu với chúng). Truyện chỉ ghi “lần theo đám côn đồ ở Quảng trường Belfry”.
+- Không có video nào cho thấy cảnh Thám tử gặp bà Mita, ông Nelson, Torin, cậu bán hàng, hay cảnh ở Quảng trường Belfry. Bốn cảnh đầu chỉ kể lại nội dung thẻ manh mối, không thêm lời thoại.
+- Đoạn thoại với Alex ở Quảng trường Belfry (đám côn đồ hiểu ngược móng ngựa, và vì sao chúng làm vậy) lấy từ mục thoại của SilverPalace.life (nhiệm vụ Good Deeds Need No Acclaim), chưa thấy trên video.
 - Không rõ tên côn đồ giật báo ở cảnh mở đầu có thuộc đám ở Quảng trường Belfry hay không, và Thám tử xử lý hắn thế nào.
 - Bảng trong game chỉ nói có “mối liên hệ lạ lùng” giữa thứ được và thứ mất, rồi hỏi vì sao côn đồ lại giúp người ta “đổi quà”; không câu nào nói thẳng món nào là của ai. Vòng đổi đồ trong truyện (bàn của Torin sang bà Mita, lọ muối của bà Mita sang ông Nelson, mũ của ông Nelson sang Torin) theo bài hướng dẫn của ShowGamer (20.12.2026) và khớp với ba cặp được, mất trên thẻ manh mối, nên truyện viết thành suy luận của Thám tử.
 
@@ -564,9 +564,10 @@ Vụ thứ ba và cuối cùng của mục Old Tales (Chuyện xưa) trên Silve
 | Vụ trộm Ngân hàng Hoàng gia | Theft at the Royal Bank |
 | Siêu trộm | Rogue |
 | Thư báo trước | Calling Card |
+| MISS (giữ nguyên) | Maid Institute, Society, and Services |
 | Bệnh viện tư Skea | Skea Private Hospital |
 | Chất chống cháy | Fireproofing Agent |
-| Viên Giám sát (Rex) | Superintendent |
+| Cảnh sát trưởng (Rex) | Superintendent |
 | Cung điện ký ức | Mind Palace |
 | Hồ sơ vụ án | Case File |
 | Dấu vết trong tro | Traces in the Ashes |
@@ -595,13 +596,13 @@ Vụ thứ ba và cuối cùng của mục Old Tales (Chuyện xưa) trên Silve
 | Tình yêu không lối thoát | Inescapable Love |
 | Tình yêu tìm đường thoát | Love Seeking Flight |
 | Máy Glacies Reactor | Glacies Reactor |
-| Kinh gia truyền | (family) scripture |
+| Cuốn kinh của gia tộc | (family) scripture |
 | Chứng hóa thú | Theriomania |
 | Tận tụy chết người | Lethal Devotion |
 | Sức mạnh của tin dữ | The Power of Bad News |
 | Miếng ăn nhiễm độc | The Tainted Morsel |
 | Khúc ai ca cho con chó dại | Dirge for a Mad Hound |
-| Thần Đường Thủy | Waterway God |
+| Thủy Thần | Waterway God |
 | Mánh khóe của kẻ bịp | A Charlatan's Trick |
 | Phép màu thần thánh | A Divine Miracle |
 | Sở Cảnh sát | Constabulary |
@@ -652,7 +653,7 @@ Vụ thứ ba và cuối cùng của mục Old Tales (Chuyện xưa) trên Silve
 | Lời nguyền móng ngựa | The Horseshoe Curse |
 | Quảng trường Belfry | Belfry Square |
 | Thám tử đang lên | Rising Detective |
-| Vụ án Cinderella | Cinderellas Case |
+| Vụ án những Cinderella (lời kể gọi tắt “vụ Cinderella”) | Cinderellas Case |
 | Kẻ Thuần khiết | Purist |
 | Paraffin | Paraffin |
 | Đoàn tàu | Train |
@@ -714,3 +715,5 @@ Vụ thứ ba và cuối cùng của mục Old Tales (Chuyện xưa) trên Silve
 - 25.12.2026: đọc lại 106 dòng thoại ở trên bằng phụ đề hiện trên khung hình (Antigravity chép, soi lại các câu lệch), vì phụ đề tự động nghe sai vài chỗ. Sửa người nói ở ba câu: Munin là người ở lại chặn đám tay sai trên tàu (không phải Grimm), Hugin nói câu “Giá nào cũng được” ở phòng khám, Munin nói câu “Chúng ta biết bọn chúng đã làm gì” ở Sở Cảnh sát. Sửa nghĩa: ba tên côn đồ khác màu tóc (“barnet”), không phải màu áo hay màu khăn; Ashley mới là người viết lại câu đố (“You rewrote it”). Câu của Hugin ở vụ 06 có hai nhánh theo lựa chọn của người chơi, truyện theo nhánh của Segiri (“I will follow the clues beside you”). Còn bốn dòng chưa đọc được phụ đề trên khung hình.
 - 25.12.2026: đối chiếu 158 dòng thoại của 20 vụ không lồng tiếng với phụ đề trên khung hình (Antigravity chép nguyên văn, so lại từng dòng), sửa khoảng 120 chỗ cho sát lời gốc. 51 dòng có bản tiếng Anh (6 dòng bị cắt giữa câu), 101 dòng chỉ thấy bản tiếng Tây Ban Nha chính thức (4 dòng bị cắt), năm dòng chưa thấy khung hình, một dòng (Chuyện xưa 03) chỉ có bản giao diện tiếng Nhật. Sửa ý ở vài chỗ: vị khách đêm mưa tự xưng là tổ tiên nhà Williams (Kỳ án bên lề 05); lệnh “dẫn mấy đứa còn lại đi” là tay trùm nói với đàn em, không phải với Thám tử (12); Rex nói “fairness”, tức công bằng, không phải công lý (Chuyện xưa 01).
 - 26.12.2026: tìm được sáu dòng thoại còn thiếu bằng cách lấy khung hình dày hơn ở đúng đoạn. Năm dòng (Kỳ án bên lề 15, 16, 17) có bản tiếng Tây Ban Nha, một dòng (Chuyện xưa 03) có bản giao diện tiếng Nhật. Các bản chơi tiếng Anh đã xem đều bấm lướt qua mấy câu này, và chưa có bản tiếng Anh nào quay vụ móng ngựa. Sửa lời theo khung hình ở Kỳ án bên lề 16, 17 và Chuyện xưa 03; vụ móng ngựa thêm trận đánh ngắn với ba tên côn đồ trước khi lấy lại tờ báo.
+- 26.12.2026: rà dịch thuật và bản địa hóa cả 28 vụ, sửa khoảng 170 chỗ: câu lệch nghĩa, chỗ dễ đọc nhầm người, từ lạc thời, thoại còn mùi dịch, thuật ngữ (Thủy Thần, Cảnh sát trưởng Rex, vụ “Hai số phận”). MISS, Belfry, Reactor, Silverium là tên riêng nên giữ nguyên, có chú giải ngắn ở lần đầu.
+- 26.12.2026: xem lại video ở các chỗ truyện tự vênh. Sửa nghĩa ở Vụ án chính 03 (306 là số kỳ sát hạch của MISS, và Ashley là người so với Alf), 05 (ảo ảnh ở phòng y tế gồm bàn mổ rồi mới tới bến cảng), 06 (câu “thân thể cần thời gian để hồi phục” là Hugin nói với Paraffin, người nói suy ra từ hình và giọng vì phụ đề không ghi tên). Thống nhất con dao dài hai mươi phân ở Kỳ án bên lề 14 (câu suy luận trong game ghi 21, lúc khám ghi 8 inch) và mực nước ở 12.

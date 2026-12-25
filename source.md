@@ -42,7 +42,7 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 - [Silver Palace 1.0 - Full Game Playthrough (Female MC) (kênh Segiri)](https://www.youtube.com/watch?v=w66TBiNwSu0): đoạn vũ hội (khoảng 4:12:00–4:31:00) và Act IV (từ 7:37:14), đối chiếu theo bản nhân vật nữ
 - [SilverPalace.life: Case of the Rising Detective's Death](https://silverpalace.life/database/cases/case-of-the-rising-detectives-death/): sáu thẻ manh mối, các bước suy luận, cảnh kết, ảnh bảng, ảnh manh mối và ảnh kết
 
-## Vụ án chính 05: Vụ án Cinderella (Cinderellas Case)
+## Vụ án chính 05: Vụ án những Cinderella (Cinderellas Case)
 
 - [Silver Palace 1.0 - Act 5: Off the Rails | Main Story Walkthrough (kênh Arie seventline)](https://www.youtube.com/watch?v=6aFY0YcZeQo): trọn Act V, nguồn lời thoại
 - [Silver Palace 1.0 - Act 6: Farewell (Ending) | Main Story Walkthrough (kênh Arie seventline)](https://www.youtube.com/watch?v=dLpZyEhgSuM): đầu video, để xác định điểm kết của Hồi V
@@ -70,7 +70,7 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 - [SilverPalace.life: danh sách nhiệm vụ](https://silverpalace.life/database/quests/): điều kiện mở và các bước của nhiệm vụ
 - [Kaiden.gg: Death of a Writer](https://www.kaiden.gg/silver-palace/cases/death-of-a-writer-2002/): ảnh Bảng bằng chứng và manh mối
 
-## Kỳ án bên lề 03: Cùng bình, khác phận (One Pot, Parted Fates)
+## Kỳ án bên lề 03: Hai số phận (One Pot, Parted Fates)
 
 - [Untold Cases Part 2 (kênh Mobile Game)](https://www.youtube.com/watch?v=Zej19AcGJZo&t=375s): playthrough từ 6:15, đọc lời thoại trong game
 - [SilverPalace.life: One Pot, Parted Fates](https://silverpalace.life/database/cases/one-pot-parted-fates/): manh mối, bảng suy luận, tóm tắt sự thật
@@ -221,11 +221,13 @@ Danh sách nguồn của dự án Hồ sơ Silvernia: trang dữ liệu, ảnh v
 - [How to Trigger The Extraterrestrial Tales Case (kênh Dandruff)](https://www.youtube.com/watch?v=0-YH-zhHKsQ): cảnh kích hoạt vụ ở Quảng trường Đài phun nước
 - [Silver Palace - Extraterrestrial Tales (Hidden Side Quest) (kênh Khye)](https://www.youtube.com/watch?v=Bzht-deip_o): playthrough từ lúc bảng có 4/8 manh mối tới cảnh kết
 - [SilverPalace.life: Extraterrestrial Tales](https://silverpalace.life/database/cases/extraterrestrial-tales/): manh mối, bảng suy luận, cảnh kết
+- [SilverPalace.life: danh sách nhiệm vụ](https://silverpalace.life/database/quests/): lời thoại của vợ chồng Bell (Beyond the Ether and Into the Real)
 - [Kaiden.gg: Extraterrestrial Tales](https://www.kaiden.gg/silver-palace/cases/extraterrestrial-tales-4002/): ảnh Bảng bằng chứng và manh mối
 
 ## Chuyện xưa 03: Bí ẩn móng ngựa (The Horseshoe Enigma)
 
 - [Evidence Board All 18 Untold Cases/ Curiosities Locations Guide (kênh Takamine Sho)](https://www.youtube.com/watch?v=O56Yw5y42yA&t=261s): cảnh kích hoạt vụ ở South Church Quarter (giao diện tiếng Nhật)
 - [SilverPalace.life: The Horseshoe Enigma](https://silverpalace.life/database/cases/the-horseshoe-enigma/): manh mối, bảng suy luận, cảnh kết
+- [SilverPalace.life: danh sách nhiệm vụ](https://silverpalace.life/database/quests/): lời thoại với Alex (Good Deeds Need No Acclaim)
 - [Kaiden.gg: The Horseshoe Enigma](https://www.kaiden.gg/silver-palace/cases/the-horseshoe-enigma-4003/): ảnh Bảng bằng chứng và manh mối
 - [ShowGamer: The Horseshoe Enigma: All 8 Clues and Answers](https://showgamer.com/en/guides/9974-tayna-podkovy-v-silver-palace-gde-nayti-vse-vosem-ulik): vòng đổi đồ giữa ba người nhận quà
