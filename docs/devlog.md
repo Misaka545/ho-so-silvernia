@@ -294,11 +294,8 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 
 - Cô hầu gái nghiêm nghị là người của phu nhân Eleanor, được bà cử tới chăm sóc Dersey. Mẹ Dersey là em hoặc chị của phu nhân, đã cắt đứt với gia đình hơn mười năm.
 - Có bác sĩ của phu nhân chăm sóc, Dersey sẽ sớm qua khỏi.
-- Truyện dừng ở câu “Celine chọn đúng ngày hôm nay”, chưa kể cảnh Thám tử vạch tội và lời thú nhận của Celine, dù kịch bản có đủ.
-
-**Chưa có nguồn xác nhận.**
-
-- Lời bác sĩ không có trong video; chi tiết sợi thực vật lấy từ thẻ manh mối.
+- Phần “Lời thú nhận của Celine” theo đúng đoạn cuối của kịch bản (80461-2), Antigravity so lại từng câu với lời gốc. Đầu truyện thêm chuyện mẹ Dersey cắt đứt với gia đình và Celine không hề biết anh có người dì (80461-0), vì lời thú nhận nhắc tới.
+- Lời bác sĩ có trong kịch bản (80461-1): sợi thực vật chỉ có rất ít, và chỉ ở đầu ngón tay, không có ở miệng hay mũi.
 
 **Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
 
@@ -723,3 +720,4 @@ Vụ thứ ba và cuối cùng của mục Old Tales (Chuyện xưa) trên Silve
 - 26.12.2026: rà dịch thuật và bản địa hóa cả 28 vụ, sửa khoảng 170 chỗ: câu lệch nghĩa, chỗ dễ đọc nhầm người, từ lạc thời, thoại còn mùi dịch, thuật ngữ (Thủy Thần, Cảnh sát trưởng Rex, vụ “Hai số phận”). MISS, Belfry, Reactor, Silverium là tên riêng nên giữ nguyên, có chú giải ngắn ở lần đầu.
 - 26.12.2026: xem lại video ở các chỗ truyện tự vênh. Sửa nghĩa ở Vụ án chính 03 (306 là số kỳ sát hạch của MISS, và Ashley là người so với Alf), 05 (ảo ảnh ở phòng y tế gồm bàn mổ rồi mới tới bến cảng), 06 (câu “thân thể cần thời gian để hồi phục” là Hugin nói với Paraffin, người nói suy ra từ hình và giọng vì phụ đề không ghi tên). Thống nhất con dao dài hai mươi phân ở Kỳ án bên lề 14 (câu suy luận trong game ghi 21, lúc khám ghi 8 inch) và mực nước ở 12.
 - 26.12.2026: viết lại lời kể theo bản góp ý văn phong. Vụ án chính 03, 05, 06 và Kỳ án bên lề 12, 15: trả các câu then chốt đang lẫn trong lời kể về lời thoại, dịch sát lời gốc (Antigravity chép từ bản chép lời và phụ đề trên khung hình). Bớt chỗ kể lại lời giải nhiều lần, đổi khuôn câu mở và câu kết lặp ở nhiều vụ, viết gọn Kỳ án bên lề 18 và Chuyện xưa 03. Sửa chỗ kể sai so với phụ đề: ở Vụ án chính 05, người hứa che cho cả bọn là Rachel, và câu Ashley nói giữa trận là “kẻ lừa đảo phải chịu lửa thiêu”; ở Vụ án chính 06, cuốn sổ, cung điện ký ức và ngôi mộ (xem mục của vụ).
+- 26.12.2026: Kỳ án bên lề 09 thêm phần “Lời thú nhận của Celine”.

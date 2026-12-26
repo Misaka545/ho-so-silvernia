@@ -2154,8 +2154,12 @@ export const cases = [
         'Một cô hầu gái nét mặt nghiêm nghị thở phào khi gặp Thám tử.',
         '– Gặp cô ở đây đúng là may quá! Cô có thể giúp chúng tôi làm rõ chuyện này.',
         'Cô là người của phu nhân Eleanor, được phu nhân cử tới chăm sóc Dersey, cháu ruột của bà. Anh vừa lên cơn hen nặng, đang thập tử nhất sinh.',
-        'Người dẫn đường là Celine, vợ của Dersey. Cô đưa Thám tử về nhà mình, ngay trên mấy bậc thang này, nơi bác sĩ riêng của phu nhân Eleanor đang chăm sóc chồng cô.',
-        'Dersey nằm trên giường. Cơn hen dữ dội, bình xịt quen thuộc chẳng giúp được gì. Vị bác sĩ do phu nhân cử tới là người lành nghề, và ông đã nhận ra một điều lạ. Giữa các ngón tay, dưới cả móng tay người bệnh, còn vướng <span class="clue" data-clue="fibres">những sợi thực vật</span> không rõ từ đâu.',
+        'Mẹ Dersey và phu nhân là chị em ruột, nhưng hơn mười năm trước mẹ anh đã cắt đứt với gia đình. Phu nhân không được phép liên lạc thẳng với cháu, nên bao năm nay chỉ dõi theo anh từ xa.',
+        'Đứng cạnh đó, Celine, vợ của Dersey, sụt sùi.',
+        '– Tôi là vợ anh ấy, vậy mà chẳng hề hay biết trong nhà có chuyện rạn nứt ấy… Tôi làm vợ mà tệ quá.',
+        '– Cô Celine, xin đừng quá khắt khe với mình – cô hầu gái an ủi. – Chỉ nhìn qua ngôi nhà xinh đẹp này cũng đủ thấy cô chăm sóc cậu ấy tận tụy tới đâu.',
+        'Celine kể lúc cô về tới nhà thì chồng đã thở không ra hơi, tay nắm chặt bình xịt mà chẳng đỡ được chút nào. Rồi cô đưa Thám tử vào nhà, ngay trên mấy bậc thang này, nơi bác sĩ riêng của phu nhân Eleanor đang chăm sóc chồng cô.',
+        'Dersey nằm trên giường, vẫn chưa qua cơn nguy kịch. Vị bác sĩ do phu nhân cử tới là người lành nghề, và ông đã nhận ra một điều lạ. Giữa các ngón tay, dưới cả móng tay người bệnh, còn vướng <span class="clue" data-clue="fibres">những sợi thực vật</span> không rõ từ đâu.',
         'Thám tử nhìn quanh căn nhà sạch tinh tươm. Thứ sợi ấy phải từ đâu đó mà ra.'
       ] },
       { h: 'Căn nhà sạch bong', p: [
@@ -2192,6 +2196,26 @@ export const cases = [
         'Celine gom lông đào nhồi vào bình xịt của chồng. Trong nhà không còn chiếc bình dự phòng nào dùng được, nên khi cơn hen kéo tới, chẳng gì chặn nó lại, và Dersey rơi vào nguy kịch. Xong việc, cô lấy chiếc bình khỏi người anh, rửa sạch từng sợi lông đào, rồi xếp nó về chỗ.',
         'Cái nghèo đã đẩy đôi vợ chồng trẻ xa nhau từ lâu. Hãng dược nhận lỗi về lô bình xịt hỏng, thị trường chứng khoán lại sụp đổ, chưa bao giờ có nhiều thứ để đổ tội đến thế. Celine chọn đúng ngày hôm nay.'
       ] },
+    after: [
+      { h: 'Lời thú nhận của Celine', p: [
+        '– Cô điều tra xong rồi sao, Thám tử? – cô hầu gái hỏi. – Nhìn nét mặt cô thì… chẳng lẽ cô không tìm được gì?',
+        '– Ngược lại là khác. Tôi đã có kết luận chắc chắn.',
+        'Thám tử nói về lá thư thu hồi trước. Bình xịt trong nhà là hàng lỗi, nên khi cơn hen đã kéo tới, nó chẳng giúp được gì cho Dersey. Cô hầu gái giật mình, vì bình xịt của phu nhân Eleanor cũng do cô mua của chính hãng ấy.',
+        '– Thế còn nguyên nhân thì sao? Điều gì đã khiến cậu Dersey lên cơn, trước cả khi cậu ấy với lấy bình xịt?',
+        '– Vậy thì phải nói tới những sợi thực vật kỳ lạ vướng giữa các ngón tay Dersey. – Thám tử quay sang người vợ. – Cô Celine…',
+        '– Thám tử cứ nói thẳng, đừng rào đón. Tôi chỉ là một người đàn bà bình thường, xuất thân nghèo hèn. Sự thật ra sao xin cứ kể ra, tôi chịu được.',
+        '– Cô bình tĩnh thật đấy, ngay cả khi tôi sắp vạch trần tội ác của cô.',
+        '– Tội… gì cơ!? – cô hầu gái thốt lên.',
+        '– Cô cạo lớp lông tơ trên vỏ đào rồi nhồi thẳng vào bình xịt của anh ấy – Thám tử nói với Celine. – Cô biết một cú sốc như tin chứng khoán lao dốc sẽ làm anh ấy lên cơn, nên cứ để anh ấy với lấy chiếc bình chứa sẵn thứ lông tơ chết người ấy. Hung khí làm hoàn toàn từ những món đồ bình thường trong nhà. Tính toán thật thâm hiểm.',
+        'Celine bật ra một tiếng cười khẽ.',
+        '– Tôi vẫn nhớ ánh mắt anh ấy lúc tôi bước qua cửa. Mắt đỏ ngầu, hoảng loạn, nhìn tôi trân trân, không sao tin nổi. Trước khi kêu lên gọi hàng xóm, tôi đã giấu chiếc bình ấy vào túi, tráo bằng một chiếc bình xịt thường. Không biết lúc đó anh ấy nghĩ gì nhỉ? Anh ấy tưởng tôi đang cố cứu mình, hay đã nhận ra tôi chỉ đang dọn sạch chứng cứ?',
+        'Rồi cô nhắc tới phu nhân Eleanor.',
+        '– Giờ thì còn quan trọng gì nữa, phải không…? Tôi nào hay anh ấy có một người dì thương mình đến thế. Mà lại còn là một người dì giàu có. Nghĩ mà xem… Những món nợ đè nặng, ngày một đầu độc cuộc hôn nhân của chúng tôi, có khi đã chẳng thành chuyện. Giá mà tôi biết…',
+        'Cô hầu gái lặng đi một lúc, rồi mới cảm ơn Thám tử đã giúp.',
+        '– Cô Celine… Mời cô đi cùng tôi. Cô còn phải giải thích với phu nhân.',
+        '– Tất nhiên rồi. Có bác sĩ của bà Eleanor chăm sóc, chắc chẳng bao lâu nữa Dersey sẽ qua khỏi. Vậy thì tôi chẳng còn gì phải lo nữa… Cô dẫn đường đi.'
+      ] }
+    ],
     alt: { h: 'Sức mạnh của tin dữ', orig: 'The Power of Bad News', img: 'alt', p: [
       'Ghép <span class="clue">Tin thị trường sụp đổ</span> với <span class="clue">Thư xin lỗi của công ty dược</span>, chẳng ai có tội ngoài thị trường. Phần lớn tiền tiết kiệm tan trong ba ngày, cú sốc ấy thừa sức gây ra một cơn hen.',
       'Nỗi sợ trắng tay khiến Dersey ngã xuống, còn bình xịt trong tay anh lại đúng là hàng lỗi. Mọi thứ khớp nhau, và câu trả lời có vẻ đã rõ, một tai nạn đau lòng vì cổ phiếu sụp đổ.'
