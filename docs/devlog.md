@@ -157,7 +157,8 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 
 **Đã chốt từ video (23.12.2026).**
 
-- Cảnh nghĩa địa trong cung điện ký ức sau bức thư của Ashley thuộc phần khép lại chương; người giữ mộ tên Morgane. Truyện thêm phần “Người giữ mộ” theo bản Admiralvic, từ 10:11:12.
+- Cảnh nghĩa địa trong cung điện ký ức sau bức thư của Ashley thuộc phần khép lại chương; người giữ mộ tên Morgane. Truyện thêm phần “Người giữ mộ” theo bản Admiralvic, từ 10:11:12. Đọc lại phụ đề bản Segiri (10:44:21–10:47:04): cung điện ký ức ấy là của Morgane, chính Morgane nói mỗi ngôi mộ là một ký ức mình không muốn quên, và Munin dựng mộ để nhắc mình đừng mang bí ẩn xuống mồ.
+- Munin là người trả cuốn sổ cho Grimm (10:05:51), không phải ngược lại.
 
 **Chưa có nguồn xác nhận.**
 
@@ -289,11 +290,15 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 
 **Xem lại bằng video (22.12.2026).** Phát lại trọn đoạn trong video Untold Cases Part 2: thêm câu của cô hầu gái nghiêm nghị khi Thám tử tới trình bày kết luận (28:30). Bản của kênh CGInferno (1:20:41) cũng bỏ qua lời thoại của các nhân vật. Đã tìm thêm bản chơi trọn vụ trên YouTube (kênh Ese_Uri ES, CGInferno, GrayFiend, Shirrako và tìm theo tên vụ bằng nhiều thứ tiếng) nhưng không thấy bản nào có đủ lời thoại của vụ này.
 
+**Đã chốt từ lời thoại (26.12.2026).** Theo kịch bản nhiệm vụ 80461 trên SilverPalace.life:
+
+- Cô hầu gái nghiêm nghị là người của phu nhân Eleanor, được bà cử tới chăm sóc Dersey. Mẹ Dersey là em hoặc chị của phu nhân, đã cắt đứt với gia đình hơn mười năm.
+- Có bác sĩ của phu nhân chăm sóc, Dersey sẽ sớm qua khỏi.
+- Truyện dừng ở câu “Celine chọn đúng ngày hôm nay”, chưa kể cảnh Thám tử vạch tội và lời thú nhận của Celine, dù kịch bản có đủ.
+
 **Chưa có nguồn xác nhận.**
 
-- Thẻ manh mối nói bác sĩ do “bà cô của Dersey” cử tới, lời thoại nói “bác sĩ của phu nhân Eleanor”. Truyện không khẳng định hai người là một, cũng không nói đây có phải nữ bá tước ở Kỳ án bên lề 08.
-- Không rõ cô hầu gái nghiêm nghị làm cho ai. Lời bác sĩ không có trong video; chi tiết sợi thực vật lấy từ thẻ manh mối.
-- Nguồn nói bệnh tình Dersey “nguy kịch”, không nói anh chết hay sống.
+- Lời bác sĩ không có trong video; chi tiết sợi thực vật lấy từ thẻ manh mối.
 
 **Phần viết thêm.** Vài câu nối đoạn. Lời thoại viết lại bằng tiếng Việt, không chép nguyên văn.
 
@@ -717,3 +722,4 @@ Vụ thứ ba và cuối cùng của mục Old Tales (Chuyện xưa) trên Silve
 - 26.12.2026: tìm được sáu dòng thoại còn thiếu bằng cách lấy khung hình dày hơn ở đúng đoạn. Năm dòng (Kỳ án bên lề 15, 16, 17) có bản tiếng Tây Ban Nha, một dòng (Chuyện xưa 03) có bản giao diện tiếng Nhật. Các bản chơi tiếng Anh đã xem đều bấm lướt qua mấy câu này, và chưa có bản tiếng Anh nào quay vụ móng ngựa. Sửa lời theo khung hình ở Kỳ án bên lề 16, 17 và Chuyện xưa 03; vụ móng ngựa thêm trận đánh ngắn với ba tên côn đồ trước khi lấy lại tờ báo.
 - 26.12.2026: rà dịch thuật và bản địa hóa cả 28 vụ, sửa khoảng 170 chỗ: câu lệch nghĩa, chỗ dễ đọc nhầm người, từ lạc thời, thoại còn mùi dịch, thuật ngữ (Thủy Thần, Cảnh sát trưởng Rex, vụ “Hai số phận”). MISS, Belfry, Reactor, Silverium là tên riêng nên giữ nguyên, có chú giải ngắn ở lần đầu.
 - 26.12.2026: xem lại video ở các chỗ truyện tự vênh. Sửa nghĩa ở Vụ án chính 03 (306 là số kỳ sát hạch của MISS, và Ashley là người so với Alf), 05 (ảo ảnh ở phòng y tế gồm bàn mổ rồi mới tới bến cảng), 06 (câu “thân thể cần thời gian để hồi phục” là Hugin nói với Paraffin, người nói suy ra từ hình và giọng vì phụ đề không ghi tên). Thống nhất con dao dài hai mươi phân ở Kỳ án bên lề 14 (câu suy luận trong game ghi 21, lúc khám ghi 8 inch) và mực nước ở 12.
+- 26.12.2026: viết lại lời kể theo bản góp ý văn phong. Vụ án chính 03, 05, 06 và Kỳ án bên lề 12, 15: trả các câu then chốt đang lẫn trong lời kể về lời thoại, dịch sát lời gốc (Antigravity chép từ bản chép lời và phụ đề trên khung hình). Bớt chỗ kể lại lời giải nhiều lần, đổi khuôn câu mở và câu kết lặp ở nhiều vụ, viết gọn Kỳ án bên lề 18 và Chuyện xưa 03. Sửa chỗ kể sai so với phụ đề: ở Vụ án chính 05, người hứa che cho cả bọn là Rachel, và câu Ashley nói giữa trận là “kẻ lừa đảo phải chịu lửa thiêu”; ở Vụ án chính 06, cuốn sổ, cung điện ký ức và ngôi mộ (xem mục của vụ).
