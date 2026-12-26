@@ -1,14 +1,14 @@
 import Lenis from 'lenis';
 import { cases, collections, legacyIds } from './data/cases.js';
-
-// Trang source.md trên GitHub: toàn bộ nguồn của dự án nằm ở đó, footer chỉ để một link.
-const SOURCE_URL = 'https://github.com/Misaka545/ho-so-silvernia/blob/main/source.md';
 import { renderReader } from './reader.js';
 import { splitWords, observeReveals } from './fx.js';
 import { createDeck } from './deck.js';
 import { dropMotion } from './motion.js';
+import { loadDone } from './img.js';
 
-// settled: ảnh vụ án đầu tiên trên màn hình đã tải (hoặc đã chờ đủ lâu); đoạn mở đầu dựa vào đây để mờ đi.
+const SOURCE_URL = 'https://github.com/Misaka545/ho-so-silvernia/blob/main/source.md';
+
+// settled: ảnh đầu tiên trên màn hình đã tải hoặc đã chờ đủ lâu, đoạn mở đầu dựa vào đây để mờ đi.
 export let settled = null;
 export let holdScroll = () => {};
 
@@ -22,9 +22,7 @@ export let holdScroll = () => {};
   const byId = Object.fromEntries(cases.map(c => [c.id, c]));
   let deck = null, secIds = [], current = null, morph = null;
 
-  // Danh mục: theo từng mục lớn trong game, mỗi mục đánh số riêng từ 01;
-  // vụ thuộc một chuỗi thì ghi tên chuỗi cạnh tên gốc. Dùng cho cả trang chủ và lớp Mục lục.
-  // Mục có chapters thì chia tiếp theo Chương, dưới mỗi Chương là các Hồi.
+  // Danh mục, dùng cho trang chủ và lớp Mục lục. Mục có chapters thì chia tiếp theo Chương.
   function rowsHTML(ids) {
     return `<ol class="cat-rows cat-list">${ids.map(id => {
       const c = byId[id];
@@ -32,10 +30,8 @@ export let holdScroll = () => {};
       const inner = `<b class="cat-no">${c.label}</b>
             <span class="cat-title">${esc(c.title)}</span>
             <span class="cat-names"><span lang="en">${esc(c.orig)}</span>${tag ? `<span class="cat-chain-tag">${esc(tag)}</span>` : ''}</span>
-            <span class="cat-state">${c.locked ? 'Đang viết' : '→'}</span>`;
-      return `<li data-reveal="rise">${c.locked
-        ? `<span class="cat-row is-locked">${inner}</span>`
-        : `<a class="cat-row" href="#${c.id}" style="--c:${c.accent}">${inner}</a>`}</li>`;
+            <span class="cat-state">→</span>`;
+      return `<li data-reveal="rise"><a class="cat-row" href="#${c.id}" style="--c:${c.accent}">${inner}</a></li>`;
     }).join('')}</ol>`;
   }
   function catalogHTML(compact) {
@@ -66,7 +62,6 @@ export let holdScroll = () => {};
       <nav class="foot-col" aria-label="Các hồ sơ">
         <h2>Hồ sơ</h2>
         <ul>${collections.map(col =>
-          // Mỗi bộ sưu tập một dòng, dẫn tới vụ đầu tiên của bộ; danh sách đầy đủ nằm trong Mục lục.
           `<li class="foot-chain"><span>${col.cases.length} vụ</span><a href="#${col.cases[0]}">${esc(col.vn)}</a></li>`).join('')}
           <li class="foot-chain"><span></span><button class="foot-link" id="foot-index" type="button">Mục lục đầy đủ</button></li>
         </ul>
@@ -90,16 +85,28 @@ export let holdScroll = () => {};
       <button class="foot-top" id="to-top">Lên đầu trang ↑</button>
     </div>`;
 
-  // Cuộn mượt.
+  // Cuộn mượt
   const lenis = new Lenis({ lerp: reduce ? 1 : 0.1, smoothWheel: !reduce });
-  const raf = t => { lenis.raf(t); requestAnimationFrame(raf); };
-  requestAnimationFrame(raf);
+  // Vòng lặp chỉ chạy khi đang cuộn.
+  let looping = false, lastWake = 0;
+  const raf = t => {
+    lenis.raf(t);
+    looping = !!lenis.isScrolling || t - lastWake < 400;
+    if (looping) requestAnimationFrame(raf);
+  };
+  function wake() {
+    lastWake = performance.now();
+    if (looping) return;
+    looping = true;
+    lenis.time = 0; // bỏ qua quãng nghỉ
+    requestAnimationFrame(raf);
+  }
+  lenis.on('virtual-scroll', wake);
+  const glide = (...a) => { wake(); lenis.scrollTo(...a); };
   holdScroll = on => on ? lenis.stop() : lenis.start();
-  $('to-top').addEventListener('click', () => lenis.scrollTo(0, { duration: reduce ? 0 : 1.4 }));
+  $('to-top').addEventListener('click', () => glide(0, { duration: reduce ? 0 : 1.4 }));
 
-  // Mục lục. Ở trang chủ, danh mục đầy đủ đã nằm ngay dưới carousel, nên nút chỉ cuộn xuống đó
-  // thay vì mở một lớp phủ lặp lại cùng nội dung. Lớp phủ chỉ dùng trong trang đọc, để chuyển vụ
-  // mà không phải về trang chủ; vụ đang đọc được đánh dấu và cuộn vào giữa.
+  // Nút Mục lục: ở trang chủ thì cuộn xuống danh mục, trong trang đọc thì mở lớp phủ.
   function setIndex(open) {
     indexBtn.setAttribute('aria-expanded', String(open));
     indexBtn.querySelector('.index-label').textContent = open ? 'Đóng' : 'Mục lục';
@@ -121,7 +128,7 @@ export let holdScroll = () => {};
       lenis.start();
     }
   }
-  const toCatalog = () => lenis.scrollTo('#catalog', { offset: -64, duration: reduce ? 0 : 1.2 });
+  const toCatalog = () => glide('#catalog', { offset: -64, duration: reduce ? 0 : 1.2 });
   const indexAction = () => {
     const isOpen = indexBtn.getAttribute('aria-expanded') === 'true';
     if (!isOpen && !homeEl.hidden) toCatalog(); else setIndex(!isOpen);
@@ -132,18 +139,14 @@ export let holdScroll = () => {};
   indexEl.setAttribute('data-lenis-prevent', '');
   addEventListener('keydown', e => { if (e.key === 'Escape' && !indexEl.hidden) { setIndex(false); indexBtn.focus(); } });
 
-  // Carousel tem thư.
+  // Carousel tem thư
   function showShelfInfo(cs) {
     $('shelf-no').textContent = cs.label;
     $('shelf-col').textContent = cs.sub ? `${cs.col.vn} · ${cs.sub}` : cs.col.vn;
     $('shelf-title').textContent = cs.title;
     $('shelf-orig').innerHTML = `<span lang="en">${esc(cs.orig)}</span>`;
     $('shelf-deck').textContent = cs.deck;
-    const open = $('open');
-    open.textContent = cs.locked ? 'Đang viết' : 'Mở hồ sơ';
-    open.href = cs.locked ? '#' : '#' + cs.id;
-    open.classList.toggle('is-locked', !!cs.locked);
-    open.setAttribute('aria-disabled', cs.locked ? 'true' : 'false');
+    $('open').href = '#' + cs.id;
     const ui = document.querySelector('#deck .deck-ui');
     ui.classList.remove('swap'); void ui.offsetWidth; ui.classList.add('swap');
     markDot(cs);
@@ -156,11 +159,11 @@ export let holdScroll = () => {};
   $('open').addEventListener('click', e => {
     e.preventDefault();
     const cs = cases.find(c => '#' + c.id === $('open').getAttribute('href'));
-    if (!cs || cs.locked) return;
+    if (!cs) return;
     if (deck) deck.open(); else location.hash = cs.id;
   });
   addEventListener('keydown', e => {
-    // Chỉ điều khiển carousel khi nó còn trong tầm nhìn; cuộn xuống danh mục thì phím mũi tên để yên.
+    // Phím mũi tên chỉ điều khiển carousel khi nó còn trong tầm nhìn.
     if (homeEl.hidden || !deck || !indexEl.hidden || e.target.closest('input,textarea')) return;
     if ($('deck').getBoundingClientRect().bottom < innerHeight * 0.5) return;
     if (e.key === 'ArrowRight') deck.step(1);
@@ -170,59 +173,79 @@ export let holdScroll = () => {};
   $('deck-dots').innerHTML = cases.map(() => '<i></i>').join('');
   deck = createDeck($('stamps'), cases, {
     onSelect: cs => showShelfInfo(cs),
-    // Trong lúc cuộn chỉ đổi chấm chỉ vị trí; chữ bên trái đổi khi carousel dừng.
     onPeek: cs => markDot(cs),
-    // Ảnh trên tem bay thẳng thành ảnh lớn ở đầu trang đọc.
     onOpen: (cs, img) => { morph = img; location.hash = cs.id; }
   });
 
-  // Mục lục trong trang đọc: thanh tiến độ theo vị trí cuộn.
-  function trackToc() {
-    if (readerEl.hidden || !secIds.length) return;
-    const vh = innerHeight;
-    let on = secIds[0];
-    for (const id of secIds) {
-      const el = document.getElementById(id);
-      const btn = readerEl.querySelector(`[data-go="${id}"]`);
-      if (!el || !btn) continue;
-      const r = el.getBoundingClientRect();
-      btn.style.setProperty('--p', Math.min(1, Math.max(0, (vh * 0.35 - r.top) / Math.max(r.height, 1))).toFixed(3));
-      if (r.top < vh * 0.35) on = id;
-    }
-    readerEl.querySelectorAll('[data-go]').forEach(b => b.classList.toggle('on', b.dataset.go === on));
-    // Trên màn hẹp, Mục lục của trang đọc là một dải ngang: kéo mục đang đọc vào tầm nhìn.
-    if (on !== tocOn) {
-      tocOn = on;
-      const btn = readerEl.querySelector(`[data-go="${on}"]`), ol = btn?.closest('ol');
-      if (ol && ol.scrollWidth > ol.clientWidth) ol.scrollTo({ left: btn.parentElement.offsetLeft - ol.offsetLeft - 8, behavior: reduce ? 'auto' : 'smooth' });
-    }
+  // Mục lục trong trang đọc. Vị trí các phần đo sẵn, chỉ đo lại khi trang đổi chiều cao.
+  let toc = [], tocOn = null;
+  function measureToc() {
+    if (readerEl.hidden) return;
+    const y = scrollY;
+    toc = secIds.map(id => {
+      const r = document.getElementById(id).getBoundingClientRect(), btn = readerEl.querySelector(`[data-go="${id}"]`);
+      return { id, btn, fill: btn.querySelector('.prog i'), top: r.top + y, h: Math.max(r.height, 1), p: '' };
+    });
+    trackToc(y);
   }
-  let tocOn = null;
-  // Khoảng chừa khi nhảy tới một phần: thanh trên cùng, cộng dải Mục lục khi nó dính ngang ở màn hẹp
-  // (ở đó dải dính suốt trang, xem .r-body trong style.css).
+  function trackToc(y) {
+    if (readerEl.hidden || !toc.length) return;
+    const line = y + innerHeight * 0.35;
+    let on = toc[0];
+    for (const s of toc) {
+      const p = Math.min(1, Math.max(0, (line - s.top) / s.h)).toFixed(3);
+      if (p !== s.p) { s.p = p; s.fill.style.transform = `scaleX(${p})`; }
+      if (s.top < line) on = s;
+    }
+    if (on.id === tocOn) return;
+    tocOn = on.id;
+    toc.forEach(s => s.btn.classList.toggle('on', s === on));
+    // Màn hẹp: Mục lục là dải ngang, kéo mục đang đọc vào tầm nhìn.
+    const ol = on.btn.closest('ol');
+    if (ol.scrollWidth > ol.clientWidth) ol.scrollTo({ left: on.btn.parentElement.offsetLeft - ol.offsetLeft - 8, behavior: reduce ? 'auto' : 'smooth' });
+  }
+  new ResizeObserver(measureToc).observe(readerEl);
+  // Các phần ngoài khung nhìn (lớp lz) dựng dần lúc rảnh.
+  const later = window.requestIdleCallback ? f => requestIdleCallback(f, { timeout: 500 }) : f => setTimeout(f, 50);
+  const pending = () => readerEl.querySelectorAll('.lz');
+  let filling = 0;
+  function fillReader() {
+    const run = ++filling;
+    const step = () => {
+      const s = run === filling && readerEl.querySelector('.lz');
+      if (s) { s.classList.remove('lz'); later(step); }
+    };
+    setTimeout(() => later(step), 900);
+  }
+  // Khoảng chừa khi nhảy tới một phần: thanh trên cùng, cộng dải Mục lục ở màn hẹp.
   const jumpOffset = () => {
-    const toc = readerEl.querySelector('.r-toc');
-    const sticky = toc && getComputedStyle(toc).position === 'sticky' && toc.getBoundingClientRect().width > innerWidth * 0.8;
-    return -(document.querySelector('.bar').offsetHeight + (sticky ? toc.offsetHeight : 0) + 16);
+    const box = readerEl.querySelector('.r-toc');
+    const sticky = box && getComputedStyle(box).position === 'sticky' && box.getBoundingClientRect().width > innerWidth * 0.8;
+    return -(bar.offsetHeight + (sticky ? box.offsetHeight : 0) + 16);
   };
   const bar = document.querySelector('.bar');
-  lenis.on('scroll', () => { trackToc(); bar.classList.toggle('scrolled', scrollY > 40); });
+  lenis.on('scroll', ({ animatedScroll: y }) => { trackToc(y); bar.classList.toggle('scrolled', y > 40); });
   readerEl.addEventListener('click', e => {
     const go = e.target.closest('[data-go]');
-    if (go) lenis.scrollTo('#' + go.dataset.go, { offset: jumpOffset(), duration: reduce ? 0 : 1.2 });
+    if (!go) return;
+    // Dựng đủ các phần rồi mới nhảy, để điểm tới không lệch.
+    if (pending().length) { pending().forEach(s => s.classList.remove('lz')); measureToc(); lenis.resize(); }
+    glide('#' + go.dataset.go, { offset: jumpOffset(), duration: reduce ? 0 : 1.2 });
   });
 
   function apply() {
     let id = location.hash.slice(1);
-    // Link cũ dạng #vu-N vẫn mở đúng vụ.
     if (legacyIds[id]) { id = legacyIds[id]; history.replaceState(null, '', '#' + id); }
-    const cs = byId[id] && !byId[id].locked ? byId[id] : null;
+    const cs = byId[id] || null;
     const current0 = current;
     current = cs;
+    toc = []; tocOn = null;
     if (cs) {
       homeEl.hidden = true;
       readerEl.hidden = false;
       secIds = renderReader(readerEl, cs);
+      secIds.forEach(s => document.getElementById(s).classList.add('lz'));
+      fillReader();
       document.title = cs.title + ' · Hồ sơ Silvernia';
     } else {
       readerEl.hidden = true;
@@ -233,16 +256,15 @@ export let holdScroll = () => {};
       document.title = 'Hồ sơ Silvernia';
       if (current0) deck.jump(cases.indexOf(current0));
     }
-    lenis.scrollTo(0, { immediate: true });
+    glide(0, { immediate: true });
     lenis.resize();
     const root = cs ? readerEl : document;
     splitWords(root);
     observeReveals(root);
-    requestAnimationFrame(trackToc);
+    requestAnimationFrame(measureToc);
   }
 
-  // Chuyển trang bằng View Transitions: trang cũ lùi xuống mờ đi, trang mới trồi lên.
-  // Khi mở hoặc đóng một hồ sơ, ảnh vụ án bay giữa con tem và ảnh lớn ở đầu trang đọc.
+  // Chuyển trang bằng View Transitions, ảnh vụ án bay giữa con tem và đầu trang đọc.
   const NAME = 'case-print';
   const printImg = () => readerEl.querySelector('.r-print .shot');
   let first = true;
@@ -261,12 +283,14 @@ export let holdScroll = () => {};
     const vt = document.startViewTransition(() => {
       if (src) src.style.viewTransitionName = '';
       apply();
-      if (!src) return;
       const to = current ? printImg() : deck.img(cases.indexOf(from));
-      if (to) {
+      if (!to) return;
+      if (src) {
         to.style.viewTransitionName = NAME;
         to.closest('[data-reveal]')?.classList.add('in');
       }
+      // Chờ ảnh giải nén xong để trang mới không chớp ô trống.
+      if (to.classList.contains('ok')) return Promise.race([to.querySelector('img').decode().catch(() => {}), new Promise(r => setTimeout(r, 200))]);
     });
     vt.ready.catch(() => {});
     vt.finished.catch(() => {}).finally(() => document.querySelectorAll('.shot').forEach(i => { if (i.style.viewTransitionName) i.style.viewTransitionName = ''; }));
@@ -277,15 +301,16 @@ export let holdScroll = () => {};
   splitWords(document.getElementById('foot'));
   route();
 
-  // Trang đã dựng: gỡ khung chờ. Từ đây từng ảnh có khung chờ riêng (xem img.js).
+  // Gỡ khung chờ.
   document.documentElement.classList.remove('boot');
   setTimeout(() => document.querySelector('.skel').remove(), 500);
   settled = new Promise(done => {
     setTimeout(done, 2500);
     requestAnimationFrame(() => requestAnimationFrame(() => {
       const box = current ? printImg() : deck.img(deck.sel);
-      if (!box || box.classList.contains('ok')) return done();
-      box.querySelector('img').addEventListener('load', done, { once: true });
+      if (!box) return done();
+      loadDone(box).then(done);
     }));
   });
+  settled.then(() => deck.loadRest());
 }

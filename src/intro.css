@@ -1,5 +1,4 @@
-/* Đoạn mở đầu: chỉ tiêu đề, không quầng sáng. Chuyển động do GSAP timeline trong intro.js điều khiển.
-   Màn che (.op) nằm trong style.css vì phải có trước khi module này tải xong. */
+/* Đoạn mở đầu. Màn che (.op) nằm trong style.css vì phải có trước khi module này tải xong. */
 .op-name {
   margin: 0; max-width: 92vw; font: 800 clamp(40px, 9.4vw, 160px)/1.05 Archivo, sans-serif; font-stretch: 125%;
   letter-spacing: .06em; color: #eef0e6;
@@ -21,7 +20,7 @@
 .op-ch.f-i { font: 900 1.1em/1 "Big Shoulders Display", sans-serif; }
 .op-ch.f-j { font: 400 .82em/1 Bungee, sans-serif; }
 
-/* Chữ cắt từ báo, tạp chí: mẩu giấy riêng cho từng chữ, nghiêng ngẫu nhiên (--rot do intro.js đặt), mép cắt không đều. */
+/* Chữ cắt từ báo: mẩu giấy nghiêng ngẫu nhiên (--rot do intro.js đặt), mép cắt không đều. */
 .op-ch[class*="c-"] {
   padding: .04em .06em; rotate: var(--rot, 0deg); line-height: 1;
   box-shadow: 0 .04em .1em rgba(0, 0, 0, .55);
@@ -34,10 +33,14 @@
 .op-ch.c-5 { background: #2d4f8a; color: #f4efe4; font: italic 400 .9em/1 Literata, serif; }
 .op-ch.c-6 { background: #d9d3c4 repeating-linear-gradient(0deg, transparent 0 .12em, rgba(0, 0, 0, .06) .12em .14em); color: #1b1916; font: 700 .9em/1 "Grenze Gotisch", serif; }
 
-/* Hạt phim động */
+/* Hạt phim */
 .op-fx { position: absolute; inset: 0; pointer-events: none; }
 .op-fx::after {
   content: ""; position: absolute; inset: -50%; opacity: .22; mix-blend-mode: overlay;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   animation: grain .5s steps(4) infinite;
+}
+@keyframes grain {
+  0% { transform: translate(0, 0); } 20% { transform: translate(-3%, 2%); } 40% { transform: translate(2%, -3%); }
+  60% { transform: translate(-2%, -1%); } 80% { transform: translate(3%, 3%); } 100% { transform: translate(0, 0); }
 }

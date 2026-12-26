@@ -1,0 +1,253 @@
+export default {
+  id: 'cinderellas-case',
+  code: 1006,
+  act: 5, scenes: 'Cảnh I-II',
+  title: 'Vụ án những Cinderella',
+  orig: 'Cinderellas Case',
+  place: 'Chuyến tàu đêm của Boulden · ngoại ô Silvernia',
+  cloth: '#18152a', foil: '#e6dff4', accent: '#d08a4e',
+  deck: 'Một chuyến tàu đêm chở đầy thùng gỗ ra khỏi thành phố. Trong mỗi thùng là một cô gái từng tự bước ra khỏi cổng xưởng.',
+  brief: 'Munin tỉnh dậy trong một thùng hàng trên chuyến tàu đêm của công ty đường sắt Boulden. Cùng phóng viên Grimm, cô mở những thùng hàng ấy, và câu đố “Bí ẩn bạc bị trộm” Ashley kể hôm phỏng vấn cuối cùng cũng có lời giải. Không có hoàng tử, không có vũ hội, chỉ có lửa, những cái xác cháy đen và những vết sẹo không bao giờ lành. Vậy sao Grimm lại đặt cho vụ này cái tên của một câu chuyện cổ tích?',
+  story: [
+    { scene: 'Cảnh I · Off the Rails', h: 'Toa hàng', p: [
+      'Munin tỉnh dậy trong bóng tối, đầu đau như búa bổ, bên tai là tiếng bánh sắt lăn qua các mối nối đường ray. Đều đặn, chừng hai tiếng mỗi giây. Mỗi đoạn ray dài khoảng bảy thước Anh, vậy đoàn tàu đang chạy gần ba mươi dặm một giờ. Mà trong nội thành tàu không được chạy quá hai mươi, nên lúc này hẳn đã ra xa khỏi thành phố. Hồi điều tra Boulden, cô biết công ty đường sắt của ông ta có thêm những chuyến chạy ngoài thành phố. Có lẽ đây là một chuyến như thế.',
+      'Một giọng quen vọng vào.',
+      '- Thám tử, cô có ở trong không? Không phải tôi đang nói chuyện với một cái xác đấy chứ?',
+      'Đó là Grimm. Cậu phóng viên được cho là đã chết cháy giờ lại đang cạy nắp thùng, còn trách Munin làm cậu sợ mất mật.',
+      '- Cậu vẫn còn sống. Chứng tỏ cảnh trong con hẻm chỉ là một màn kịch công phu.',
+      'Trong lúc đi trốn, Grimm kể, cậu nghe tin tay sai của Vorsch sẽ có mặt ở bến cảng nên định tới chụp vài tấm, ai ngờ lại thấy Munin ngã gục vào một thùng hàng. Đám kia quay lại trước khi cậu kịp cứu. Cậu chỉ đánh dấu được lên thùng rồi chuồn, và khi chúng chất cái thùng ấy lên tàu thì cậu đành nhảy theo.',
+      'Trên vách toa in dấu của công ty đường sắt Boulden. Chuyện làm ăn giữa Boulden với Vorsch như vậy là đã rõ. Thấy Munin đã lần ra Daniel Boulden, Grimm đoán cô đã theo hết các manh mối trong sổ của cậu. Ba tấm ảnh trong đó giờ đều đã có tên, <span class="clue" data-clue="rich">người giàu có</span>, <span class="clue" data-clue="doctor">vị bác sĩ</span> và <span class="clue" data-clue="man">người đàn ông bí ẩn</span>.',
+      '- Biết ngay tôi chọn cô là đúng mà! Cô thấy sao? Câu chuyện chấn động đấy chứ?',
+      '- Chuyện chết người thì có - Munin đáp. - Nếu không, cậu đâu cần tự châm lửa đốt mình rồi tìm một cái xác cháy đóng thế.',
+      'Còn đống thùng trong toa thì Grimm nhất quyết không lại gần.',
+      '- Mấy cái thùng kia làm tôi rợn cả người. Cô hăng thế thì cô đi mà mở. Tôi đứng yên đây.'
+    ] },
+    { h: 'Thùng hàng', p: [
+      'Những thùng hàng xếp ngay ngắn y như ở bến cảng. Munin cạy một thùng.',
+      'Bên trong là một cái xác. Cả toa toàn là xác.',
+      '- UVW đang làm cái quái gì thế này? - Grimm lắp bắp. - Chẳng lẽ họ là bình phong cho một hội sát nhân?',
+      'Munin ngạc nhiên, hóa ra cậu cũng không biết mình đang điều tra cái gì. Cậu bèn kể đầu đuôi. Cậu nhận được tin báo nặc danh của một người phụ nữ bí ẩn, rằng United Vormentum Works có chuyện rất không ổn. Nhưng vừa bắt đầu điều tra thì đám côn đồ hung hãn đã kéo tới, cậu thoát chết trong gang tấc.',
+      '- Người phụ nữ bí ẩn đã giúp cậu giả chết là ai?',
+      '- Buồn cười lắm. Bọn tôi cùng nhau qua cửa tử, vậy mà tới giờ tôi vẫn không biết cô ta là ai.',
+      'Munin nhắc rằng trong màn diễn của cậu, cô ta không chỉ giúp dựng cảnh mà còn đánh lạc hướng vị khán giả không mời sắp nhòm vào hậu trường, để rồi rơi mất một chiếc giày.',
+      '- Cô nói không sai, nhưng lúc nào cô ta cũng trang điểm kỹ, lại không chịu nói gì về mình… À, có một chuyện! Cô ta từng đố tôi một câu rất hay. Tên nó là…',
+      '- “Bí ẩn bạc bị trộm”.',
+      '- Sao cô biết?!',
+      '- Tôi biết đó là em ấy, vậy mà vẫn để em ấy đi - Munin nói. - Tất cả chỉ vì chiếc giày không vừa.',
+      'Rồi giọng Ashley vang lên trong đầu cô.',
+      '- Thám tử đại tài, chị đã giải được bí ẩn bạc bị trộm chưa?',
+      '- Ngay từ đầu, câu đố này đã là em phỏng vấn chị.',
+      '- Em không có ý đó. Em hiểu niềm tin là mối quan hệ khó xây nhất.',
+      '- Vậy ta làm nốt buổi phỏng vấn nhé?',
+      'Người giàu khóa bạc trong chiếc két chắc chắn, không ai đụng tới chìa khóa, vậy mà mở két ra chỉ còn lại ít vụn bạc. Câu đố hỏi ai đã lấy, và lấy bằng cách nào.'
+    ] },
+    { h: 'Bí ẩn bạc bị trộm', p: [
+      'Munin thử lại từng lời giải. Muốn làm chìa giả thì phải có chìa thật trong tay, mà người giàu giữ nó không rời. Nếu người giàu chưa từng cất bạc vào két mà chỉ muốn vu cho gia nhân thì ông ta lại chẳng có lý do, vì chủ tớ không thù oán gì. Nếu trong két không phải đồng bạc mà là Silverium rỉ ra qua các khe hở thì cũng vô lý, bởi chẳng ai chọn một cái két để của cải chảy mất. Còn nếu két có ngăn bí mật và bạc vẫn nằm trong đó thì đống vụn bạc ở đâu ra?',
+      'Cô thử cả trò hộp ảo thuật, rằng gã quản gia lén lắp một tấm gương một chiều khi người giàu mở két.',
+      '- Em chưa từng xem ảo thuật - Ashley nói. - Là người ra câu đố, em phải thú thật trò này vượt ngoài trí tưởng tượng của em.',
+      'Câu đố là hư cấu, cô bảo, nhưng nó được dựng nên để giúp Munin giải câu đố có thật trước mặt.',
+      '- Chị biết em mượn câu đố này để nói với chị một điều quan trọng - Munin nói. - Em muốn chị hỏi, mong chị tự tìm ra, để em khỏi phải tự mình nói. Vì sao?',
+      '- Thám tử đại tài, nếu mở được chiếc két này, chị sẽ mở được lòng em.',
+      'Mà mở lòng một người thì khó lắm, Ashley nói thêm, phải gác lại sự công bằng và khách quan mà mọi phép suy luận thông thường cần tới. Rồi cô đưa ra manh mối cuối cùng.',
+      '- Chiếc két rất lớn, cao ít nhất ba thước Anh. Khéo tay tới đâu cũng không ai lén lắp nổi một tấm gương lớn chừng ấy.',
+      'Một chi tiết quan trọng như thế mà giờ Ashley mới nói, và Munin hiểu vì sao. Nó lật đổ toàn bộ nền móng các suy luận của cô.',
+      'Người giàu giữ chìa khóa không rời, không ai làm giả được. Vậy kẻ trộm vào bằng lối nào?',
+      'Ở bến cảng, Ashley đã cảm ơn cô thay cho những người thợ. “Những con kiến đáng thương”, Ashley gọi họ như thế.',
+      'Là kiến.',
+      'Két chắc tới đâu thì cửa vẫn có khe. Kiến bò qua kẽ cửa, tiết ra thứ axit hòa tan bạc, nuốt vào, rồi bò ra.',
+      '- Quả đúng như danh tiếng của chị - Ashley công nhận. - Đó là lời giải cho bí ẩn của em.',
+      'Có kẻ đã lợi dụng những con kiến nhỏ bé, yếu ớt, không ai đoái hoài, làm công cụ cho phi vụ bí mật. Mà nếu câu đố là tấm gương của hiện thực thì chiếc két chính là United Vormentum Works.',
+      'Hóa ra mảnh nào cũng đã có sẵn trên bảng của Munin. Trước hết là <span class="clue" data-clue="allegory">câu đố bạc bị trộm</span> Ashley đưa ra hôm phỏng vấn. Rồi tới Bentham, cô thư ký của United Mining Industry ngồi ghế đá ngoài xưởng, người đã báo cho Munin <span class="clue" data-clue="accounts">sổ sách của công ty có chỗ không khớp</span> và ngờ có kẻ biển thủ. Lời đồn ở cổng xưởng cũng nói như thế, <span class="clue" data-clue="raw">lượng Silverium thô</span> đưa vào không khớp với lượng ra. <span class="clue" data-clue="high">Hồ sơ sản xuất</span> trong văn phòng Vorsch thì cho biết cỗ Reactor khổng lồ tinh luyện Silverium tới chín mươi mốt phần trăm, cấp quân dụng mà Hoàng gia nghiêm cấm. Vậy mà <span class="clue" data-clue="gate">máy soi ở cổng xưởng</span> réo chuông với bất kỳ chút Silverium nào, đến tổng giám đốc cũng không được miễn.',
+      'Ở <span class="clue" data-clue="infirmary">phòng y tế</span>, nơi chưa ai chữa xong bệnh, có <span class="clue" data-clue="injector">chiếc ống tiêm kỳ quặc</span> chẳng dùng được vào việc chữa trị nào. Lật lại hồ sơ Vụ tro tàn vô danh, những vết sẹo trên các nạn nhân khớp đúng hình mũi kim của nó. Sau cùng là <span class="clue" data-clue="worker">những nữ công nhân</span> như Emily, thân thể tàn tạ sau nhiều năm trong xưởng độc.',
+      'Và <span class="clue" data-clue="train">những thùng hàng</span> quanh Munin lúc này.'
+    ] }
+  ],
+  deduction: {
+    intro: 'Trên toa tàu đầy xác, Munin cùng giọng nói của Ashley trong đầu đi nốt buổi phỏng vấn. Câu đố là tấm gương, vậy mỗi phần của nó phải khớp với một phần của hiện thực.',
+    steps: [
+      { q: 'Grimm đang điều tra vụ Cinderella. Ba người trong sổ của cậu là ai?', uses: ['rich', 'doctor', 'man'],
+        p: [
+          'Người giàu có là Daniel Boulden, nhà đầu tư của Ngân hàng Hoàng gia, kẻ định đổ cho Siêu trộm để lấy kho đồng bạc cổ. Vị bác sĩ là Romme của bệnh viện tư Skea, nhiều lần tới UVW khám sức khỏe trước khi bị sát thủ truy sát tới chết. Người đàn ông bí ẩn là Evan King, vị thám tử đang lên làm tay sai cho UVW, săn những nữ công nhân bỏ trốn cho tới khi một người trong số họ quay mũi dao về phía ông.',
+          'Cả ba đều từng làm việc với UVW. Vụ Cinderella gắn chặt với xưởng ấy.'
+        ] },
+      { q: 'Điều tra UVW gặp trở ngại chồng chất. Họ đang giấu điều gì?', uses: ['allegory'],
+        p: [
+          'Câu trả lời nằm trong câu đố bạc bị trộm, một ngụ ngôn rợn người về chính những gì đang diễn ra ở UVW. Chiếc két là xưởng. Chỉ cần nối được câu chuyện với hiện thực, những toan tính đen tối của công ty sẽ lộ ra.'
+        ] },
+      { q: 'Trong câu đố, thứ bị trộm là bạc của người giàu. Ngoài đời, đó là thứ gì?', uses: ['accounts', 'high', 'raw'],
+        p: [
+          'Sổ sách lệch, lượng Silverium thô vào không khớp lượng ra. Trong khi đó, cỗ Reactor khổng lồ tinh luyện Silverium tới chín mươi mốt phần trăm, độ tinh khiết mà không món hàng dân dụng nào cần tới.',
+          'Thứ bị trộm chính là Silverium độ tinh khiết cao, món hàng lậu đắt giá ở tâm vụ án.'
+        ] },
+      { q: 'Silverium độ tinh khiết cao cực khó tuồn ra ngoài. Xưởng dùng thứ gì để chứa nó?', uses: ['worker', 'injector', 'infirmary'],
+        p: [
+          'Những nữ công nhân ngày ngày tinh luyện Silverium thô gần như không có gì bảo hộ, chẳng bao lâu chứng nhiễm độc kim loại nặng khiến họ ốm tới không làm nổi. Vorsch không muốn trả tiền chữa, bèn bắt tay với bác sĩ Romme mở phòng y tế. Nhưng bệnh nhân của Romme không khá lên mà ngày một nặng thêm, vì thứ ông tiêm cho họ không phải thuốc mà là Silverium độ tinh khiết cao. Vật chứa chính là cơ thể còn sống của họ.',
+          'Những con kiến biết mình ốm, nhưng chúng tưởng ăn bạc vào sẽ khỏi. Ashley cũng là một con kiến như thế. Phù chân tay là triệu chứng điển hình của nhiễm độc kim loại nặng giai đoạn cuối, nên đôi giày từng là của cô giờ không còn vừa chân cô. Lúc thử giày, cô không thấy nhẹ nhõm vì thoát tội. Cô thấy tuyệt vọng, vì biết bệnh mình đã tới hồi cuối, và thời gian không còn nhiều.'
+        ] },
+      { q: 'Xưởng như chiếc két trong câu đố, một căn phòng kín với hết lớp an ninh này tới lớp khác. Hàng lậu ra ngoài bằng cách nào?', uses: ['gate', 'train'],
+        p: [
+          'Silverium đã hòa vào máu thịt các cô gái, nằm sâu tới mức không máy soi nào phát hiện được. Những nữ công nhân kiệt sức vì nhiễm độc cứ thế đi qua cổng an ninh, như đàn kiến bò ngược qua khe cửa két.',
+          'Xưởng vốn thay người liên tục, thợ cáo ốm rồi không bao giờ quay lại mà chẳng ai hỏi họ đi đâu. Họ chết ở nhà. Vorsch tìm cách thu xác về, gom lại, rồi chất lên những chuyến tàu của Daniel Boulden.'
+        ] },
+      { q: 'Chỉ còn một câu hỏi: Silverium được lấy ra khỏi xác bằng cách nào?', uses: ['train', 'injector'],
+        p: [
+          'Bác sĩ nào khám một cái xác như thế cũng sẽ thấy nạn nhân nhiễm Silverium rất nặng, nên Vorsch đưa xác ra ngoại ô thiêu đi, để mọi dấu vết thành tro và chỉ còn lại Silverium. Đó là phần tàn nhẫn nhất của câu đố. Kiến phải bị đốt thì mới lấy được bạc ra.',
+          'Ngoài đời, kiến chính là Ashley và những người như cô. Còn chuyến tàu này thì đang chạy tới lò thiêu.'
+        ] }
+    ]
+  },
+  ending: { h: 'Lọ Lem tái sinh từ tro', img: 'true',
+    line: 'Cô Lọ Lem trong cổ tích đã chết trong lửa. Từ đống tro tàn, “Cinderella” được sinh ra lần nữa.',
+    p: [
+      'Cổ tích nào? Với những người ở đáy, đến một giấc mơ đẹp cũng là quá xa xỉ.',
+      'Vì vậy, khi chuông nửa đêm điểm, một kẻ báo thù được rèn trong lò lửa sẽ chôn vùi cái ác ở cuối đường ray.'
+    ] },
+  after: [
+    { h: 'Chuyến tàu tới lò thiêu', p: [
+      'Nghe Munin kể xong, Grimm lặng người. Cậu cứ tưởng chỉ là tai nạn lao động hay tham nhũng gì đó.',
+      '- Thảo nào trông Ashley quen thế. Cô ấy chính là người báo tin cho tôi từ đầu. Nhưng sao cô ấy không nói thật? Có thế thì tôi đã phơi bày cái xưởng ấy cùng tội ác của chúng rồi.',
+      'Munin cũng từng tự hỏi như thế, và giờ thì cô hiểu. Ashley tin bác sĩ Romme, để rồi ông đáp lại bằng những mũi tiêm Silverium. Cô tin Evan King, và ông ta bán đứng cô cho Vorsch. Rồi cô tin Grimm, và dù chưa kể hết, lòng tin ấy đã suýt làm cậu mất mạng. Trải qua chừng ấy chuyện, khó ai còn dám tin thêm lần nữa. Cô đã quyết báo thù một mình, và hẳn đang ở trên chuyến tàu này.',
+      'Phải dừng tàu, đưa chứng cứ ra ánh sáng và tống Vorsch vào tù. Grimm đồng ý, vì đưa được sự thật ra ánh sáng là chôn được lũ khốn ấy, mà thu thập chứng cứ lại là nghề của cậu. Hai người lên đường tới đầu tàu.',
+      'Dọc đường, Munin thấy trên tàu chất đầy đạn dược, từ đạn xuyên giáp cho súng nòng xoắn đời mới tới đạn tròn cho đại bác nòng trơn kiểu cũ. Tờ vận đơn ghi người gửi là United Vormentum Works, giám đốc Vorsch, hàng là vũ khí và đạn dược theo mẫu tiêu chuẩn, mười hai thùng gỗ, có người vũ trang áp tải, cấm mở thùng dọc đường. Một xưởng dân dụng lấy đâu ra quân khí cỡ ấy? Cô càng lo hơn khi nghĩ tới Ashley. Cô ấy định kéo Vorsch chết cùng mình, nhưng sẽ đi xa tới đâu?',
+      'Rồi đám gác phát hiện ra họ. Hai người chạy, nhảy qua nóc toa mới thoát được một phen, nhưng vào tới toa khách thì một tên tay sai ôm súng lớn xông qua cửa. Munin giơ găng Reactor lên đón hắn bằng một “món quà cảm ơn”, rồi cùng Grimm đẩy tủ chặn cửa lại.',
+      'Đầu tàu ở ngay phía trước, song đám tay sai đã chặn đường.',
+      '- Hình như có hai con chuột lẻn lên tàu - một tên chế giễu. - Vội tới lò thiêu lắm hả? Để bọn ta tiễn cho một đoạn nhé!',
+      '- Cậu tìm cách hãm tàu đi - Munin bảo Grimm. - Đám này để tôi lo!'
+    ] },
+    { h: 'Toa của giám đốc', p: [
+      'Ở toa hạng sang gần đầu tàu, Vorsch đón Munin bằng nụ cười.',
+      '- Thám tử đại tài! Ngọn gió nào đưa cô tới đây? Biết cô tới thì tôi đã gửi sẵn vé rồi.',
+      'Đám tay sai kêu rằng cô ta mạnh quá, và bị Vorsch quát ngay.',
+      '- Trong này có những thứ đủ nổ tung cả đoàn tàu đấy! Chúng mày muốn giết hết mọi người à? Lũ ngu vô dụng! Ra ngoài!',
+      'Đuổi chúng ra xong, ông quay sang Munin.',
+      '- Thám tử, cả hai ta chẳng ai muốn thấy đoàn tàu này bốc cháy. Hay là tất cả cùng bình tĩnh, rồi cô với tôi bàn chuyện làm ăn?',
+      'Ông đang lấy cả đoàn tàu ra để dọa cô.',
+      '- Chúng ta chẳng có gì để bàn - Munin đáp.',
+      'Vorsch vẫn chào mời. Văn phòng thám tử của cô đóng cửa mấy năm, không có vụ thì hẳn túng tiền, mà trên tàu có thứ Silverium tinh khiết đáng nể, chỉ một giọt cũng đủ sửa sang văn phòng cho lộng lẫy. Thấy cô không động lòng, ông đổi giọng. Cô có phơi bày tất cả cũng vô ích, vì số người dính vào chuyện này nhiều hơn cô tưởng, đâu chỉ Boulden và Romme.',
+      '- Cô có tống tôi vào tù thì tôi cũng cam đoan mình sẽ bước ra thong dong, không sứt mẻ gì…',
+      'Một phát súng vào đầu gối cắt ngang lời ông.',
+      '- E là giờ ông chẳng bước đi đâu được nữa - Munin bảo. - Thong dong hay không cũng vậy.',
+      'Vorsch rên rỉ mà vẫn mỉa.',
+      '- Thì ra Thám tử tưởng mình là sứ giả công lý. Cô thật sự nghĩ một mình cô thay đổi được Silvernia ư? Silvernia mục ruỗng từ bên trong rồi. Đến nữ hoàng đời trước còn không thoát khỏi lưỡi dao của chúng.',
+      '- Tôi chỉ làm đúng luật thôi. Khai hết những gì ông biết đi, nếu không viên đạn sau sẽ không nhắm vào đầu gối nữa đâu.',
+      'Đến nước ấy, Vorsch van xin.',
+      '- Xin cô tha cho! Tôi biết cô tìm gì. Hứa để tôi đi an toàn, tôi sẽ nói… tôi sẽ nói ai đã giết em trai cô trên khinh khí cầu ba năm trước.',
+      'Munin chưa trả lời thì có động ở phía sau. Hẳn là Ashley đã ra tay.',
+      '- Đàn kiến này cứ lũ lượt kéo tới, phiền thật - Vorsch than. - Chắc cô cũng hiểu, tôi mà chết thì cô sẽ không bao giờ biết sự thật. Vậy cô chọn đằng nào?',
+      'Ashley xuất hiện ở cửa toa, sững lại khi thấy Munin, rồi lao vào Vorsch. Cô tới đây để giết hắn.',
+      'Một tiếng súng vang lên.',
+      'Ashley ngã xuống sàn toa, bả vai đẫm máu. Cô ngước nhìn khẩu súng còn trong tay Munin.',
+      '- Vì sao?',
+      '- Làm tốt lắm, Thám tử - Vorsch khen. - Vậy là hai ta đã hiểu nhau rồi.',
+      '- Chuyện phiền phức của ông đã xong - Munin bảo. - Giờ kể về khinh khí cầu đi.',
+      'Trong tai Ashley, những giọng nói cũ vọng lại chồng lên nhau. “Không được giết Vorsch!” “Giết ông ta thì vụ kiện của các cô cũng chết theo.” “Ông ta là chủ xưởng, các cô chỉ là thợ.” “Giải thích với cô cũng vô ích. Người có danh tiếng như tôi lại đi nói dối sao?”',
+      'Cô vừa khóc vừa cười.',
+      '- Em cứ tưởng chị là người duy nhất sẽ không phản bội em. Hắn hứa cho chị cái gì? Tiền? Quyền lực? Vũ khí? Hay chỉ vì đó là em? Vì em là Cinderella, cô gái chẳng ai cần?… Lại một lần nữa, em đặt niềm tin sai người.',
+      'Lửa bén lên áo khoác cô, rồi nuốt trọn cả toa tàu.'
+    ] },
+    { scene: 'Cảnh II · Her Heart', h: 'Ký ức của Ashley', p: [
+      'Khi mở mắt ra, Munin thấy mình đứng giữa một khoảng tối tím ngắt, dưới chân là những dấu chân phát sáng. Đây là cung điện ký ức của Ashley, và nó kể chuyện như một câu chuyện cổ tích.',
+      'Ngày xửa ngày xưa, có một cô gái tên là Cinderella, sinh ra trong bùn đất nhưng được cha mẹ nâng niu như một viên ngọc không tì vết. Rồi mẹ cô đổ bệnh, cô phải thôi học, vào xưởng làm việc dưới cùng một cái ách đã trói buộc cha mẹ cô. Trong xưởng, cô van xin đừng đánh nữa, còn Vorsch thì mắng con kiến bẩn thỉu làm dính bụi lên giày ông, và tay sai của ông dọa không ngoan thì còn ăn nhiều hơn một trận đòn. Các cỗ Reactor cháy ngày đêm, đòn roi và kiệt sức thiêu cô từ bên trong, cho tới khi cô sắp gục.',
+      'Nhưng trước khi thế giới của cô chìm hẳn vào bóng tối, họ đã xuất hiện. Những cô gái cùng xưởng chúc mừng sinh nhật Ashley, ngày mà chính cô cũng quên. Cô biết đọc biết viết nên vẫn giúp họ viết thư về nhà, và để cảm ơn, họ góp tiền tặng cô một đôi giày đẹp tới mức cô không dám nhận.',
+      '- Cậu không có quyền chọn đâu. Bọn mình đặt đóng riêng đấy, chẳng ai khác đi vừa. Bọn mình mong một ngày cậu mang đôi giày này mà bước ra khỏi chốn khủng khiếp này. Ai cũng nghĩ cậu là người có nhiều cơ hội thoát ra nhất.',
+      'Những cô gái lấm lem ấy mơ được mang giày thủy tinh, dự một vũ hội không có thật. Họ khâu những mảnh vải vụn thành váy dạ hội, từng mũi kim như đính ánh sao. Váy đẹp như trong tạp chí, chỉ tiếc vải bông thô quá, và họ thèm biết lụa sờ vào ra sao. Miya rủ cả bọn thứ Bảy này trốn ra Quadric Emporium xem hàng thật cho dễ may theo.',
+      '- Cậu biết bị bắt thì chúng bẻ gãy ngón tay chứ? - Florina hỏi.',
+      '- Đừng lo, mình che cho - Rachel nói.'
+    ] },
+    { h: 'Những Cinderella', p: [
+      'Nhưng những Cinderella ấy không bao giờ gặp được bà tiên đỡ đầu. Lao lực không dứt giữa khói độc của xưởng bào mòn thân thể họ, và khi xưởng mở phòng y tế, ai đi chữa lại càng héo hon nhanh hơn. Đến Rachel, người khỏe nhất bọn, cũng đổ bệnh.',
+      'Lúc ấy Ashley nghĩ mình đã hiểu. Những mũi tiêm ấy từ đầu đã là Silverium. Họ không còn đường khỏi.',
+      '- Mình không muốn chết… - ai đó khóc bên cạnh cô. - Mặt mình, tay chân mình…',
+      'Dù vậy, họ không muốn chết trong im lặng. Họ gom chứng cứ, tin rằng thắng kiện trước tòa thì sẽ lấy lại được tự do. Rồi Miya và Rachel chết.',
+      '- Chẳng ai quan tâm vài con kiến chết đâu - Ashley nói. - Bọn mình phải tìm một người mà thiên hạ chịu nghe.',
+      'Một cô gái thấy quảng cáo của một thám tử tự xưng thông minh nhất Silvernia, và họ giao hết chứng cứ cùng tiền dành dụm cho người lạ ấy, vị thám tử đang lên.',
+      'Ông hứa sẽ đòi công lý cho họ. Khi có người hỏi liệu họ có thật sự được bồi thường không, ông chỉ hỏi ngược lại.',
+      '- Người có danh tiếng như tôi lại đi nói dối sao?',
+      '- Vorsch có bị treo cổ không? - Ashley hỏi. - Ông ta đã giết bạn tôi. Nếu luật pháp không làm được thì tôi sẽ tự tay làm.',
+      '- Ông ta là chủ xưởng, các cô chỉ là thợ. Giết ông ta rồi thì vụ kiện đi đâu? Cô nghĩ có quan tòa nào đứng về phía kẻ giết người à?',
+      'Thân thể họ đã bên bờ sụp đổ, và hồi chuông định mệnh lại vang lên. Họ chỉ còn cách đánh liều, một là tin ông ta, hai là chết. Hóa ra tin ông ta cũng là chết, vì sau đó họ bị săn đuổi.',
+      '- Ashley, đau quá… Mình không chạy nổi nữa - một cô gái thều thào. - Có phải giám đốc Vorsch biết chuyện vụ kiện nên muốn giết bọn mình không?',
+      '- Ráng thêm chút nữa. Phía trước có một nhà kho, bọn mình trốn vào đó.',
+      'Trong nhà kho bỏ hoang, một người bị thương nặng giục Ashley chạy đi. Một người khác nhận hết lỗi về mình.',
+      '- Đáng lẽ mình không nên tin gã thám tử ấy. Mình đã hại cả bọn.',
+      '- Không được tự trách mình! - Ashley nói. - Chính lũ khốn ấy đã làm ra chuyện này. Chúng lấy hết tiền của bọn mình rồi bán đứng bọn mình cho Vorsch. Ra khỏi đây, mình sẽ bắt hắn trả giá.'
+    ] },
+    { h: 'Ngọn lửa trong nhà kho', p: [
+      'Nhưng họ đã tới đường cùng, và các cô gái lặng lẽ khởi động cỗ Reactor trong kho.',
+      '- Đằng nào cũng chết thì chết cho đáng.',
+      'Nhà kho bốc cháy, họ bảo, thì dân quanh đó sẽ thấy lửa, báo cảnh sát, báo nhà báo, và thiên hạ sẽ phải để ý. Lửa sẽ che mặt họ, thiêu rụi da thịt, để bọn kia tưởng Ashley cũng đã chết mà thôi truy lùng.',
+      '- Các cậu điên à? - Ashley gào lên. - Tự sát thì làm sao đòi được công lý!',
+      '- Cách nào bọn mình cũng thử rồi mà chẳng ai quan tâm. Ít nhất cách này buộc người ta phải nhìn. Cậu từng bảo người bọn mình đầy Silverium còn gì, vậy thì thừa sức làm nhiên liệu cho cỗ Reactor này. Vả lại, bọn mình quen làm bánh răng trong cỗ máy rồi.',
+      'Họ cảm ơn cô vì những chiếc váy cô may cho họ, dù cô bảo là Florina dạy cô. Họ cảm ơn cả những món quà sinh nhật, những cuốn sách, những con chữ cô đã dạy. Ngoài cửa đã có tiếng bọn truy đuổi hô nhau rằng chúng trốn trong này.',
+      '- Xin các cậu đừng làm thế! Đừng bỏ mình lại một mình!',
+      '- Đừng khóc, Ashley… Bọn mình vẫn luôn biết… cậu là người có nhiều cơ hội thoát khỏi đây nhất.',
+      'Lửa nuốt chửng nhà kho. Ashley thấy mình quá yếu, một mình không gánh nổi, và nghĩ ít ra chết cùng các bạn thì cô sẽ không cô độc. “Miya, Rachel, mọi người… mình tới đây.”',
+      'Nhưng cô không chết.',
+      '- Vì sao… vì sao mình không chết? Vì sao chỉ mình sống sót?',
+      'Cô xin lỗi họ trong nỗi nhục nhã, vì cô đã làm hỏng tất cả. Rồi cô hiểu rằng sự sống này, sức mạnh này, các bạn đã hiến mình cho ngọn lửa để cô có được. Từ nay, mục đích duy nhất của cô là đem lại cho họ công lý mà họ đáng được nhận.',
+      'Đó là bi kịch của kiếp kiến, Ashley nói. Chúng rèn ra những vũ khí tốt nhất, nhưng chẳng bao giờ nghĩ tới việc chĩa chúng vào kẻ hành hạ mình.',
+      '- Giờ đường phía trước đã bị cắt đứt rồi. Em, chị, mọi kẻ phản bội, mọi kẻ dối trá, mọi kẻ lừa lọc, tất cả sẽ cùng cháy thành tro. Vĩnh biệt, Thám tử.',
+      'Munin nhìn xuống những dấu chân trên nền tro. Cô đã thấy chúng rồi, trong hồ sơ Vụ tro tàn vô danh. Người bước ra khỏi nhà kho cháy rụi hôm ấy là Ashley.'
+    ] },
+    { h: 'Cinderella', p: [
+      'Munin đẩy cánh cửa có vết nứt đỏ rực. Ashley đợi cô ở đó, giờ là Cinderella, trên cỗ xe ngựa bánh lửa.',
+      '- Chị là người duy nhất thật sự biết tội của em, vậy sao chị lại phản bội em? Em đã trả một cái giá quá đắt vì chuyện này. Giờ tới lượt chị trả, Thám tử!',
+      'Trận đấu dời lên một bệ đúc giữa biển kim loại nóng chảy.',
+      '- Sách nói kẻ lừa đảo phải chịu lửa thiêu… Và chị sẽ cháy cùng em!',
+      'Ngọn lửa đã lấy đi của cô rất nhiều, Ashley nói, nhưng thứ thật sự hủy hoại cô là lòng tham của con người, và cô hẹn gặp Thám tử dưới địa ngục. Đến khi đã kiệt sức, cô vẫn gượng.',
+      '- Em chưa được ngã… Em phải giết từng kẻ một…',
+      'Munin bước tới ôm lấy cô, mặc cho lửa vẫn cháy trên người Ashley.',
+      '- Ashley, em đã làm đủ rồi. Em không cần một mình chống lại cả thế giới. Phần còn lại, để chị lo.',
+      'Ashley lịm đi trong tay cô.'
+    ] },
+    { h: 'Paraffin', p: [
+      'Munin vừa đặt Ashley nằm xuống thì “Vorsch” bước ra.',
+      '- Màn diễn tuyệt vời. Phản kháng tới tuyệt vọng, tình cảm tới vô nghĩa. Lũ kiến này suýt làm hỏng kế hoạch của bọn ta! Nhưng giờ đã dẹp xong, ông chủ của ta sẽ hài lòng lắm.',
+      '- Khéo đấy, nhưng đầu gối của Vorsch làm gì lành nhanh thế - Munin đáp.',
+      'Lớp vỏ Vorsch tan chảy, để lộ một kẻ thân thể như kim loại lỏng, trên đỉnh đầu cháy ngọn lửa tím như một cây nến.',
+      '- Cuối cùng cũng gặp nhau. Kẻ sống sót sau vụ khinh khí cầu… Ta không ngờ ngươi sống nổi qua vụ nổ khủng khiếp ấy.',
+      '- Ta sống tới tận giờ là để tìm ra ngươi - Munin đáp - và chấm dứt kế hoạch của ngươi.',
+      '- Ồ? Vậy nói ta nghe xem, Thám tử. Ngươi biết gì về bọn ta?',
+      'Munin nói ra những gì mình đã ghép được. Buôn lậu Silverium là chuyện quá liều với một kẻ hèn như Vorsch. Muốn hại thợ, trộm Silverium, đối đầu cả tổng công ty, hắn phải có người chống lưng rất mạnh. Lần đầu thấy lá thư nhắc tới “thông tin tuyệt mật”, cô mới chỉ ngờ ngợ. Nhưng khi cận kề cái chết, Vorsch đã lỡ miệng để lộ một điều đáng lẽ hắn không thể biết, đó là hắn biết kẻ nào đứng sau vụ khinh khí cầu.',
+      '- Tên ngu bất tài - gã kia rít lên.',
+      'Khinh khí cầu rơi, Munin nói tiếp, mọi chứng cứ bị hủy, đến các gia tộc hoàng gia cũng bó tay, vậy mà Vorsch, người không hề có mặt, lại biết hết. Chỉ có thể là hắn quen kẻ đứng sau, và có lẽ chính kẻ chủ mưu ấy là chỗ dựa của hắn. Trước khi lên tàu, cô đã gom đủ chứng cứ ở ngân hàng và ở xưởng. Vorsch sắp bị bắt, nên đừng mơ hại thêm người thợ nào vì Silverium nữa.',
+      '- Ngươi ghép được vài mảnh đấy, nhưng lại nhầm bề ngoài của bức tranh với bản chất của nó.',
+      'Vorsch sống hay chết, xưởng đóng hay mở, hắn bảo, đều chẳng quan trọng, chỉ kẻ ngu mới chăm chăm vào kết quả. Thứ hắn theo đuổi là sự chuyển hóa thật sự, nâng thứ bùn đất phàm trần thành vàng vĩnh cửu, mà thứ quý giá thì phải trả bằng sự hy sinh của nhiều người.',
+      'Tiêm Silverium vào, phần lớn chỉ một tuần là kiệt sức mà chết. Nhưng Ashley thì khác. Giữa sức nóng, tuyệt vọng và vật lộn ấy, cô đã làm được điều gần như không thể, làm chủ hoàn toàn món quà của Silverium. Hắn còn phải cảm ơn Munin, vì chính sự phản bội và nỗi đau cô gây ra đã giúp Ashley lột bỏ lớp vỏ phàm trần, chạm tới ngưỡng bất tử, như cô Lọ Lem lấm lem tro bụi hóa thành nàng công chúa lộng lẫy. Với hắn, đó là chân lý và sự thuần khiết hiện hình, thiêng liêng và cao cả, là tấm gương soi chính bản chất của hắn.',
+      '- Cổ tích, bất tử gì chứ - Munin gạt đi. - Ngươi chỉ là một kẻ điên.',
+      '- Cứ nhớ lấy điều này giữa cơn kinh hoàng của ngươi. Ta là Paraffin, Kẻ Thuần khiết vĩ đại và bất tử! Đến đây, đón lấy cái chết của ngươi!'
+    ] },
+    { h: 'Lấy lửa trị lửa', p: [
+      'Paraffin vươn cánh tay kim loại siết cổ Munin, nhấc bổng cô lên. Mắt cô tối dần, và những câu nói cũ trở lại trong đầu. “Tôi có kể gì về ác mộng của mình đâu.” “Dù phải đối diện một mình.” Rồi tới giọng Hugin. “Em sẽ đợi chị ở tận cùng sự thật. Chị chưa bao giờ thật sự đơn độc.”',
+      'Có tiếng giày bước lên bệ đúc. Một luồng sáng tím lóe qua, cánh tay của Paraffin đứt lìa, rơi xuống sàn. Munin khuỵu xuống, và đứng chắn bên cạnh cô là một người đội mũ chóp cao.',
+      'Hugin.',
+      '- Silverium giữ cho ngươi sống - Hugin nói với Paraffin - nhưng thân thể ngươi cần thời gian để hồi phục.',
+      '- Đáng lẽ ngươi phải chết rồi! - Paraffin thốt lên.',
+      '- Thám tử đâu có dễ giết thế! - Hugin nói.',
+      '- Cỗ Reactor đó, em vẫn còn dùng à? - Munin hỏi.',
+      '- Nó hoạt động y như cỗ nữ hoàng đã trao cho chị em mình - Hugin đáp. - Vả lại, nó còn giúp được chị.',
+      'Hai chị em cùng lao vào trận.',
+      '- Không gì thật sự bị hủy diệt cả! - Paraffin gào lên. - Chỉ lũ ngu trên đời này mới nhầm sự biến đổi với cái chết và mục rữa. Trở về với ta, các con!',
+      'Những đứa con bằng bạc lỏng của hắn kéo về, nhưng Munin nhận ra sức hắn đang yếu đi.',
+      '- Bọn Thuần khiết đều điên cả thế này à?',
+      '- Chúng là những con quái vật bị sự bất tử làm cho phát điên - Hugin đáp.',
+      'Paraffin mất quá nhiều chất cô đặc trong người, thét lên đau đớn, nhưng vẫn không chết. Không có cách nào giết được thứ này, trừ phi…',
+      'Trừ phi lấy lửa trị lửa.',
+      'Hai chị em lấy đà cho nhau, lao thẳng vào Paraffin giữa những xúc tu bạc đang quất tới. Một lõi Reactor đỏ rực kẹt lại giữa vòng bạc lỏng ấy, bùng cháy, và tất cả nổ tung.'
+    ] }
+  ],
+  clues: [
+    { k: 'rich', vn: 'Kết quả điều tra người giàu có', en: 'Results of the Investigation Into the Rich Man', d: 'Người trong ảnh là Daniel Boulden, một nhà đầu tư chủ chốt của Ngân hàng Hoàng gia. Ông ta định đổ cho Siêu trộm để lấy kho đồng bạc cổ của ngân hàng, và bị Munin bắt quả tang. Boulden thân thiết với Vorsch, một giám đốc của UVW, và mối quan hệ ấy cần được xem xét.' },
+    { k: 'doctor', vn: 'Kết quả điều tra vị bác sĩ', en: 'Results of the Investigation Into the Doctor', d: 'Người trong ảnh là bác sĩ Romme của bệnh viện tư Skea. Khi Munin tìm thấy, ông đang bị sát thủ truy đuổi. Cô không cứu được ông, nhưng biết trước khi chết, ông đã nhiều lần tới UVW khám sức khỏe. Khó mà là trùng hợp.' },
+    { k: 'man', vn: 'Kết quả điều tra người đàn ông bí ẩn', en: 'Results of the Investigation Into the Mysterious Man', d: 'Người trong ảnh là vị thám tử đang lên. Ông ta là tay sát thủ UVW thuê để săn những nữ công nhân “đi lạc”, cho tới khi một người trong số họ quay lưỡi dao lại đâm ông rồi bỏ trốn. Muốn tìm sự thật, phải bắt đầu từ UVW.' },
+    { k: 'allegory', vn: 'Ngụ ngôn bạc bị trộm', en: 'The Allegory of the Stolen Silver', d: 'Hôm phỏng vấn, Ashley đưa ra một câu đố lạ: bạc của một người giàu bị trộm khỏi chiếc két. Giờ mới thấy câu đố ấy là một ngụ ngôn rợn người về những gì đang diễn ra ở UVW. Nối được câu chuyện với hiện thực, những toan tính đen tối của công ty sẽ lộ ra.' },
+    { k: 'accounts', vn: 'Sổ sách công ty không khớp', en: 'Discrepancies in the Company Accounts', d: 'Bentham, một cô thư ký của United Mining Industry, cũng đang điều tra UVW. Cô báo cho Munin vài chỗ không khớp trong sổ sách của công ty, và có vẻ ngờ có kẻ biển thủ.' },
+    { k: 'high', vn: 'Silverium độ tinh khiết cao', en: 'High-Purity Silverium', d: 'Lẫn trong giấy tờ ở văn phòng Vorsch là hồ sơ sản xuất của xưởng. Xưởng dùng Reactor cỡ công nghiệp tinh luyện Silverium tới chín mươi mốt phần trăm, cấp vũ khí mà Hoàng gia nghiêm cấm. Không món hàng dân dụng nào cần tới nồng độ ấy, nên hẳn có kẻ dùng nó vào việc khác.' },
+    { k: 'raw', vn: 'Silverium thô', en: 'Raw Silverium', d: 'Dạo này an ninh ở UVW bị siết chặt. Người ta đồn lượng Silverium thô đưa vào xưởng không khớp với lượng lẽ ra phải ra.' },
+    { k: 'worker', vn: 'Nữ công nhân nhiễm độc', en: 'Afflicted Worker', d: 'Một người phụ nữ làm việc cho UVW. Nhiều năm trong môi trường độc hại đã biến cơ thể chị thành tấm bản đồ ghi lại sự coi rẻ mạng người của xưởng.' },
+    { k: 'injector', vn: 'Ống tiêm Silverium', en: 'Silverium Injector', d: 'Một ống tiêm Silverium kỳ quặc tìm thấy trong phòng y tế của UVW, khó nghĩ ra công dụng chữa bệnh chính đáng nào. Lật lại hồ sơ Vụ tro tàn vô danh, những vết sẹo trên các nạn nhân khớp đúng hình mũi kim đặc biệt của nó.' },
+    { k: 'infirmary', vn: 'Phòng y tế UVW', en: 'UVW Infirmary', d: 'UVW mở phòng y tế để chăm sóc công nhân đau ốm. Có vẻ chưa ai được chữa khỏi.' },
+    { k: 'train', vn: 'Đoàn tàu', en: 'Train', d: 'Tay sai của Vorsch đóng xác những người phụ nữ vào thùng gỗ, rồi chất lên những chuyến tàu chạy ra khỏi thành phố.' },
+    { k: 'gate', vn: 'Cổng an ninh UVW', en: 'UVW Security Gate', d: 'UVW nổi tiếng giữ an ninh nghiêm ngặt nhất cho các xưởng của mình. Ai ra vào cũng phải qua kiểm tra, máy soi sẽ réo chuông nếu phát hiện bất kỳ chút Silverium nào.' }
+  ]
+};

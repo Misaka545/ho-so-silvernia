@@ -16,7 +16,7 @@ Từ ngày 21.12.2026, các vụ được chia theo từng mục lớn trong gam
 
 Riêng mục Vụ án chính đi theo cấu trúc trong game: mạch truyện chính chia theo Chương (Chapter), rồi Hồi (Act), rồi Cảnh (Scene). Trong Mục lục, các vụ gom dưới tên Chương (Chương I là “Burned to Cinders”); mỗi hồ sơ là một Hồi, số lớn là số Hồi, dòng nhỏ trên trang đọc ghi “Chương I · Hồi I · Cảnh I–III”, và trong truyện mỗi Cảnh mở đầu bằng một dòng “Cảnh II · Case File” (tên Cảnh lấy theo tên nhiệm vụ trong game). Hồ sơ của mỗi Hồi mang tên vụ trên Bảng bằng chứng mở ra trong Hồi ấy (mã 1001–1006 trên Kaiden.gg).
 
-Mỗi vụ có hai khóa cố định: đường dẫn trên trang lấy từ tên tiếng Anh (vd. `#lorins-troubles`), và mã vụ trên Kaiden.gg dùng để đặt tên ảnh (`board-2001.webp`, `clue-2001-...webp`). Số thứ tự trong mục được tính từ danh sách `collections` trong `src/data/cases.js`, không ghi tay. Đường dẫn cũ dạng `#vu-N` vẫn mở đúng vụ.
+Mỗi vụ có hai khóa cố định: đường dẫn trên trang lấy từ tên tiếng Anh (vd. `#lorins-troubles`), và mã vụ trên Kaiden.gg dùng để đặt tên ảnh (`board-2001.webp`, `clue-2001-...webp`). Số thứ tự trong mục được tính từ danh sách `collections` trong `src/data/collections.js`, không ghi tay. Đường dẫn cũ dạng `#vu-N` vẫn mở đúng vụ.
 
 Một vài vụ ở các mục khác nhau nối tiếp nhau về cốt truyện:
 
@@ -162,7 +162,7 @@ Hồi VI, Hồi cuối của chương I, mã 1002. Câu đố được Ashley đ
 
 **Chưa có nguồn xác nhận.**
 
-- Lời cuối của Ashley ở trạm tàu treo bị bỏ dở, tiếp theo là gần hai mươi giây không lời: tàu treo tới, cánh hoa bay, máy quay lia xuống chân hai người rồi lên gương mặt sững sờ của Thám tử. Game cố ý không cho thấy chuyện gì xảy ra; truyện chỉ tả những gì hiện trên màn hình.
+- Lời cuối của Ashley ở trạm tàu treo bị bỏ dở, tiếp theo là gần hai mươi giây không lời: tàu treo tới, cánh hoa bay, máy quay lia xuống chân hai người rồi lên gương mặt sững sờ của Thám tử. Game không cho thấy chuyện gì xảy ra; truyện kể đó là một nụ hôn.
 - Thẻ “Sự che chở của Lorin” nhắc ánh mắt hiểu ý Lorin nhìn Munin nhưng không nói vào lúc nào; truyện đặt ở cảnh Rex hỏi về Ashley và Lorin chuyển đề tài.
 - Tên trang kết “Con kiến bước ra khỏi két” do dự án đặt.
 
@@ -721,3 +721,5 @@ Vụ thứ ba và cuối cùng của mục Old Tales (Chuyện xưa) trên Silve
 - 26.12.2026: xem lại video ở các chỗ truyện tự vênh. Sửa nghĩa ở Vụ án chính 03 (306 là số kỳ sát hạch của MISS, và Ashley là người so với Alf), 05 (ảo ảnh ở phòng y tế gồm bàn mổ rồi mới tới bến cảng), 06 (câu “thân thể cần thời gian để hồi phục” là Hugin nói với Paraffin, người nói suy ra từ hình và giọng vì phụ đề không ghi tên). Thống nhất con dao dài hai mươi phân ở Kỳ án bên lề 14 (câu suy luận trong game ghi 21, lúc khám ghi 8 inch) và mực nước ở 12.
 - 26.12.2026: viết lại lời kể theo bản góp ý văn phong. Vụ án chính 03, 05, 06 và Kỳ án bên lề 12, 15: trả các câu then chốt đang lẫn trong lời kể về lời thoại, dịch sát lời gốc (Antigravity chép từ bản chép lời và phụ đề trên khung hình). Bớt chỗ kể lại lời giải nhiều lần, đổi khuôn câu mở và câu kết lặp ở nhiều vụ, viết gọn Kỳ án bên lề 18 và Chuyện xưa 03. Sửa chỗ kể sai so với phụ đề: ở Vụ án chính 05, người hứa che cho cả bọn là Rachel, và câu Ashley nói giữa trận là “kẻ lừa đảo phải chịu lửa thiêu”; ở Vụ án chính 06, cuốn sổ, cung điện ký ức và ngôi mộ (xem mục của vụ).
 - 26.12.2026: Kỳ án bên lề 09 thêm phần “Lời thú nhận của Celine”.
+- 26.12.2026: giảm giật và tải ảnh sớm hơn, giữ nguyên hình ảnh. Trước đây trang chủ đứng yên vẫn bận gần hết luồng chính, vì vệt sáng chờ của ảnh chưa tải chạy mãi, vòng lặp cuộn mượt không nghỉ và lớp hạt phim phủ cả trang phải hòa màu liên tục (lớp này chỉ làm lệch chưa tới 1/255 nên bỏ, đoạn mở đầu vẫn có hạt phim). Bóng của tem đổi từ `filter: drop-shadow` sang `box-shadow`, thanh tiến độ Mục lục đo vị trí sẵn thay vì đo lúc cuộn, trang đọc dàn chữ phần đang thấy trước. Ảnh của cả kệ, ảnh manh mối và ảnh của vụ kế tiếp tải dần lúc rảnh; ảnh lớn đầu tiên tải cùng lúc với script. Phim lặp chỉ tải từng đoạn một, và máy không có phần cứng giải mã AV1 thì dùng bản H.264. Đo trên Chrome ở màn 165 Hz: khung hình chậm nhất khi lướt carousel từ 291 xuống 6 mili giây, khi mở hồ sơ từ 164 xuống 49.
+- 26.12.2026: tách `cases.js` thành mỗi vụ một file trong `src/data/cases/`, chia thư mục theo mục; thứ tự các mục nằm ở `collections.js`. Nội dung không đổi. Tên trang trên điện thoại hiện đủ “Hồ sơ Silvernia”. Đoạn truyện dài hiện ngay khi cuộn tới, không để khoảng trống dưới tiêu đề. Rút gọn chú thích trong mã, bỏ trạng thái “Đang viết” không vụ nào còn dùng. Dấu gạch của lời thoại đổi sang “-”. Vụ án chính 06: viết rõ nụ hôn của Ashley ở trạm tàu treo.

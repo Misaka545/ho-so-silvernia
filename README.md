@@ -19,7 +19,9 @@ Trang chạy trên Cloudflare Pages, nối với repo này: mỗi lần push lê
 
 ## Cấu trúc
 
-- `src/data/cases.js`: nội dung từng vụ (truyện, suy luận, manh mối). Thêm vụ mới ở đây.
+- `src/data/cases/<mục>/<mã vụ>-<id>.js`: mỗi vụ một file (truyện, suy luận, kết, manh mối).
+- `src/data/collections.js`: các mục lớn, thứ tự vụ trong từng mục, đường dẫn cũ.
+- `src/data/cases.js`: gom các vụ lại và đánh số. Thêm vụ mới: tạo file, import ở đây, rồi thêm id vào `collections.js`.
 - `source.md`: danh sách nguồn của từng vụ;
 - `docs/devlog.md`: ghi chú biên soạn, thuật ngữ, nhật ký thay đổi.
 - `src/deck.js`: carousel tem thư ở trang chủ.

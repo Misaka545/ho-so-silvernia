@@ -1,7 +1,6 @@
-// Hiệu ứng: hiện dần các section khi cuộn tới, tách chữ tiêu đề.
+// Hiện dần khi cuộn tới và tách chữ tiêu đề.
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// Tách tiêu đề thành từng chữ để chữ trồi lên từ sau một đường cắt.
 export function splitWords(root) {
   root.querySelectorAll('[data-split]').forEach(h => {
     if (h.dataset.splitDone) return;
@@ -18,8 +17,9 @@ export function observeReveals(root) {
   const els = root.querySelectorAll('[data-reveal]');
   if (reduce() || !('IntersectionObserver' in window)) { els.forEach(e => e.classList.add('in')); return; }
   io?.disconnect();
+  // Không đặt threshold: đoạn dài trên màn hẹp sẽ hiện quá muộn.
   io = new IntersectionObserver(entries => {
     for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-  }, { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
+  }, { rootMargin: '0px 0px -12% 0px' });
   els.forEach(e => io.observe(e));
 }

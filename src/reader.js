@@ -1,15 +1,14 @@
-// Trang đọc kiểu neo-swiss cho một vụ án.
-// Mọi section dùng chung một kiểu đầu mục: số thứ tự, đường kẻ, tổng số section.
+// Trang đọc của một vụ án.
 import { cases } from './data/cases.js';
-import { boardShot, clueShot, lqip } from './img.js';
+import { boardShot, boardSrc, clueShot, lqip, idleLoad, warm } from './img.js';
 import { watchMotion, dropMotion } from './motion.js';
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-// Đoạn mở bằng gạch ngang là một lời thoại.
-const paras = a => a.map(p => `<p${p.startsWith('– ') ? ' class="say"' : ''}>${p}</p>`).join('');
+// Đoạn mở bằng gạch ngang là lời thoại.
+const paras = a => a.map(p => `<p${p.startsWith('- ') ? ' class="say"' : ''}>${p}</p>`).join('');
 const pad = n => String(n).padStart(2, '0');
 const names = o => o.orig ? `<p class="names"><span lang="en">${esc(o.orig)}</span></p>` : '';
-// Kết khác: một object, hoặc một mảng khi vụ có nhiều hơn hai kết.
+// Kết khác: một object, hoặc một mảng khi có nhiều hơn hai kết.
 const altsOf = cs => [].concat(cs.alt || []);
 const altId = i => i ? `khac-${i + 1}` : 'khac';
 
@@ -24,7 +23,7 @@ function sections(cs) {
   ];
 }
 
-// Con dấu cao su: vòng chữ, dải giữa, mực loang không đều (nhiễu SVG cắt bớt mực và làm nhòe mép).
+// Con dấu cao su, mực loang bằng nhiễu SVG.
 function stamp(kind, key = kind) {
   const alt = kind === 'alt';
   const id = 'ink-' + key;
@@ -71,8 +70,8 @@ export function renderReader(root, cs) {
   const secs = sections(cs);
   const total = pad(secs.length);
   const n = id => pad(secs.findIndex(s => s.id === id) + 1);
-  // note: tên Cảnh (mục Vụ án chính) nằm chung hàng với số phần, không thành một dòng riêng.
-  // after: phần truyện diễn ra sau khi vụ đã khép (mục Vụ án chính, khi Hồi còn tiếp sau phần kết).
+  // note: tên Cảnh, nằm chung hàng với số phần.
+  // after: phần truyện diễn ra sau khi vụ đã khép.
   const storySecs = (list, pre) => list.map((s, i) => `<section id="${pre}${i}" class="r-sec">
         ${mark(pre + i, s.scene)}
         <h2 data-split>${esc(s.h)}</h2>
@@ -181,15 +180,14 @@ export function renderReader(root, cs) {
     </div>
   </section>
 
-
   <nav class="r-pager" aria-label="Chuyển vụ">
     ${prev ? `<a href="#${prev.id}" class="r-pg"><b>${prev.label}</b><span>${esc(prev.title)}</span><i aria-hidden="true">←</i></a>` : '<span class="r-pg is-empty"></span>'}
-    ${next ? (next.locked
-      ? `<span class="r-pg is-next is-locked"><b>${next.label}</b><span>${esc(next.title)}</span><i>Đang viết</i></span>`
-      : `<a href="#${next.id}" class="r-pg is-next"><b>${next.label}</b><span>${esc(next.title)}</span><i aria-hidden="true">→</i></a>`) : '<span class="r-pg is-empty"></span>'}
+    ${next ? `<a href="#${next.id}" class="r-pg is-next"><b>${next.label}</b><span>${esc(next.title)}</span><i aria-hidden="true">→</i></a>` : '<span class="r-pg is-empty"></span>'}
   </nav>`;
 
   watchMotion(root);
+  // Tải trước ảnh của vụ trước và vụ sau.
+  idleLoad([next, prev].filter(Boolean).map(c => () => warm(boardSrc(c.code))));
 
   // Tên manh mối trong truyện: bấm để xem ảnh và mô tả.
   root.querySelectorAll('.r-story .clue[data-clue]').forEach(el => {

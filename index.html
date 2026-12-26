@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hồ sơ Silvernia</title>
 <script>
-  // Chạy trước khi vẽ khung hình đầu tiên. op-on: lượt vào này có đoạn mở đầu (một lần mỗi phiên), màn che phủ ngay từ đầu.
-  // to-case: mở thẳng một hồ sơ, dùng khung chờ của trang đọc.
+  // op-on: lượt vào này có đoạn mở đầu (một lần mỗi phiên). to-case: mở thẳng một hồ sơ.
   (function (c) {
     var seen = null;
     try { seen = sessionStorage.getItem('hs-intro'); } catch (e) {}
@@ -26,7 +25,7 @@
 <body>
   <div class="op" id="op" aria-hidden="true"></div>
 
-  <!-- Khung chờ: cùng lưới với trang thật, hiện tới khi main.js dựng xong. -->
+  <!-- Khung chờ -->
   <div class="skel" aria-hidden="true">
     <div class="deck skel-home">
       <div class="deck-ui">
@@ -96,8 +95,6 @@
   <main class="reader" id="reader" hidden></main>
 
   <footer class="foot" id="foot"></footer>
-
-  <div class="grain" aria-hidden="true"></div>
 
   <script type="module" src="/src/boot.js"></script>
 </body>

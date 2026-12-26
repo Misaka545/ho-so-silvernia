@@ -1,12 +1,11 @@
-// Điểm vào của trang: file nhỏ, quyết định thứ tự hiện. Màn che của đoạn mở đầu đã có sẵn trong index.html
-// (lớp op-on do script đầu trang đặt), nên trang không bao giờ lộ ra trước đoạn mở đầu dù phần nào tải xong trước.
+// Điểm vào: đoạn mở đầu hiện trước, trang dựng phía sau. Màn che có sẵn trong index.html nên trang không lộ ra sớm.
 const html = document.documentElement;
 const cover = document.getElementById('op');
 const withIntro = html.classList.contains('op-on');
 
 const intro = withIntro ? import('./intro.js') : null;
 const app = import('./main.js');
-// Mất mạng giữa chừng hoặc trang vừa có bản mới: thay khung chờ bằng lời báo, không để chờ mãi.
+// Không tải được thì báo lỗi thay cho khung chờ.
 app.catch(() => {
   const el = document.querySelector('.skel');
   el.removeAttribute('aria-hidden');
@@ -26,6 +25,5 @@ if (withIntro) {
     app.then(m => m.holdScroll(false), () => {});
   };
   app.then(m => { if (!over) m.holdScroll(true); }, () => {});
-  // Đoạn mở đầu mờ đi khi trang đã dựng xong và ảnh đầu tiên đã có.
   intro.then(m => m.playIntro(cover, app.then(m => m.settled))).then(finish, finish);
 } else cover.remove();

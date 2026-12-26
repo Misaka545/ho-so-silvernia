@@ -1,7 +1,8 @@
 import { defineConfig } from 'vite';
+import { cases, legacyIds } from './src/data/cases.js';
+import { VERSION } from './src/data/images.js';
 
-// boot.js gọi main.js và intro.js bằng import động. Báo trước cho trình duyệt để tải song song với boot.js,
-// không phải chờ boot.js về rồi mới biết; intro chỉ báo khi lượt vào này có đoạn mở đầu.
+// Tải sẵn main.js và intro.js (boot.js gọi bằng import động), intro chỉ khi lượt vào có đoạn mở đầu.
 const preloadChunks = {
   name: 'preload-chunks',
   transformIndexHtml: {
@@ -17,9 +18,19 @@ const preloadChunks = {
   }
 };
 
-// base './' để bản build chạy được từ bất kỳ thư mục nào.
+// Tải sẵn ảnh lớn đầu tiên: tem đầu ở trang chủ, hoặc ảnh của hồ sơ được mở thẳng.
+const preloadCover = {
+  name: 'preload-cover',
+  transformIndexHtml(html, { bundle }) {
+    if (!bundle) return;
+    const code = Object.fromEntries(cases.map(c => [c.id, c.code]));
+    for (const [old, id] of Object.entries(legacyIds)) code[old] = code[id];
+    return [{ tag: 'script', injectTo: 'head-prepend', children: `{const l=document.createElement('link');l.rel='preload';l.as='image';l.fetchPriority='high';l.href='./assets/boards/board-'+(${JSON.stringify(code)}[location.hash.slice(1)]||${cases[0].code})+'.webp?v=${VERSION}';document.head.append(l)}` }];
+  }
+};
+
 export default defineConfig({
   base: './',
-  plugins: [preloadChunks],
+  plugins: [preloadChunks, preloadCover],
   build: { target: 'es2020', chunkSizeWarningLimit: 900 }
 });

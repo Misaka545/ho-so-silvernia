@@ -1,6 +1,5 @@
 // Chép ảnh Bảng bằng chứng từ assets-src/ vào public/assets/ và ghi src/data/images.js.
-// Ảnh giữ nguyên từng byte của file gốc: file gốc đã nén một lần, nén lại vừa giảm chất lượng vừa nặng hơn.
-// Phần khung hay viền trong suốt cần bỏ được ghi thành ô cắt [rộng, cao, x, y, rộng ô, cao ô] và cắt bằng CSS (xem src/img.js).
+// Không nén lại ảnh. Phần viền cần bỏ ghi thành ô cắt [rộng, cao, x, y, rộng ô, cao ô], cắt bằng CSS trong src/img.js.
 import sharp from 'sharp';
 import { createHash } from 'node:crypto';
 import { readdir, readFile, writeFile, rm, mkdir } from 'node:fs/promises';
@@ -9,13 +8,13 @@ import { join } from 'node:path';
 const src = 'assets-src/evidence';
 const out = 'public/assets';
 
-// Ô tranh của bảng theo cỡ file gốc, lấn vào 1px để mép khung không lem vào tranh.
+// Ô tranh của bảng theo cỡ file gốc, lấn vào 1px để bỏ hẳn mép khung.
 const boardCrop = (w, h) => ({
   1000: [w, h, 57, 47, 886, 474],                      // khung thường
   1008: [w, h, 0, 0, w, h],                            // Curious Deduction: không khung
   1148: [w, h, 27, 11, 1094, 585],                     // Old Tales: viền tối mờ quanh mép
   1204: [w, h, 71, 53, 1062, 568],                     // vụ phụ kiểu "Side"
-  1280: [w, h, 0, 0, 1280, 686]                        // Main Cases: khung đầu của ảnh động, đã cắt bỏ viền
+  1280: [w, h, 0, 0, 1280, 686]                        // Main Cases: khung đầu của ảnh động
 })[w];
 
 for (const d of ['boards', 'clues']) {
@@ -42,7 +41,7 @@ for (const f of files) {
     await writeFile(join(out, 'clues', f), buf);
   }
 }
-// Ảnh động để thẳng trong public/assets/motion, mỗi vụ hai bản: cover-<mã vụ>.av1.mp4 (nhẹ hơn) và cover-<mã vụ>.mp4 (H.264, cho máy không đọc được AV1).
+// Ảnh động nằm trong public/assets/motion: cover-<mã vụ>.av1.mp4 và cover-<mã vụ>.mp4 (H.264).
 const motion = [];
 for (const f of (await readdir(join(out, 'motion'))).sort()) {
   hash.update(f).update(await readFile(join(out, 'motion', f)));
@@ -54,14 +53,14 @@ for (const c of Object.values(clues)) count[c] = (count[c] || 0) + 1;
 const common = Object.entries(count).sort((a, b) => b[1] - a[1])[0][0];
 const odd = Object.fromEntries(Object.entries(clues).filter(([, c]) => String(c) !== common));
 await writeFile('src/data/images.js', `// File do scripts/prep-assets.mjs sinh ra, không sửa tay.
-// VERSION: mã theo nội dung ảnh, gắn vào địa chỉ để trình duyệt giữ ảnh lâu dài mà vẫn nhận ảnh mới khi ảnh đổi.
+// VERSION: mã theo nội dung ảnh, gắn vào địa chỉ ảnh.
 export const VERSION = '${hash.digest('hex').slice(0, 8)}';
 export const BOARD_CROP = ${JSON.stringify(boards)};
 export const CLUE_CROP = [${common}];
 export const CLUE_CROP_ODD = ${JSON.stringify(odd)};
-// Các vụ có ảnh động.
+// Các vụ có ảnh động
 export const MOTION = ${JSON.stringify(motion)};
-// Bản thu nhỏ 48px của ảnh vụ án, hiện mờ trong lúc chờ ảnh thật.
+// Ảnh vụ án thu nhỏ 48px, hiện trong lúc chờ
 export const LQIP = ${JSON.stringify(lqip)};
 `);
 console.log('done', files.length);
